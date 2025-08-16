@@ -1,0 +1,32 @@
+# Resume Booster V2.0 - Production Dependencies
+# AI-powered resume analysis platform for Egyptian developers
+
+# Core Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# Machine Learning & Data Processing
+numpy==1.24.3
+pandas==2.0.3
+scikit-learn==1.3.0
+
+# File Processing
+PyPDF2==3.0.1
+python-docx==1.1.0
+
+# Web & API
+python-multipart==0.0.6
+jinja2==3.1.2
+
+# Data Collection & Processing
+requests==2.31.0
+beautifulsoup4==4.12.2
+lxml==4.9.3
+
+# Utilities
+python-dateutil==2.8.2
+pydantic==2.5.0
+
+# Development & Testing (optional)
+pytest==7.4.2
+pytest-asyncio==0.21.1

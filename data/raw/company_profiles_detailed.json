@@ -1,0 +1,192 @@
+[
+  {
+    "company_name": "Vodafone Egypt",
+    "industry": "Telecommunications",
+    "size": "Large (5000+ employees)",
+    "locations": [
+      "Smart Village",
+      "New Cairo",
+      "Alexandria"
+    ],
+    "tech_stack": [
+      "Java",
+      "Spring Boot",
+      "Oracle",
+      "Angular",
+      "AWS"
+    ],
+    "hiring_roles": [
+      "Backend Developer",
+      "Frontend Developer",
+      "DevOps Engineer",
+      "Data Analyst"
+    ],
+    "avg_salary_range": "25000-45000 EGP",
+    "company_benefits": [
+      "Health insurance",
+      "Remote work",
+      "Training budget",
+      "Stock options"
+    ],
+    "interview_process": [
+      "HR screening",
+      "Technical assessment",
+      "System design",
+      "Final interview"
+    ],
+    "glassdoor_rating": 4.1,
+    "website": "vodafone.com.eg"
+  },
+  {
+    "company_name": "Fawry",
+    "industry": "FinTech",
+    "size": "Medium (500-1000 employees)",
+    "locations": [
+      "Smart Village",
+      "New Cairo"
+    ],
+    "tech_stack": [
+      "Python",
+      "Django",
+      "PostgreSQL",
+      "React",
+      "Docker",
+      "AWS"
+    ],
+    "hiring_roles": [
+      "Python Developer",
+      "DevOps Engineer",
+      "Mobile Developer",
+      "Data Engineer"
+    ],
+    "avg_salary_range": "20000-40000 EGP",
+    "company_benefits": [
+      "Health insurance",
+      "Flexible hours",
+      "Learning stipend",
+      "Performance bonuses"
+    ],
+    "interview_process": [
+      "Phone screening",
+      "Technical test",
+      "Panel interview",
+      "Culture fit"
+    ],
+    "glassdoor_rating": 4.3,
+    "website": "fawry.com"
+  },
+  {
+    "company_name": "Instabug",
+    "industry": "Developer Tools",
+    "size": "Small (100-500 employees)",
+    "locations": [
+      "Cairo",
+      "Remote"
+    ],
+    "tech_stack": [
+      "React Native",
+      "Node.js",
+      "MongoDB",
+      "React",
+      "Kubernetes"
+    ],
+    "hiring_roles": [
+      "Mobile Developer",
+      "Frontend Developer",
+      "Backend Developer",
+      "DevOps Engineer"
+    ],
+    "avg_salary_range": "22000-42000 EGP",
+    "company_benefits": [
+      "Remote work",
+      "Health insurance",
+      "Learning budget",
+      "Equity options"
+    ],
+    "interview_process": [
+      "Application review",
+      "Technical challenge",
+      "Team interview",
+      "Founder interview"
+    ],
+    "glassdoor_rating": 4.6,
+    "website": "instabug.com"
+  },
+  {
+    "company_name": "Swvl",
+    "industry": "Transportation",
+    "size": "Medium (500-1000 employees)",
+    "locations": [
+      "Cairo",
+      "Dubai",
+      "Remote"
+    ],
+    "tech_stack": [
+      "React",
+      "Node.js",
+      "Python",
+      "AWS",
+      "MongoDB",
+      "Redis"
+    ],
+    "hiring_roles": [
+      "Full Stack Developer",
+      "Data Analyst",
+      "Mobile Developer",
+      "Backend Developer"
+    ],
+    "avg_salary_range": "18000-35000 EGP",
+    "company_benefits": [
+      "Stock options",
+      "Health insurance",
+      "Flexible work",
+      "Career development"
+    ],
+    "interview_process": [
+      "Recruiter call",
+      "Technical assessment",
+      "Manager interview",
+      "Executive interview"
+    ],
+    "glassdoor_rating": 3.9,
+    "website": "swvl.com"
+  },
+  {
+    "company_name": "Robusta",
+    "industry": "Software Development",
+    "size": "Medium (200-500 employees)",
+    "locations": [
+      "Alexandria",
+      "Cairo"
+    ],
+    "tech_stack": [
+      "React",
+      "Node.js",
+      "Python",
+      "PostgreSQL",
+      "Docker",
+      "AWS"
+    ],
+    "hiring_roles": [
+      "Full Stack Developer",
+      "React Developer",
+      "Python Developer",
+      "DevOps Engineer"
+    ],
+    "avg_salary_range": "18000-32000 EGP",
+    "company_benefits": [
+      "Work-life balance",
+      "Health insurance",
+      "Training programs",
+      "Team building"
+    ],
+    "interview_process": [
+      "Portfolio review",
+      "Technical interview",
+      "Problem solving",
+      "Team fit interview"
+    ],
+    "glassdoor_rating": 4.2,
+    "website": "robustastudio.com"
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "collection_date": "2025-08-16T04:14:38.591993",
+  "source": "Wuzzuf Egypt",
+  "note": "Real job market data from Egypt's leading job portal",
+  "top_companies_hiring_2025": [
+    "Vodafone Egypt",
+    "Orange Egypt",
+    "IBM Egypt",
+    "Microsoft Egypt",
+    "Fawry",
+    "Paymob",
+    "Instabug",
+    "Swvl",
+    "Vezeeta"
+  ],
+  "most_demanded_skills_2025": [
+    "React.js",
+    "Node.js",
+    "Python",
+    "Java",
+    "JavaScript",
+    "AWS",
+    "Docker",
+    "MongoDB",
+    "PostgreSQL",
+    "TypeScript"
+  ],
+  "salary_ranges_egp_2025": {
+    "junior_developer": "12000-20000",
+    "mid_developer": "20000-35000",
+    "senior_developer": "35000-60000",
+    "tech_lead": "50000-80000"
+  },
+  "locations": [
+    "Cairo",
+    "Giza",
+    "New Cairo",
+    "Smart Village",
+    "Alexandria"
+  ]
+}

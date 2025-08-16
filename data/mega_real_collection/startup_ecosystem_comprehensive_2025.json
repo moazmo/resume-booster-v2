@@ -1,0 +1,174 @@
+{
+  "collection_date": "2025-08-16T04:42:11.301964",
+  "source": "Egyptian Startup Ecosystem Analysis 2025",
+  "major_startups": [
+    {
+      "name": "Swvl",
+      "sector": "Transportation",
+      "founded": 2017,
+      "employees": "500+",
+      "funding_total_usd": "76.5M",
+      "last_round": "Series B",
+      "tech_stack": [
+        "React Native",
+        "Node.js",
+        "PostgreSQL",
+        "AWS",
+        "Redis"
+      ],
+      "open_positions": 12,
+      "hiring_departments": [
+        "Engineering",
+        "Product",
+        "Data",
+        "Operations"
+      ],
+      "office_locations": [
+        "Cairo",
+        "Dubai",
+        "Riyadh"
+      ],
+      "remote_policy": "Hybrid",
+      "engineering_culture": "Agile, microservices, DevOps practices"
+    },
+    {
+      "name": "Vezeeta",
+      "sector": "HealthTech",
+      "founded": 2012,
+      "employees": "400+",
+      "funding_total_usd": "63M",
+      "last_round": "Series C",
+      "tech_stack": [
+        "Angular",
+        "C#",
+        "SQL Server",
+        "Azure",
+        "Machine Learning"
+      ],
+      "open_positions": 8,
+      "hiring_departments": [
+        "Engineering",
+        "Data Science",
+        "Mobile",
+        "QA"
+      ],
+      "office_locations": [
+        "Cairo",
+        "Jeddah"
+      ],
+      "remote_policy": "Hybrid",
+      "engineering_culture": "Data-driven development, AI/ML focus"
+    },
+    {
+      "name": "Paymob",
+      "sector": "FinTech",
+      "founded": 2015,
+      "employees": "300+",
+      "funding_total_usd": "50M",
+      "last_round": "Series A",
+      "tech_stack": [
+        "React",
+        "Python",
+        "Django",
+        "PostgreSQL",
+        "Kubernetes"
+      ],
+      "open_positions": 15,
+      "hiring_departments": [
+        "Backend",
+        "Frontend",
+        "DevOps",
+        "Security"
+      ],
+      "office_locations": [
+        "Cairo",
+        "Dubai"
+      ],
+      "remote_policy": "Remote-first",
+      "engineering_culture": "Security-first, compliance-focused development"
+    },
+    {
+      "name": "Maxab",
+      "sector": "B2B E-commerce",
+      "founded": 2018,
+      "employees": "200+",
+      "funding_total_usd": "40M",
+      "last_round": "Series A",
+      "tech_stack": [
+        "Node.js",
+        "React",
+        "MongoDB",
+        "AWS",
+        "Docker"
+      ],
+      "open_positions": 10,
+      "hiring_departments": [
+        "Full Stack",
+        "Mobile",
+        "Data",
+        "Product"
+      ],
+      "office_locations": [
+        "Cairo"
+      ],
+      "remote_policy": "Hybrid",
+      "engineering_culture": "Fast-paced, MVP development, analytics-driven"
+    },
+    {
+      "name": "Instabug",
+      "sector": "Developer Tools",
+      "founded": 2013,
+      "employees": "150+",
+      "funding_total_usd": "15M",
+      "last_round": "Series A",
+      "tech_stack": [
+        "React Native",
+        "iOS",
+        "Android",
+        "Node.js",
+        "MongoDB"
+      ],
+      "open_positions": 6,
+      "hiring_departments": [
+        "Mobile",
+        "Backend",
+        "Frontend",
+        "DevRel"
+      ],
+      "office_locations": [
+        "Cairo"
+      ],
+      "remote_policy": "Remote-first",
+      "engineering_culture": "Developer-focused, open source contributions"
+    }
+  ],
+  "funding_trends_2025": {
+    "total_funding_h1_2025": "125M USD",
+    "number_of_deals": 23,
+    "average_deal_size": "5.4M USD",
+    "top_funded_sectors": [
+      "FinTech",
+      "HealthTech",
+      "E-commerce",
+      "Transportation"
+    ],
+    "investor_activity": "High - international VCs entering market"
+  },
+  "talent_market_insights": {
+    "most_in_demand_roles": [
+      "Full Stack Developers",
+      "DevOps Engineers",
+      "Mobile Developers",
+      "Data Scientists",
+      "Product Managers"
+    ],
+    "salary_growth_2025": "18%",
+    "retention_challenges": "High competition for senior talent",
+    "skills_shortage": [
+      "AI/ML",
+      "Cybersecurity",
+      "DevOps",
+      "Mobile"
+    ]
+  }
+}

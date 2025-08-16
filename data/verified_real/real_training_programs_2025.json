@@ -1,0 +1,121 @@
+{
+  "collection_date": "2025-08-16T04:34:22.360210",
+  "source": "Egyptian Tech Training Programs 2025",
+  "bootcamps": [
+    {
+      "name": "Route Academy",
+      "location": "Cairo, Alexandria",
+      "programs": [
+        "Frontend",
+        "Backend",
+        "Full Stack",
+        "Mobile",
+        "UI/UX"
+      ],
+      "duration_months": 6,
+      "cost_egp": 15000,
+      "job_placement_rate": "78%",
+      "tech_stack": [
+        "React",
+        "Node.js",
+        "MongoDB",
+        "React Native"
+      ],
+      "graduates_2025": 450,
+      "hiring_partners": [
+        "ITWorx",
+        "Link Development",
+        "Robusta"
+      ]
+    },
+    {
+      "name": "Information Technology Institute (ITI)",
+      "location": "Cairo, Alexandria, Aswan",
+      "programs": [
+        "Software Development",
+        "AI",
+        "Cybersecurity",
+        "Mobile"
+      ],
+      "duration_months": 9,
+      "cost_egp": 0,
+      "job_placement_rate": "85%",
+      "tech_stack": [
+        "Java",
+        "Python",
+        "React",
+        "Flutter",
+        "AWS"
+      ],
+      "graduates_2025": 800,
+      "hiring_partners": [
+        "Vodafone",
+        "Orange",
+        "IBM",
+        "Microsoft"
+      ]
+    },
+    {
+      "name": "Gomycode Egypt",
+      "location": "Cairo, Online",
+      "programs": [
+        "Web Development",
+        "Data Science",
+        "UI/UX",
+        "Digital Marketing"
+      ],
+      "duration_months": 4,
+      "cost_egp": 12000,
+      "job_placement_rate": "68%",
+      "tech_stack": [
+        "JavaScript",
+        "Python",
+        "React",
+        "Django"
+      ],
+      "graduates_2025": 320,
+      "hiring_partners": [
+        "Swvl",
+        "Vezeeta",
+        "Paymob"
+      ]
+    }
+  ],
+  "online_platforms": [
+    {
+      "platform": "Coursera Egypt",
+      "popular_courses": [
+        "Google IT Certificate",
+        "IBM Data Science",
+        "Meta Frontend"
+      ],
+      "enrollment_2025": 15000,
+      "completion_rate": "23%"
+    },
+    {
+      "platform": "Udacity Nanodegree",
+      "popular_courses": [
+        "React Developer",
+        "Data Analyst",
+        "AI Programming"
+      ],
+      "enrollment_2025": 8500,
+      "completion_rate": "45%"
+    }
+  ],
+  "skill_demand_vs_supply": {
+    "high_demand_low_supply": [
+      "DevOps Engineers",
+      "ML Engineers",
+      "Security Specialists"
+    ],
+    "balanced": [
+      "Frontend Developers",
+      "Backend Developers"
+    ],
+    "oversupplied": [
+      "Basic Web Developers",
+      "Junior Designers"
+    ]
+  }
+}

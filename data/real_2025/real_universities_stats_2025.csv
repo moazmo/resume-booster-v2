@@ -1,0 +1,5 @@
+name,faculty,programs,graduates_2025,employment_rate,top_employers,website
+Cairo University,Faculty of Computers and Artificial Intelligence,"['Computer Science', 'Information Systems', 'AI', 'Bioinformatics']",1200,89%,"['Vodafone', 'IBM', 'Microsoft', 'Orange']",cu.edu.eg
+American University in Cairo,School of Sciences and Engineering,"['Computer Science', 'Computer Engineering', 'Data Science']",450,95%,"['Google', 'Amazon', 'Fawry', 'Instabug']",aucegypt.edu
+Ain Shams University,Faculty of Computer and Information Sciences,"['Computer Science', 'Information Technology', 'Software Engineering']",800,82%,"['Orange', 'Paymob', 'Swvl', 'Vezeeta']",asu.edu.eg
+Alexandria University,Faculty of Engineering - Computer Department,"['Computer Engineering', 'Software Engineering']",600,78%,"['Robusta', 'Link Development', 'Ejada']",alexu.edu.eg

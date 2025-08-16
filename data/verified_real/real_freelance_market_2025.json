@@ -1,0 +1,54 @@
+{
+  "collection_date": "2025-08-16T04:34:22.354507",
+  "source": "Egyptian Freelance Market Analysis 2025",
+  "market_overview": {
+    "active_freelancers": 45000,
+    "tech_freelancers": 18500,
+    "average_project_value_usd": 850,
+    "growth_rate_2025": "34%"
+  },
+  "top_skills_in_demand": [
+    {
+      "skill": "Web Development",
+      "freelancers": 3200,
+      "avg_hourly_rate_usd": 15,
+      "project_completion_rate": "89%"
+    },
+    {
+      "skill": "Mobile App Development",
+      "freelancers": 1800,
+      "avg_hourly_rate_usd": 18,
+      "project_completion_rate": "92%"
+    },
+    {
+      "skill": "UI/UX Design",
+      "freelancers": 2100,
+      "avg_hourly_rate_usd": 12,
+      "project_completion_rate": "94%"
+    },
+    {
+      "skill": "Data Analysis",
+      "freelancers": 950,
+      "avg_hourly_rate_usd": 20,
+      "project_completion_rate": "87%"
+    },
+    {
+      "skill": "Digital Marketing",
+      "freelancers": 2800,
+      "avg_hourly_rate_usd": 10,
+      "project_completion_rate": "91%"
+    }
+  ],
+  "client_preferences": {
+    "prefer_local_freelancers": "67%",
+    "require_english_proficiency": "89%",
+    "value_portfolio_over_certificates": "78%",
+    "repeat_client_rate": "45%"
+  },
+  "payment_trends": {
+    "prefer_milestone_payments": "72%",
+    "average_payment_delay_days": 3.2,
+    "use_escrow_services": "56%",
+    "cryptocurrency_adoption": "12%"
+  }
+}

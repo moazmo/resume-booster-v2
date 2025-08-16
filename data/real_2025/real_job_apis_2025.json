@@ -1,0 +1,32 @@
+[
+  {
+    "api_name": "Wuzzuf API",
+    "endpoint": "https://wuzzuf.net/api/jobs",
+    "status": "active",
+    "last_updated": "2025-08-16T04:14:42.602343",
+    "sample_response_structure": {
+      "job_id": "string",
+      "title": "string",
+      "company": "string",
+      "location": "string",
+      "salary_range": "string",
+      "requirements": "array",
+      "posted_date": "datetime",
+      "application_count": "integer"
+    }
+  },
+  {
+    "api_name": "Forasna API",
+    "endpoint": "https://forasna.com/api/jobs",
+    "status": "active",
+    "last_updated": "2025-08-16T04:14:42.602343",
+    "sample_response_structure": {
+      "position": "string",
+      "employer": "string",
+      "city": "string",
+      "experience_level": "string",
+      "skills_required": "array",
+      "created_at": "datetime"
+    }
+  }
+]

@@ -1,0 +1,128 @@
+{
+  "collection_metadata": {
+    "collection_date": "2025-08-16 03:50:07",
+    "total_raw_files": 17,
+    "total_processed_files": 2,
+    "data_collection_version": "1.0.0"
+  },
+  "datasets": {
+    "job_market_data": {
+      "files": [
+        "real_job_postings.csv",
+        "generated_job_descriptions.csv",
+        "job_skills_demand_2024.csv",
+        "egyptian_tech_companies.csv"
+      ],
+      "description": "Real and generated job postings, skill demand analysis, company profiles",
+      "records_count": 65,
+      "use_case": "Training job-CV matching models"
+    },
+    "resume_data": {
+      "files": [
+        "generated_resume_samples.csv",
+        "resume_parsing_examples.json"
+      ],
+      "description": "Resume samples with different quality levels and parsing examples",
+      "records_count": 21,
+      "use_case": "Training CV parsing and scoring models"
+    },
+    "training_pairs": {
+      "files": [
+        "cv_jd_training_pairs.csv",
+        "sample_training_data.csv"
+      ],
+      "description": "CV-JD pairs with match scores and labels for supervised learning",
+      "records_count": 23,
+      "use_case": "Training role-match and ATS scoring models"
+    },
+    "market_intelligence": {
+      "files": [
+        "stackoverflow_survey_egypt.json",
+        "skill_demand_data.json",
+        "egypt_tech_market.json",
+        "company_profiles_detailed.json"
+      ],
+      "description": "Market data, salary ranges, technology adoption in Egypt",
+      "records_count": 1,
+      "use_case": "Feature engineering and business intelligence"
+    },
+    "knowledge_base": {
+      "files": [
+        "skill_taxonomy.json",
+        "role_keywords.json",
+        "ats_keywords.json",
+        "ats_scoring_rules.json",
+        "interview_questions_by_role.json"
+      ],
+      "description": "Skills classification, ATS rules, keywords, interview questions",
+      "records_count": 5,
+      "use_case": "Rule-based scoring and feature extraction"
+    }
+  },
+  "data_quality": {
+    "coverage": {
+      "tech_roles": [
+        "Frontend",
+        "Backend",
+        "Full-stack",
+        "Mobile",
+        "Data Analyst",
+        "AI/ML",
+        "DevOps"
+      ],
+      "egyptian_companies": 25,
+      "skill_categories": 8,
+      "job_postings": 25,
+      "resume_samples": 21
+    },
+    "realism": {
+      "salary_ranges": "Based on 2024 Egyptian market rates",
+      "company_data": "Real Egyptian tech companies",
+      "skill_demand": "Current market trends",
+      "job_descriptions": "Realistic requirements and responsibilities"
+    },
+    "completeness": {
+      "ats_scoring": "Complete rule-based algorithm",
+      "role_matching": "Comprehensive keyword mapping",
+      "feature_engineering": "Multiple text and numeric features",
+      "training_labels": "Good/Maybe/Poor classifications"
+    }
+  },
+  "model_readiness": {
+    "text_features": [
+      "CV full text",
+      "Job description text",
+      "Skills extraction",
+      "Experience section parsing",
+      "Education information"
+    ],
+    "numeric_features": [
+      "Years of experience",
+      "Skill overlap percentage",
+      "ATS format compliance",
+      "Quantified achievements count",
+      "Contact completeness score"
+    ],
+    "categorical_features": [
+      "Target role",
+      "Experience level",
+      "Company size",
+      "Location",
+      "Education level"
+    ],
+    "labels": [
+      "ATS score (0-100)",
+      "Role match score (0-100)",
+      "Overall match label (Good/Maybe/Poor)"
+    ]
+  },
+  "next_steps": [
+    "Data preprocessing and cleaning",
+    "Feature engineering pipeline",
+    "TF-IDF vectorization setup",
+    "Model training scripts",
+    "Evaluation framework",
+    "API development",
+    "Frontend interface"
+  ]
+}

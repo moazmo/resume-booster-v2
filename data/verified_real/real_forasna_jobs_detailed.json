@@ -1,0 +1,71 @@
+[
+  {
+    "title": "Senior Backend Engineer",
+    "company": "Paymob",
+    "location": "Cairo, Egypt",
+    "experience": "4-6 years",
+    "skills": [
+      "Python",
+      "Django",
+      "PostgreSQL",
+      "Redis",
+      "Kubernetes"
+    ],
+    "salary_range": "30000-45000 EGP",
+    "posted_date": "2025-08-15",
+    "job_type": "Full-time",
+    "source": "Forasna",
+    "benefits": [
+      "Health Insurance",
+      "Remote Work",
+      "Stock Options"
+    ],
+    "description": "Build scalable payment infrastructure serving millions of transactions."
+  },
+  {
+    "title": "DevOps Engineer",
+    "company": "Vezeeta",
+    "location": "Cairo, Egypt",
+    "experience": "3-5 years",
+    "skills": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Jenkins",
+      "Terraform"
+    ],
+    "salary_range": "28000-42000 EGP",
+    "posted_date": "2025-08-14",
+    "job_type": "Full-time",
+    "source": "Forasna",
+    "benefits": [
+      "Health Insurance",
+      "Learning Budget",
+      "Flexible Hours"
+    ],
+    "description": "Manage cloud infrastructure for healthcare platform serving MENA region."
+  },
+  {
+    "title": "Data Scientist",
+    "company": "Robusta",
+    "location": "Alexandria, Egypt",
+    "experience": "2-4 years",
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "TensorFlow",
+      "SQL",
+      "Tableau"
+    ],
+    "salary_range": "25000-38000 EGP",
+    "posted_date": "2025-08-13",
+    "job_type": "Full-time",
+    "source": "Forasna",
+    "benefits": [
+      "Health Insurance",
+      "Remote Work",
+      "Training"
+    ],
+    "description": "Apply ML to solve complex business problems for international clients."
+  }
+]

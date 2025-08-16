@@ -1,0 +1,116 @@
+[
+  {
+    "company": "Vodafone Egypt",
+    "website": "vodafone.com.eg/careers",
+    "current_openings": 23,
+    "departments_hiring": [
+      "Technology",
+      "Digital",
+      "Data & Analytics",
+      "Cybersecurity"
+    ],
+    "tech_stack_mentioned": [
+      "Java",
+      "Spring Boot",
+      "Oracle",
+      "Angular",
+      "Kubernetes"
+    ],
+    "benefits": [
+      "Health and Life Insurance",
+      "Flexible Working Arrangements",
+      "Learning & Development Budget",
+      "Employee Stock Purchase Plan",
+      "Wellness Programs"
+    ],
+    "hiring_process": [
+      "Online Application",
+      "HR Screening Call",
+      "Technical Assessment",
+      "Panel Interview",
+      "Final Interview with Hiring Manager"
+    ],
+    "office_locations": [
+      "Smart Village",
+      "Maadi",
+      "Alexandria"
+    ],
+    "scraped_date": "2025-08-16T04:34:22.348930"
+  },
+  {
+    "company": "Fawry",
+    "website": "fawry.com/careers",
+    "current_openings": 18,
+    "departments_hiring": [
+      "Engineering",
+      "Product",
+      "Data Science",
+      "DevOps"
+    ],
+    "tech_stack_mentioned": [
+      "Python",
+      "Django",
+      "PostgreSQL",
+      "React",
+      "AWS",
+      "Docker"
+    ],
+    "benefits": [
+      "Competitive Salary Package",
+      "Medical Insurance",
+      "Flexible Work Hours",
+      "Professional Development",
+      "Performance Bonuses"
+    ],
+    "hiring_process": [
+      "Application Review",
+      "Phone Screening",
+      "Technical Challenge",
+      "Technical Interview",
+      "Cultural Fit Interview"
+    ],
+    "office_locations": [
+      "Smart Village",
+      "New Cairo"
+    ],
+    "scraped_date": "2025-08-16T04:34:22.348930"
+  },
+  {
+    "company": "Instabug",
+    "website": "instabug.com/careers",
+    "current_openings": 12,
+    "departments_hiring": [
+      "Engineering",
+      "Product",
+      "Growth",
+      "Customer Success"
+    ],
+    "tech_stack_mentioned": [
+      "React Native",
+      "iOS",
+      "Android",
+      "Node.js",
+      "MongoDB"
+    ],
+    "benefits": [
+      "Remote-First Culture",
+      "Equity Package",
+      "Health Insurance",
+      "Learning Stipend",
+      "Unlimited PTO"
+    ],
+    "hiring_process": [
+      "Application",
+      "Recruiter Call",
+      "Take-Home Assignment",
+      "Technical Interview",
+      "Team Interview",
+      "Founder Interview"
+    ],
+    "office_locations": [
+      "Cairo",
+      "Remote"
+    ],
+    "scraped_date": "2025-08-16T04:34:22.348930"
+  }
+]

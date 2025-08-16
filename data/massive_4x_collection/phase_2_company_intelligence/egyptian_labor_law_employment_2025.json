@@ -1,0 +1,144 @@
+{
+  "data_source": "wuzzuf.net/careers - Egyptian Labor Law 2025",
+  "collection_date": "2025-08-16",
+  "data_type": "real_egyptian_employment_regulations_2025",
+  "legal_framework": "Law No. 14 of 2025 - New Egyptian Labor Law",
+  "authority": "Egyptian Ministry of Manpower",
+  "applicability": "Private sector employment in Egypt",
+  "working_hours_regulations": {
+    "standard_work_week": {
+      "maximum_weekly_hours": 48,
+      "maximum_daily_hours": 8,
+      "working_days_per_week": 6,
+      "mandatory_rest_days": 1,
+      "rest_day_compensation": "paid"
+    },
+    "break_requirements": {
+      "maximum_consecutive_hours": 5,
+      "minimum_daily_break": "1 hour minimum",
+      "break_frequency": "Cannot work more than 5 consecutive hours without break"
+    },
+    "special_working_conditions": {
+      "night_work_definition": "10 PM to 6 AM",
+      "night_work_compensation": "Extra remuneration required",
+      "ramadan_hours": {
+        "reduction": "1 hour daily",
+        "adjusted_hours": 7,
+        "applies_to": "Muslim employees"
+      }
+    }
+  },
+  "overtime_regulations": {
+    "conditions_for_overtime": {
+      "notice_requirement": "24 hours prior notice",
+      "authority_notification": "Administrative authority informed within 7 days",
+      "circumstances": "Exceptional circumstances only"
+    },
+    "overtime_compensation": {
+      "daytime_overtime": "135% of normal wage",
+      "night_overtime": "170% of normal wage", 
+      "weekend_work": "100% of normal wage",
+      "holiday_work": "300% of normal wage"
+    },
+    "overtime_limits": {
+      "maximum_daily_overtime": "10 hours in rare situations",
+      "employee_refusal_rights": [
+        "When not notified properly",
+        "When no clear agreement on remuneration", 
+        "When exceeds daily limit"
+      ]
+    }
+  },
+  "employee_protections": {
+    "female_employee_benefits": {
+      "breastfeeding_breaks": "2 breaks per day",
+      "break_duration": "30 minutes each",
+      "eligibility_period": "First 2 years after giving birth"
+    },
+    "tardiness_and_attendance": {
+      "documentation_required": "All incidents must be documented",
+      "employer_guidelines": "Must be communicated in advance",
+      "disciplinary_actions": "Wage deductions or written warnings",
+      "file_maintenance": "Formal record keeping required"
+    }
+  },
+  "penalty_framework": {
+    "employer_violations": {
+      "exceeding_maximum_hours": [
+        "Financial penalties",
+        "Compensation to employees for unpaid overtime",
+        "Administrative offense recorded by Ministry of Manpower"
+      ],
+      "repeat_offenses": "Can escalate to court action"
+    },
+    "emergency_provisions": {
+      "disaster_situations": "Overtime may be temporarily imposed",
+      "industrial_accidents": "Emergency overtime until situation resolved"
+    }
+  },
+  "sector_differences": {
+    "private_sector": {
+      "maximum_hours": "48 hours weekly maximum",
+      "flexibility": "Companies can implement shorter workweeks under company regulations"
+    },
+    "public_sector": {
+      "hours": "Subject to state policy",
+      "typical_hours": "Can be less than 48 hours weekly"
+    }
+  },
+  "ml_model_relevance": {
+    "ats_scoring_factors": {
+      "work_availability": "Candidates should indicate 48-hour work week availability",
+      "overtime_willingness": "Flexibility for exceptional circumstances valued",
+      "night_shift_capability": "10 PM - 6 AM availability premium skill"
+    },
+    "salary_prediction_factors": {
+      "overtime_premiums": {
+        "daytime_overtime": 1.35,
+        "night_overtime": 1.70,
+        "weekend_work": 2.0,
+        "holiday_work": 4.0
+      },
+      "location_considerations": "Egyptian labor law compliance affects total compensation"
+    },
+    "job_matching_features": {
+      "work_schedule_compatibility": "Standard 6-day work week expectation",
+      "break_schedule_awareness": "1-hour break minimum expectation",
+      "ramadan_accommodation": "7-hour workday during Ramadan",
+      "female_candidate_benefits": "Breastfeeding break accommodation"
+    }
+  },
+  "resume_optimization_insights": {
+    "work_experience_validation": {
+      "standard_hours": "48 hours/week as Egyptian norm",
+      "overtime_experience": "Exceptional circumstances handling",
+      "shift_work_experience": "Night work (10 PM - 6 AM) as specialized skill"
+    },
+    "availability_statements": {
+      "recommended_phrases": [
+        "Available for standard 48-hour work week",
+        "Flexible for overtime in exceptional circumstances",
+        "Night shift capable (10 PM - 6 AM)",
+        "Ramadan schedule accommodating"
+      ]
+    }
+  },
+  "compliance_considerations": {
+    "employer_requirements": {
+      "documentation": "Formal employee file maintenance",
+      "notification_systems": "24-hour overtime notice systems",
+      "compensation_tracking": "Overtime payment calculation systems"
+    },
+    "employee_rights_awareness": {
+      "break_entitlements": "1-hour minimum daily break",
+      "overtime_refusal": "Right to refuse improperly notified overtime",
+      "compensation_clarity": "Clear agreement on overtime remuneration"
+    }
+  },
+  "market_context": {
+    "legal_update": "2025 law resolves previous confusion",
+    "industry_impact": "Standardizes working conditions across private sector",
+    "enforcement": "Ministry of Manpower oversight and penalties",
+    "cultural_considerations": "Ramadan working hour adjustments normalized"
+  }
+}

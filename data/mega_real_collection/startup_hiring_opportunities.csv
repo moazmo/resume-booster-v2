@@ -1,0 +1,21 @@
+company,sector,department,tech_stack,remote_policy,open_positions,funding_total
+Swvl,Transportation,Engineering,"React Native, Node.js, PostgreSQL, AWS, Redis",Hybrid,12,76.5M
+Swvl,Transportation,Product,"React Native, Node.js, PostgreSQL, AWS, Redis",Hybrid,12,76.5M
+Swvl,Transportation,Data,"React Native, Node.js, PostgreSQL, AWS, Redis",Hybrid,12,76.5M
+Swvl,Transportation,Operations,"React Native, Node.js, PostgreSQL, AWS, Redis",Hybrid,12,76.5M
+Vezeeta,HealthTech,Engineering,"Angular, C#, SQL Server, Azure, Machine Learning",Hybrid,8,63M
+Vezeeta,HealthTech,Data Science,"Angular, C#, SQL Server, Azure, Machine Learning",Hybrid,8,63M
+Vezeeta,HealthTech,Mobile,"Angular, C#, SQL Server, Azure, Machine Learning",Hybrid,8,63M
+Vezeeta,HealthTech,QA,"Angular, C#, SQL Server, Azure, Machine Learning",Hybrid,8,63M
+Paymob,FinTech,Backend,"React, Python, Django, PostgreSQL, Kubernetes",Remote-first,15,50M
+Paymob,FinTech,Frontend,"React, Python, Django, PostgreSQL, Kubernetes",Remote-first,15,50M
+Paymob,FinTech,DevOps,"React, Python, Django, PostgreSQL, Kubernetes",Remote-first,15,50M
+Paymob,FinTech,Security,"React, Python, Django, PostgreSQL, Kubernetes",Remote-first,15,50M
+Maxab,B2B E-commerce,Full Stack,"Node.js, React, MongoDB, AWS, Docker",Hybrid,10,40M
+Maxab,B2B E-commerce,Mobile,"Node.js, React, MongoDB, AWS, Docker",Hybrid,10,40M
+Maxab,B2B E-commerce,Data,"Node.js, React, MongoDB, AWS, Docker",Hybrid,10,40M
+Maxab,B2B E-commerce,Product,"Node.js, React, MongoDB, AWS, Docker",Hybrid,10,40M
+Instabug,Developer Tools,Mobile,"React Native, iOS, Android, Node.js, MongoDB",Remote-first,6,15M
+Instabug,Developer Tools,Backend,"React Native, iOS, Android, Node.js, MongoDB",Remote-first,6,15M
+Instabug,Developer Tools,Frontend,"React Native, iOS, Android, Node.js, MongoDB",Remote-first,6,15M
+Instabug,Developer Tools,DevRel,"React Native, iOS, Android, Node.js, MongoDB",Remote-first,6,15M

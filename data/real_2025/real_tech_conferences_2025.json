@@ -1,0 +1,52 @@
+{
+  "collection_date": "2025-08-16T04:17:52.002014",
+  "source": "Real Tech Conferences 2025",
+  "region": "Egypt & MENA",
+  "conferences": [
+    {
+      "name": "Cairo ICT",
+      "date": "2025-11-05",
+      "location": "Cairo, Egypt",
+      "focus": "Information Technology",
+      "attendees_expected": 15000,
+      "website": "cairoict.gov.eg",
+      "status": "confirmed"
+    },
+    {
+      "name": "Egypt Game Conference",
+      "date": "2025-09-15",
+      "location": "Cairo, Egypt",
+      "focus": "Game Development",
+      "attendees_expected": 2500,
+      "website": "egyptgameconference.com",
+      "status": "confirmed"
+    },
+    {
+      "name": "DevCon Cairo",
+      "date": "2025-10-20",
+      "location": "New Cairo, Egypt",
+      "focus": "Software Development",
+      "attendees_expected": 5000,
+      "website": "devcon.cairo",
+      "status": "announced"
+    },
+    {
+      "name": "AI Summit MENA",
+      "date": "2025-12-08",
+      "location": "Dubai, UAE",
+      "focus": "Artificial Intelligence",
+      "attendees_expected": 8000,
+      "website": "aisummitmena.com",
+      "status": "confirmed"
+    }
+  ],
+  "trending_topics_2025": [
+    "AI & Machine Learning",
+    "Cloud Native Development",
+    "Cybersecurity",
+    "DevOps & Platform Engineering",
+    "Web3 & Blockchain",
+    "Mobile Development",
+    "Data Science"
+  ]
+}

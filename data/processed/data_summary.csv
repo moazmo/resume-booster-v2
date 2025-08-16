@@ -1,0 +1,6 @@
+category,file_count,description,use_case
+job_market_data,4,"Real and generated job postings, skill demand analysis, company profiles",Training job-CV matching models
+resume_data,2,Resume samples with different quality levels and parsing examples,Training CV parsing and scoring models
+training_pairs,2,CV-JD pairs with match scores and labels for supervised learning,Training role-match and ATS scoring models
+market_intelligence,4,"Market data, salary ranges, technology adoption in Egypt",Feature engineering and business intelligence
+knowledge_base,5,"Skills classification, ATS rules, keywords, interview questions",Rule-based scoring and feature extraction

@@ -1,0 +1,540 @@
+job_id,title,company,role_category,location,experience_level,employment_type,salary_range,requirements,responsibilities,nice_to_have,posted_date,application_deadline,job_description_text
+frontend_developer_1,JavaScript Developer,Robusta,frontend_developer,Cairo,Senior,Contract,"12,000 - 35,000","[""Bachelor's degree in Computer Science or related field"", 'Experience with HTML5, CSS3, and responsive design', 'Experience with version control (Git)', '3+ years of experience in frontend development', 'Familiarity with build tools (Webpack, Vite)']","['Optimize applications for maximum speed and scalability', 'Write clean, maintainable, and well-documented code', 'Build reusable components and front-end libraries', 'Ensure cross-browser compatibility and responsive design', 'Participate in code reviews and team meetings', 'Develop user-facing features using React.js']","['Knowledge of CSS preprocessors (Sass, Less)', 'Understanding of accessibility standards', 'Experience with TypeScript', 'Familiarity with testing frameworks (Jest, Cypress)']",2025-07-20,2025-09-12,"JavaScript Developer - Robusta
+
+Location: Cairo
+Experience Level: Senior
+Employment Type: Contract
+
+Job Requirements:
+• Bachelor's degree in Computer Science or related field
+• Experience with HTML5, CSS3, and responsive design
+• Experience with version control (Git)
+• 3+ years of experience in frontend development
+• Familiarity with build tools (Webpack, Vite)
+
+Responsibilities:
+• Optimize applications for maximum speed and scalability
+• Write clean, maintainable, and well-documented code
+• Build reusable components and front-end libraries
+• Ensure cross-browser compatibility and responsive design
+• Participate in code reviews and team meetings
+• Develop user-facing features using React.js
+
+Nice to Have:
+• Knowledge of CSS preprocessors (Sass, Less)
+• Understanding of accessibility standards
+• Experience with TypeScript
+• Familiarity with testing frameworks (Jest, Cypress)
+
+Salary Range: 12,000 - 35,000 EGP
+Application Deadline: 2025-09-12"
+frontend_developer_2,React Developer,Instabug,frontend_developer,Giza,Mid-level,Part-time,"12,000 - 35,000","['3+ years of experience in frontend development', 'Understanding of RESTful APIs', 'Experience with HTML5, CSS3, and responsive design', 'Experience with version control (Git)']","['Optimize applications for maximum speed and scalability', 'Build reusable components and front-end libraries', 'Develop user-facing features using React.js', 'Collaborate with UX/UI designers and backend developers', 'Write clean, maintainable, and well-documented code', 'Participate in code reviews and team meetings']","['Experience with TypeScript', 'Knowledge of CSS preprocessors (Sass, Less)', 'Understanding of accessibility standards']",2025-07-26,2025-09-06,"React Developer - Instabug
+
+Location: Giza
+Experience Level: Mid-level
+Employment Type: Part-time
+
+Job Requirements:
+• 3+ years of experience in frontend development
+• Understanding of RESTful APIs
+• Experience with HTML5, CSS3, and responsive design
+• Experience with version control (Git)
+
+Responsibilities:
+• Optimize applications for maximum speed and scalability
+• Build reusable components and front-end libraries
+• Develop user-facing features using React.js
+• Collaborate with UX/UI designers and backend developers
+• Write clean, maintainable, and well-documented code
+• Participate in code reviews and team meetings
+
+Nice to Have:
+• Experience with TypeScript
+• Knowledge of CSS preprocessors (Sass, Less)
+• Understanding of accessibility standards
+
+Salary Range: 12,000 - 35,000 EGP
+Application Deadline: 2025-09-06"
+frontend_developer_3,Frontend Developer,ITWorx,frontend_developer,Alexandria,Mid-level,Full-time,"12,000 - 35,000","['Proficiency in React.js and modern JavaScript (ES6+)', 'Experience with HTML5, CSS3, and responsive design', 'Familiarity with build tools (Webpack, Vite)', '3+ years of experience in frontend development', 'Experience with version control (Git)', 'Understanding of RESTful APIs']","['Build reusable components and front-end libraries', 'Participate in code reviews and team meetings', 'Collaborate with UX/UI designers and backend developers', 'Write clean, maintainable, and well-documented code']","['Familiarity with testing frameworks (Jest, Cypress)', 'Experience with TypeScript', 'Understanding of accessibility standards']",2025-08-09,2025-09-07,"Frontend Developer - ITWorx
+
+Location: Alexandria
+Experience Level: Mid-level
+Employment Type: Full-time
+
+Job Requirements:
+• Proficiency in React.js and modern JavaScript (ES6+)
+• Experience with HTML5, CSS3, and responsive design
+• Familiarity with build tools (Webpack, Vite)
+• 3+ years of experience in frontend development
+• Experience with version control (Git)
+• Understanding of RESTful APIs
+
+Responsibilities:
+• Build reusable components and front-end libraries
+• Participate in code reviews and team meetings
+• Collaborate with UX/UI designers and backend developers
+• Write clean, maintainable, and well-documented code
+
+Nice to Have:
+• Familiarity with testing frameworks (Jest, Cypress)
+• Experience with TypeScript
+• Understanding of accessibility standards
+
+Salary Range: 12,000 - 35,000 EGP
+Application Deadline: 2025-09-07"
+frontend_developer_4,React Developer,Vodafone Egypt,frontend_developer,New Cairo,Mid-level,Part-time,"12,000 - 35,000","[""Bachelor's degree in Computer Science or related field"", 'Experience with version control (Git)', 'Proficiency in React.js and modern JavaScript (ES6+)', 'Familiarity with build tools (Webpack, Vite)', 'Experience with HTML5, CSS3, and responsive design']","['Ensure cross-browser compatibility and responsive design', 'Build reusable components and front-end libraries', 'Participate in code reviews and team meetings', 'Write clean, maintainable, and well-documented code', 'Develop user-facing features using React.js']","['Experience with TypeScript', 'Familiarity with testing frameworks (Jest, Cypress)', 'Knowledge of CSS preprocessors (Sass, Less)']",2025-07-30,2025-09-10,"React Developer - Vodafone Egypt
+
+Location: New Cairo
+Experience Level: Mid-level
+Employment Type: Part-time
+
+Job Requirements:
+• Bachelor's degree in Computer Science or related field
+• Experience with version control (Git)
+• Proficiency in React.js and modern JavaScript (ES6+)
+• Familiarity with build tools (Webpack, Vite)
+• Experience with HTML5, CSS3, and responsive design
+
+Responsibilities:
+• Ensure cross-browser compatibility and responsive design
+• Build reusable components and front-end libraries
+• Participate in code reviews and team meetings
+• Write clean, maintainable, and well-documented code
+• Develop user-facing features using React.js
+
+Nice to Have:
+• Experience with TypeScript
+• Familiarity with testing frameworks (Jest, Cypress)
+• Knowledge of CSS preprocessors (Sass, Less)
+
+Salary Range: 12,000 - 35,000 EGP
+Application Deadline: 2025-09-10"
+frontend_developer_5,React Developer,Robusta,frontend_developer,Alexandria,Mid-level,Full-time,"12,000 - 35,000","['3+ years of experience in frontend development', 'Proficiency in React.js and modern JavaScript (ES6+)', 'Experience with version control (Git)', 'Familiarity with build tools (Webpack, Vite)']","['Build reusable components and front-end libraries', 'Develop user-facing features using React.js', 'Collaborate with UX/UI designers and backend developers', 'Write clean, maintainable, and well-documented code', 'Optimize applications for maximum speed and scalability', 'Ensure cross-browser compatibility and responsive design']","['Understanding of accessibility standards', 'Knowledge of CSS preprocessors (Sass, Less)', 'Familiarity with testing frameworks (Jest, Cypress)']",2025-08-09,2025-08-23,"React Developer - Robusta
+
+Location: Alexandria
+Experience Level: Mid-level
+Employment Type: Full-time
+
+Job Requirements:
+• 3+ years of experience in frontend development
+• Proficiency in React.js and modern JavaScript (ES6+)
+• Experience with version control (Git)
+• Familiarity with build tools (Webpack, Vite)
+
+Responsibilities:
+• Build reusable components and front-end libraries
+• Develop user-facing features using React.js
+• Collaborate with UX/UI designers and backend developers
+• Write clean, maintainable, and well-documented code
+• Optimize applications for maximum speed and scalability
+• Ensure cross-browser compatibility and responsive design
+
+Nice to Have:
+• Understanding of accessibility standards
+• Knowledge of CSS preprocessors (Sass, Less)
+• Familiarity with testing frameworks (Jest, Cypress)
+
+Salary Range: 12,000 - 35,000 EGP
+Application Deadline: 2025-08-23"
+backend_developer_1,Node.js Developer,IBM Egypt,backend_developer,New Cairo,Junior,Part-time,"15,000 - 40,000","['Strong proficiency in Python/Java/Node.js', ""Bachelor's degree in Computer Science"", 'Familiarity with cloud platforms (AWS, Azure)', '4+ years of backend development experience']","['Collaborate with frontend developers and DevOps team', 'Build and maintain RESTful APIs', 'Monitor and troubleshoot production issues', 'Work with databases and optimize queries', 'Design and develop scalable backend systems']","['Familiarity with CI/CD pipelines', 'Knowledge of message queues (RabbitMQ, Kafka)', 'Understanding of system design principles', 'Experience with containerization (Docker, Kubernetes)']",2025-07-22,2025-09-01,"Node.js Developer - IBM Egypt
+
+Location: New Cairo
+Experience Level: Junior
+Employment Type: Part-time
+
+Job Requirements:
+• Strong proficiency in Python/Java/Node.js
+• Bachelor's degree in Computer Science
+• Familiarity with cloud platforms (AWS, Azure)
+• 4+ years of backend development experience
+
+Responsibilities:
+• Collaborate with frontend developers and DevOps team
+• Build and maintain RESTful APIs
+• Monitor and troubleshoot production issues
+• Work with databases and optimize queries
+• Design and develop scalable backend systems
+
+Nice to Have:
+• Familiarity with CI/CD pipelines
+• Knowledge of message queues (RabbitMQ, Kafka)
+• Understanding of system design principles
+• Experience with containerization (Docker, Kubernetes)
+
+Salary Range: 15,000 - 40,000 EGP
+Application Deadline: 2025-09-01"
+backend_developer_2,Backend Developer,IBM Egypt,backend_developer,Smart Village,Junior,Contract,"15,000 - 40,000","['Strong proficiency in Python/Java/Node.js', ""Bachelor's degree in Computer Science"", '4+ years of backend development experience', 'Knowledge of database design and SQL']","['Design and develop scalable backend systems', 'Work with databases and optimize queries', 'Implement security best practices', 'Build and maintain RESTful APIs', 'Write unit and integration tests', 'Collaborate with frontend developers and DevOps team']","['Knowledge of message queues (RabbitMQ, Kafka)', 'Understanding of system design principles', 'Experience with NoSQL databases']",2025-07-23,2025-09-07,"Backend Developer - IBM Egypt
+
+Location: Smart Village
+Experience Level: Junior
+Employment Type: Contract
+
+Job Requirements:
+• Strong proficiency in Python/Java/Node.js
+• Bachelor's degree in Computer Science
+• 4+ years of backend development experience
+• Knowledge of database design and SQL
+
+Responsibilities:
+• Design and develop scalable backend systems
+• Work with databases and optimize queries
+• Implement security best practices
+• Build and maintain RESTful APIs
+• Write unit and integration tests
+• Collaborate with frontend developers and DevOps team
+
+Nice to Have:
+• Knowledge of message queues (RabbitMQ, Kafka)
+• Understanding of system design principles
+• Experience with NoSQL databases
+
+Salary Range: 15,000 - 40,000 EGP
+Application Deadline: 2025-09-07"
+backend_developer_3,Java Developer,IBM Egypt,backend_developer,Alexandria,Mid-level,Part-time,"15,000 - 40,000","['Strong proficiency in Python/Java/Node.js', 'Experience with RESTful API development', '4+ years of backend development experience', 'Understanding of microservices architecture', 'Experience with web frameworks (Django, Spring Boot, Express)']","['Work with databases and optimize queries', 'Collaborate with frontend developers and DevOps team', 'Monitor and troubleshoot production issues', 'Implement security best practices', 'Write unit and integration tests']","['Understanding of system design principles', 'Experience with NoSQL databases', 'Experience with containerization (Docker, Kubernetes)']",2025-07-31,2025-09-10,"Java Developer - IBM Egypt
+
+Location: Alexandria
+Experience Level: Mid-level
+Employment Type: Part-time
+
+Job Requirements:
+• Strong proficiency in Python/Java/Node.js
+• Experience with RESTful API development
+• 4+ years of backend development experience
+• Understanding of microservices architecture
+• Experience with web frameworks (Django, Spring Boot, Express)
+
+Responsibilities:
+• Work with databases and optimize queries
+• Collaborate with frontend developers and DevOps team
+• Monitor and troubleshoot production issues
+• Implement security best practices
+• Write unit and integration tests
+
+Nice to Have:
+• Understanding of system design principles
+• Experience with NoSQL databases
+• Experience with containerization (Docker, Kubernetes)
+
+Salary Range: 15,000 - 40,000 EGP
+Application Deadline: 2025-09-10"
+backend_developer_4,Python Developer,Xceed,backend_developer,Cairo,Mid-level,Part-time,"15,000 - 40,000","['Familiarity with cloud platforms (AWS, Azure)', ""Bachelor's degree in Computer Science"", 'Strong proficiency in Python/Java/Node.js', 'Understanding of microservices architecture', 'Experience with web frameworks (Django, Spring Boot, Express)', 'Experience with RESTful API development']","['Design and develop scalable backend systems', 'Build and maintain RESTful APIs', 'Write unit and integration tests', 'Work with databases and optimize queries']","['Experience with NoSQL databases', 'Understanding of system design principles']",2025-08-09,2025-09-01,"Python Developer - Xceed
+
+Location: Cairo
+Experience Level: Mid-level
+Employment Type: Part-time
+
+Job Requirements:
+• Familiarity with cloud platforms (AWS, Azure)
+• Bachelor's degree in Computer Science
+• Strong proficiency in Python/Java/Node.js
+• Understanding of microservices architecture
+• Experience with web frameworks (Django, Spring Boot, Express)
+• Experience with RESTful API development
+
+Responsibilities:
+• Design and develop scalable backend systems
+• Build and maintain RESTful APIs
+• Write unit and integration tests
+• Work with databases and optimize queries
+
+Nice to Have:
+• Experience with NoSQL databases
+• Understanding of system design principles
+
+Salary Range: 15,000 - 40,000 EGP
+Application Deadline: 2025-09-01"
+backend_developer_5,Python Developer,Beltone,backend_developer,Smart Village,Senior,Part-time,"15,000 - 40,000","[""Bachelor's degree in Computer Science"", '4+ years of backend development experience', 'Understanding of microservices architecture', 'Familiarity with cloud platforms (AWS, Azure)', 'Experience with web frameworks (Django, Spring Boot, Express)']","['Implement security best practices', 'Monitor and troubleshoot production issues', 'Design and develop scalable backend systems', 'Write unit and integration tests', 'Build and maintain RESTful APIs', 'Work with databases and optimize queries']","['Understanding of system design principles', 'Knowledge of message queues (RabbitMQ, Kafka)', 'Familiarity with CI/CD pipelines', 'Experience with containerization (Docker, Kubernetes)']",2025-08-07,2025-09-10,"Python Developer - Beltone
+
+Location: Smart Village
+Experience Level: Senior
+Employment Type: Part-time
+
+Job Requirements:
+• Bachelor's degree in Computer Science
+• 4+ years of backend development experience
+• Understanding of microservices architecture
+• Familiarity with cloud platforms (AWS, Azure)
+• Experience with web frameworks (Django, Spring Boot, Express)
+
+Responsibilities:
+• Implement security best practices
+• Monitor and troubleshoot production issues
+• Design and develop scalable backend systems
+• Write unit and integration tests
+• Build and maintain RESTful APIs
+• Work with databases and optimize queries
+
+Nice to Have:
+• Understanding of system design principles
+• Knowledge of message queues (RabbitMQ, Kafka)
+• Familiarity with CI/CD pipelines
+• Experience with containerization (Docker, Kubernetes)
+
+Salary Range: 15,000 - 40,000 EGP
+Application Deadline: 2025-09-10"
+data_analyst_1,BI Analyst,Paymob,data_analyst,New Cairo,Senior,Part-time,"10,000 - 28,000","['Proficiency in SQL and data querying', ""Bachelor's degree in Statistics, Mathematics, or related field"", 'Knowledge of statistical analysis and visualization', '2+ years of data analysis experience', 'Experience with Python/R for data analysis']","['Present findings to management and technical teams', 'Collaborate with business teams to understand requirements', 'Create dashboards and reports for stakeholders', 'Analyze large datasets to identify trends and insights']","['Familiarity with cloud analytics platforms', 'Experience with advanced Excel and pivot tables', 'Knowledge of big data tools (Spark, Hadoop)', 'Experience with machine learning algorithms']",2025-07-17,2025-09-08,"BI Analyst - Paymob
+
+Location: New Cairo
+Experience Level: Senior
+Employment Type: Part-time
+
+Job Requirements:
+• Proficiency in SQL and data querying
+• Bachelor's degree in Statistics, Mathematics, or related field
+• Knowledge of statistical analysis and visualization
+• 2+ years of data analysis experience
+• Experience with Python/R for data analysis
+
+Responsibilities:
+• Present findings to management and technical teams
+• Collaborate with business teams to understand requirements
+• Create dashboards and reports for stakeholders
+• Analyze large datasets to identify trends and insights
+
+Nice to Have:
+• Familiarity with cloud analytics platforms
+• Experience with advanced Excel and pivot tables
+• Knowledge of big data tools (Spark, Hadoop)
+• Experience with machine learning algorithms
+
+Salary Range: 10,000 - 28,000 EGP
+Application Deadline: 2025-09-08"
+data_analyst_2,Data Analyst,Fawry,data_analyst,New Cairo,Junior,Full-time,"10,000 - 28,000","[""Bachelor's degree in Statistics, Mathematics, or related field"", 'Experience with Python/R for data analysis', 'Strong analytical and problem-solving skills', 'Knowledge of statistical analysis and visualization', '2+ years of data analysis experience', 'Experience with BI tools (Tableau, Power BI)']","['Analyze large datasets to identify trends and insights', 'Collaborate with business teams to understand requirements', 'Ensure data quality and integrity', 'Create dashboards and reports for stakeholders']","['Experience with advanced Excel and pivot tables', 'Knowledge of big data tools (Spark, Hadoop)', 'Familiarity with cloud analytics platforms', 'Understanding of business intelligence concepts']",2025-07-28,2025-09-09,"Data Analyst - Fawry
+
+Location: New Cairo
+Experience Level: Junior
+Employment Type: Full-time
+
+Job Requirements:
+• Bachelor's degree in Statistics, Mathematics, or related field
+• Experience with Python/R for data analysis
+• Strong analytical and problem-solving skills
+• Knowledge of statistical analysis and visualization
+• 2+ years of data analysis experience
+• Experience with BI tools (Tableau, Power BI)
+
+Responsibilities:
+• Analyze large datasets to identify trends and insights
+• Collaborate with business teams to understand requirements
+• Ensure data quality and integrity
+• Create dashboards and reports for stakeholders
+
+Nice to Have:
+• Experience with advanced Excel and pivot tables
+• Knowledge of big data tools (Spark, Hadoop)
+• Familiarity with cloud analytics platforms
+• Understanding of business intelligence concepts
+
+Salary Range: 10,000 - 28,000 EGP
+Application Deadline: 2025-09-09"
+data_analyst_3,Business Analyst,Swvl,data_analyst,New Cairo,Senior,Contract,"10,000 - 28,000","['Experience with Python/R for data analysis', 'Proficiency in SQL and data querying', '2+ years of data analysis experience', 'Strong analytical and problem-solving skills', 'Experience with BI tools (Tableau, Power BI)', ""Bachelor's degree in Statistics, Mathematics, or related field""]","['Perform statistical analysis and A/B testing', 'Create dashboards and reports for stakeholders', 'Maintain and improve existing analytical processes', 'Ensure data quality and integrity']","['Knowledge of big data tools (Spark, Hadoop)', 'Understanding of business intelligence concepts', 'Experience with machine learning algorithms']",2025-07-25,2025-08-29,"Business Analyst - Swvl
+
+Location: New Cairo
+Experience Level: Senior
+Employment Type: Contract
+
+Job Requirements:
+• Experience with Python/R for data analysis
+• Proficiency in SQL and data querying
+• 2+ years of data analysis experience
+• Strong analytical and problem-solving skills
+• Experience with BI tools (Tableau, Power BI)
+• Bachelor's degree in Statistics, Mathematics, or related field
+
+Responsibilities:
+• Perform statistical analysis and A/B testing
+• Create dashboards and reports for stakeholders
+• Maintain and improve existing analytical processes
+• Ensure data quality and integrity
+
+Nice to Have:
+• Knowledge of big data tools (Spark, Hadoop)
+• Understanding of business intelligence concepts
+• Experience with machine learning algorithms
+
+Salary Range: 10,000 - 28,000 EGP
+Application Deadline: 2025-08-29"
+data_analyst_4,BI Analyst,Swvl,data_analyst,Cairo,Senior,Contract,"10,000 - 28,000","['Proficiency in SQL and data querying', 'Experience with BI tools (Tableau, Power BI)', ""Bachelor's degree in Statistics, Mathematics, or related field"", '2+ years of data analysis experience', 'Experience with Python/R for data analysis']","['Analyze large datasets to identify trends and insights', 'Create dashboards and reports for stakeholders', 'Perform statistical analysis and A/B testing', 'Maintain and improve existing analytical processes']","['Experience with advanced Excel and pivot tables', 'Understanding of business intelligence concepts', 'Knowledge of big data tools (Spark, Hadoop)', 'Experience with machine learning algorithms']",2025-08-06,2025-09-10,"BI Analyst - Swvl
+
+Location: Cairo
+Experience Level: Senior
+Employment Type: Contract
+
+Job Requirements:
+• Proficiency in SQL and data querying
+• Experience with BI tools (Tableau, Power BI)
+• Bachelor's degree in Statistics, Mathematics, or related field
+• 2+ years of data analysis experience
+• Experience with Python/R for data analysis
+
+Responsibilities:
+• Analyze large datasets to identify trends and insights
+• Create dashboards and reports for stakeholders
+• Perform statistical analysis and A/B testing
+• Maintain and improve existing analytical processes
+
+Nice to Have:
+• Experience with advanced Excel and pivot tables
+• Understanding of business intelligence concepts
+• Knowledge of big data tools (Spark, Hadoop)
+• Experience with machine learning algorithms
+
+Salary Range: 10,000 - 28,000 EGP
+Application Deadline: 2025-09-10"
+data_analyst_5,Data Analyst,Wuzzuf,data_analyst,Cairo,Mid-level,Contract,"10,000 - 28,000","['Experience with BI tools (Tableau, Power BI)', 'Proficiency in SQL and data querying', 'Knowledge of statistical analysis and visualization', '2+ years of data analysis experience']","['Ensure data quality and integrity', 'Create dashboards and reports for stakeholders', 'Maintain and improve existing analytical processes', 'Perform statistical analysis and A/B testing']","['Knowledge of big data tools (Spark, Hadoop)', 'Experience with advanced Excel and pivot tables', 'Experience with machine learning algorithms']",2025-07-30,2025-09-02,"Data Analyst - Wuzzuf
+
+Location: Cairo
+Experience Level: Mid-level
+Employment Type: Contract
+
+Job Requirements:
+• Experience with BI tools (Tableau, Power BI)
+• Proficiency in SQL and data querying
+• Knowledge of statistical analysis and visualization
+• 2+ years of data analysis experience
+
+Responsibilities:
+• Ensure data quality and integrity
+• Create dashboards and reports for stakeholders
+• Maintain and improve existing analytical processes
+• Perform statistical analysis and A/B testing
+
+Nice to Have:
+• Knowledge of big data tools (Spark, Hadoop)
+• Experience with advanced Excel and pivot tables
+• Experience with machine learning algorithms
+
+Salary Range: 10,000 - 28,000 EGP
+Application Deadline: 2025-09-02"
+mobile_developer_1,Android Developer,Vodafone Egypt,mobile_developer,New Cairo,Mid-level,Full-time,"14,000 - 38,000","['Experience with app store deployment', 'Experience with mobile app architecture patterns', '3+ years of mobile development experience', 'Understanding of mobile security best practices']","['Maintain and update existing mobile applications', 'Test applications on multiple devices and OS versions', 'Collaborate with designers and backend developers', 'Optimize app performance and battery usage']","['Familiarity with mobile testing frameworks', 'Knowledge of push notifications and deep linking']",2025-08-13,2025-09-08,"Android Developer - Vodafone Egypt
+
+Location: New Cairo
+Experience Level: Mid-level
+Employment Type: Full-time
+
+Job Requirements:
+• Experience with app store deployment
+• Experience with mobile app architecture patterns
+• 3+ years of mobile development experience
+• Understanding of mobile security best practices
+
+Responsibilities:
+• Maintain and update existing mobile applications
+• Test applications on multiple devices and OS versions
+• Collaborate with designers and backend developers
+• Optimize app performance and battery usage
+
+Nice to Have:
+• Familiarity with mobile testing frameworks
+• Knowledge of push notifications and deep linking
+
+Salary Range: 14,000 - 38,000 EGP
+Application Deadline: 2025-09-08"
+mobile_developer_2,iOS Developer,Instabug,mobile_developer,Giza,Senior,Full-time,"14,000 - 38,000","['Understanding of mobile security best practices', 'Knowledge of mobile UI/UX design principles', 'Proficiency in Swift/Kotlin or React Native/Flutter', 'Experience with app store deployment', ""Bachelor's degree in Computer Science""]","['Implement intuitive user interfaces and smooth animations', 'Test applications on multiple devices and OS versions', 'Optimize app performance and battery usage', 'Develop native or cross-platform mobile applications', 'Integrate with backend APIs and third-party services', 'Collaborate with designers and backend developers']","['Knowledge of push notifications and deep linking', 'Experience with CI/CD for mobile apps', 'Experience with app analytics and crash reporting']",2025-07-20,2025-08-28,"iOS Developer - Instabug
+
+Location: Giza
+Experience Level: Senior
+Employment Type: Full-time
+
+Job Requirements:
+• Understanding of mobile security best practices
+• Knowledge of mobile UI/UX design principles
+• Proficiency in Swift/Kotlin or React Native/Flutter
+• Experience with app store deployment
+• Bachelor's degree in Computer Science
+
+Responsibilities:
+• Implement intuitive user interfaces and smooth animations
+• Test applications on multiple devices and OS versions
+• Optimize app performance and battery usage
+• Develop native or cross-platform mobile applications
+• Integrate with backend APIs and third-party services
+• Collaborate with designers and backend developers
+
+Nice to Have:
+• Knowledge of push notifications and deep linking
+• Experience with CI/CD for mobile apps
+• Experience with app analytics and crash reporting
+
+Salary Range: 14,000 - 38,000 EGP
+Application Deadline: 2025-08-28"
+mobile_developer_3,Android Developer,Instabug,mobile_developer,Cairo,Mid-level,Contract,"14,000 - 38,000","['Experience with mobile app architecture patterns', ""Bachelor's degree in Computer Science"", '3+ years of mobile development experience', 'Understanding of mobile security best practices']","['Develop native or cross-platform mobile applications', 'Integrate with backend APIs and third-party services', 'Test applications on multiple devices and OS versions', 'Implement intuitive user interfaces and smooth animations']","['Experience with CI/CD for mobile apps', 'Understanding of mobile accessibility guidelines']",2025-07-23,2025-09-04,"Android Developer - Instabug
+
+Location: Cairo
+Experience Level: Mid-level
+Employment Type: Contract
+
+Job Requirements:
+• Experience with mobile app architecture patterns
+• Bachelor's degree in Computer Science
+• 3+ years of mobile development experience
+• Understanding of mobile security best practices
+
+Responsibilities:
+• Develop native or cross-platform mobile applications
+• Integrate with backend APIs and third-party services
+• Test applications on multiple devices and OS versions
+• Implement intuitive user interfaces and smooth animations
+
+Nice to Have:
+• Experience with CI/CD for mobile apps
+• Understanding of mobile accessibility guidelines
+
+Salary Range: 14,000 - 38,000 EGP
+Application Deadline: 2025-09-04"
+mobile_developer_4,iOS Developer,Orange Egypt,mobile_developer,New Cairo,Mid-level,Part-time,"14,000 - 38,000","['Experience with mobile app architecture patterns', 'Proficiency in Swift/Kotlin or React Native/Flutter', '3+ years of mobile development experience', 'Understanding of mobile security best practices', 'Experience with app store deployment', 'Knowledge of mobile UI/UX design principles']","['Optimize app performance and battery usage', 'Develop native or cross-platform mobile applications', 'Implement intuitive user interfaces and smooth animations', 'Collaborate with designers and backend developers', 'Maintain and update existing mobile applications']","['Experience with CI/CD for mobile apps', 'Experience with app analytics and crash reporting', 'Knowledge of push notifications and deep linking', 'Familiarity with mobile testing frameworks']",2025-07-29,2025-09-09,"iOS Developer - Orange Egypt
+
+Location: New Cairo
+Experience Level: Mid-level
+Employment Type: Part-time
+
+Job Requirements:
+• Experience with mobile app architecture patterns
+• Proficiency in Swift/Kotlin or React Native/Flutter
+• 3+ years of mobile development experience
+• Understanding of mobile security best practices
+• Experience with app store deployment
+• Knowledge of mobile UI/UX design principles
+
+Responsibilities:
+• Optimize app performance and battery usage
+• Develop native or cross-platform mobile applications
+• Implement intuitive user interfaces and smooth animations
+• Collaborate with designers and backend developers
+• Maintain and update existing mobile applications
+
+Nice to Have:
+• Experience with CI/CD for mobile apps
+• Experience with app analytics and crash reporting
+• Knowledge of push notifications and deep linking
+• Familiarity with mobile testing frameworks
+
+Salary Range: 14,000 - 38,000 EGP
+Application Deadline: 2025-09-09"
+mobile_developer_5,Mobile Developer,Instabug,mobile_developer,Smart Village,Junior,Part-time,"14,000 - 38,000","['Proficiency in Swift/Kotlin or React Native/Flutter', 'Experience with mobile app architecture patterns', 'Knowledge of mobile UI/UX design principles', ""Bachelor's degree in Computer Science"", 'Understanding of mobile security best practices', '3+ years of mobile development experience']","['Collaborate with designers and backend developers', 'Integrate with backend APIs and third-party services', 'Maintain and update existing mobile applications', 'Test applications on multiple devices and OS versions', 'Develop native or cross-platform mobile applications']","['Familiarity with mobile testing frameworks', 'Understanding of mobile accessibility guidelines']",2025-07-30,2025-09-03,"Mobile Developer - Instabug
+
+Location: Smart Village
+Experience Level: Junior
+Employment Type: Part-time
+
+Job Requirements:
+• Proficiency in Swift/Kotlin or React Native/Flutter
+• Experience with mobile app architecture patterns
+• Knowledge of mobile UI/UX design principles
+• Bachelor's degree in Computer Science
+• Understanding of mobile security best practices
+• 3+ years of mobile development experience
+
+Responsibilities:
+• Collaborate with designers and backend developers
+• Integrate with backend APIs and third-party services
+• Maintain and update existing mobile applications
+• Test applications on multiple devices and OS versions
+• Develop native or cross-platform mobile applications
+
+Nice to Have:
+• Familiarity with mobile testing frameworks
+• Understanding of mobile accessibility guidelines
+
+Salary Range: 14,000 - 38,000 EGP
+Application Deadline: 2025-09-03"

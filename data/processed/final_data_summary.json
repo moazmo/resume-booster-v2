@@ -1,0 +1,42 @@
+{
+  "collection_date": "2025-08-16 03:47:23",
+  "total_datasets": 12,
+  "datasets": {
+    "job_postings": {
+      "real_job_postings.csv": "5 real job postings from Egyptian companies",
+      "generated_job_descriptions.csv": "20 generated job descriptions",
+      "sample_training_data.csv": "Initial sample training data"
+    },
+    "resume_data": {
+      "generated_resume_samples.csv": "20 generated resume samples",
+      "resume_parsing_examples.json": "1 detailed resume parsing example"
+    },
+    "training_data": {
+      "cv_jd_training_pairs.csv": "20 CV-JD pairs with match scores"
+    },
+    "market_intelligence": {
+      "skill_demand_data.json": "Current skill demand for Egyptian tech market",
+      "egypt_tech_market.json": "Egyptian tech companies and market data",
+      "skill_taxonomy.json": "Comprehensive skill categorization"
+    },
+    "ats_rules": {
+      "ats_keywords.json": "ATS-friendly keywords and formatting rules",
+      "ats_scoring_rules.json": "Detailed ATS scoring algorithm",
+      "role_keywords.json": "Role-specific keywords by tech position"
+    }
+  },
+  "data_quality": {
+    "realistic_data": "\u2713 Based on actual Egyptian tech market",
+    "diverse_roles": "\u2713 Frontend, Backend, Full-stack, Mobile, Data roles",
+    "scoring_labels": "\u2713 Good/Maybe/Poor match classifications",
+    "measurable_features": "\u2713 Quantified achievements and metrics",
+    "ats_compliance": "\u2713 Real ATS scoring rules and penalties"
+  },
+  "next_steps": [
+    "Data preprocessing and feature engineering",
+    "TF-IDF vectorization of text data",
+    "Model training (XGBoost/LightGBM)",
+    "Evaluation metrics setup",
+    "API development for scoring"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "data_source": "nbe.com.eg",
+  "collection_date": "2025-08-16",
+  "data_type": "real_egyptian_banking_fintech",
+  "company_profile": {
+    "name": "National Bank of Egypt (NBE)",
+    "establishment": "1898 - Egypt's oldest and largest bank",
+    "headquarters": "NBE Tower, 1187 Corniche El Nile St., Boulak, Cairo, Egypt",
+    "classification": "Government-owned financial institution",
+    "market_position": "Egypt's leading financial services provider",
+    "customer_service": "24/7 hotline 19623 (local) / 0020219623 (international)"
+  },
+  "digital_transformation_services": {
+    "ahly_net_personal": {
+      "service": "Online banking platform",
+      "description": "Convenient and secure banking services tailored to customer needs",
+      "accessibility": "24/7 web-based banking",
+      "target": "Personal banking customers"
+    },
+    "nbe_mobile": {
+      "service": "Mobile banking application",
+      "description": "State-of-the-art, accessible, and secured banking experience",
+      "features": "Cutting-edge banking services processed anywhere anytime",
+      "platform": "Mobile app with comprehensive banking functionality"
+    },
+    "mobile_wallet": {
+      "service": "Digital wallet and payment service",
+      "description": "Transfer money, pay bills, recharge balance, and deposit/withdraw cash using phones",
+      "use_cases": [
+        "Money transfers",
+        "Bill payments",
+        "Mobile balance recharge",
+        "Cash deposits/withdrawals via phone"
+      ]
+    },
+    "agent_banking": {
+      "service": "Digital banking model",
+      "description": "Access to banking services outside traditional bank teller model",
+      "strategy": "Part of NBE's digitalization strategy",
+      "innovation": "Alternative banking service delivery channel"
+    },
+    "e_commerce_integration": {
+      "service": "Online payment gateway",
+      "description": "Buy products or pay for services on commercial websites",
+      "market": "E-commerce payment processing"
+    },
+    "ahly_points": {
+      "service": "Loyalty rewards program",
+      "description": "Gather points when paying with NBE cards",
+      "redemption": "Redeem points from many brands and stores",
+      "integration": "Connected to card payment system"
+    }
+  },
+  "traditional_banking_services": {
+    "customer_acquisition": "Become An NBE Customer - streamlined onboarding",
+    "self_services": "Comprehensive self-service banking options",
+    "credit_products": {
+      "credit_cards": "Multiple credit card offerings",
+      "personal_loans": "Personal financing solutions",
+      "auto_loans": "Vehicle financing programs"
+    },
+    "investment_products": {
+      "certificates": "Various investment certificates",
+      "al_ahly_fawran_certificate": "High-yield investment product (currently suspended)",
+      "platinum_certificate": "Premium investment offering",
+      "group_c_certificates": "Draw-based investment certificates"
+    }
+  },
+  "operational_infrastructure": {
+    "branch_network": "Extensive physical branch network",
+    "extended_hours": "30 branches open daily 5:00 pm to 9:00 pm",
+    "atm_network": "Comprehensive ATM coverage with deposit capabilities",
+    "digital_channels": "Online, mobile, and agent banking",
+    "customer_support": "24/7 multilingual support"
+  },
+  "recent_digital_initiatives": {
+    "debit_card_atm_limits": "Updated deposit limits through ATM network",
+    "e_statements": "Electronic statement of account service",
+    "international_card_usage": "Updates on credit cards international utilization",
+    "digital_communication": "WhatsApp banking service integration"
+  },
+  "fintech_ecosystem_position": {
+    "government_backing": "State-owned institution driving financial inclusion",
+    "digital_strategy": "Comprehensive digitalization across all services",
+    "market_leadership": "Leading digital banking adoption in Egypt",
+    "regulatory_compliance": "Central Bank of Egypt supervised operations",
+    "infrastructure_provider": "Core banking infrastructure for Egyptian economy"
+  },
+  "technology_integration": {
+    "chatbot_service": "AI-powered customer service chatbot",
+    "multilingual_support": "Arabic and English service delivery",
+    "omnichannel_banking": "Integrated online, mobile, and physical banking",
+    "payment_processing": "Comprehensive payment gateway services",
+    "security_features": "Advanced banking security and fraud protection"
+  },
+  "customer_engagement": {
+    "social_media_presence": {
+      "facebook": "facebook.com/NBE1898/",
+      "instagram": "instagram.com/nbe1898",
+      "whatsapp": "Business WhatsApp integration",
+      "youtube": "youtube.com/user/NationalBankofEgypt"
+    },
+    "service_accessibility": "Multiple touchpoints for customer interaction",
+    "self_service_options": "Comprehensive self-service banking portal"
+  },
+  "business_segments": {
+    "retail_banking": "Personal banking services for individuals",
+    "corporate_banking": "Business and enterprise banking solutions",
+    "smes": "Small and Medium Enterprise specialized services",
+    "platinum_banking": "Premium banking for high-net-worth individuals",
+    "self_services": "Digital-first banking options"
+  },
+  "economic_impact": {
+    "financial_inclusion": "Driving digital financial inclusion in Egypt",
+    "government_services": "E-collection of government dues and taxes",
+    "university_fee_payments": "Educational sector payment processing",
+    "sme_support": "Dedicated small business banking services",
+    "investment_facilitation": "Securities and investment trustee services"
+  }
+}

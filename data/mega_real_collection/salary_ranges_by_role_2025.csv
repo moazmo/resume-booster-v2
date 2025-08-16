@@ -1,0 +1,26 @@
+experience_level,role,min_salary,max_salary,avg_salary
+Entry Level 0 2 Years,Software Developer,8000,15000,11500
+Entry Level 0 2 Years,Frontend Developer,9000,16000,12500
+Entry Level 0 2 Years,Backend Developer,10000,17000,13500
+Entry Level 0 2 Years,Mobile Developer,9500,16500,13000
+Entry Level 0 2 Years,Qa Engineer,7000,13000,10000
+Entry Level 0 2 Years,Ui Ux Designer,8000,14000,11000
+Mid Level 2 5 Years,Software Developer,15000,28000,21500
+Mid Level 2 5 Years,Frontend Developer,16000,30000,23000
+Mid Level 2 5 Years,Backend Developer,18000,32000,25000
+Mid Level 2 5 Years,Mobile Developer,17000,31000,24000
+Mid Level 2 5 Years,Devops Engineer,20000,35000,27500
+Mid Level 2 5 Years,Data Scientist,18000,33000,25500
+Mid Level 2 5 Years,Qa Engineer,13000,23000,18000
+Mid Level 2 5 Years,Ui Ux Designer,14000,25000,19500
+Senior Level 5 8 Years,Senior Software Developer,28000,45000,36500
+Senior Level 5 8 Years,Tech Lead,35000,55000,45000
+Senior Level 5 8 Years,Senior Backend Developer,30000,48000,39000
+Senior Level 5 8 Years,Senior Frontend Developer,28000,46000,37000
+Senior Level 5 8 Years,Senior Devops Engineer,35000,60000,47500
+Senior Level 5 8 Years,Senior Data Scientist,32000,52000,42000
+Senior Level 5 8 Years,Security Specialist,30000,50000,40000
+Lead Level 8 Plus Years,Engineering Manager,45000,80000,62500
+Lead Level 8 Plus Years,Principal Engineer,50000,85000,67500
+Lead Level 8 Plus Years,Architect,55000,90000,72500
+Lead Level 8 Plus Years,Head Of Engineering,70000,120000,95000

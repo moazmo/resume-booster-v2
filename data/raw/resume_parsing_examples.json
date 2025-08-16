@@ -1,0 +1,89 @@
+[
+  {
+    "resume_id": "real_sample_1",
+    "raw_text": "\nAhmed Mohamed Hassan\nSenior Software Engineer\nEmail: ahmed.hassan@email.com | Phone: +20 123 456 7890\nLinkedIn: linkedin.com/in/ahmed-hassan | GitHub: github.com/ahmed-hassan\nLocation: New Cairo, Egypt\n\nPROFESSIONAL SUMMARY\nExperienced Software Engineer with 5+ years in full-stack web development. Specialized in React.js, Node.js, and cloud technologies. Led development teams and delivered 15+ successful projects. Passionate about clean code and scalable architectures.\n\nTECHNICAL SKILLS\n\u2022 Programming Languages: JavaScript, TypeScript, Python, Java\n\u2022 Frontend: React.js, Redux, HTML5, CSS3, Sass, Bootstrap\n\u2022 Backend: Node.js, Express.js, Django, Spring Boot\n\u2022 Databases: PostgreSQL, MongoDB, Redis, MySQL\n\u2022 Cloud & DevOps: AWS (EC2, S3, Lambda), Docker, Kubernetes, Jenkins\n\u2022 Tools: Git, Webpack, Jest, Cypress, Postman\n\nPROFESSIONAL EXPERIENCE\n\nSenior Software Engineer | Vodafone Egypt | Jan 2022 - Present\n\u2022 Led development of customer portal serving 2M+ users using React and Node.js\n\u2022 Improved application performance by 45% through code optimization and caching\n\u2022 Mentored team of 4 junior developers and conducted technical interviews\n\u2022 Implemented CI/CD pipelines reducing deployment time from 2 hours to 15 minutes\n\u2022 Collaborated with cross-functional teams in Agile environment\n\nFull Stack Developer | ITWorx | Mar 2020 - Dec 2021\n\u2022 Developed e-commerce platform processing $500K+ monthly transactions\n\u2022 Built RESTful APIs handling 10,000+ requests per minute\n\u2022 Reduced page load times by 60% through performance optimization\n\u2022 Implemented payment gateway integration with multiple providers\n\u2022 Maintained 99.9% uptime for critical business applications\n\nSoftware Developer | Link Development | Jun 2019 - Feb 2020\n\u2022 Created responsive web applications using React and Material-UI\n\u2022 Developed backend services with Django and PostgreSQL\n\u2022 Participated in code reviews and maintained coding standards\n\u2022 Contributed to open-source projects and internal tooling\n\nEDUCATION\nBachelor of Computer Science\nCairo University, Faculty of Computers and Information\nGraduation Year: 2019 | GPA: 3.7/4.0\n\nPROJECTS\n\u2022 E-Learning Platform: MERN stack application with video streaming (GitHub: 500+ stars)\n\u2022 Task Manager API: RESTful API with authentication and real-time updates\n\u2022 Weather Dashboard: React app integrating multiple weather APIs\n\nCERTIFICATIONS\n\u2022 AWS Certified Solutions Architect - Associate (2023)\n\u2022 React Developer Certification - Meta (2022)\n\u2022 Scrum Master Certified (2021)\n\nLANGUAGES\n\u2022 Arabic: Native\n\u2022 English: Fluent (IELTS: 7.5)\n",
+    "parsed_sections": {
+      "personal_info": {
+        "name": "Ahmed Mohamed Hassan",
+        "title": "Senior Software Engineer",
+        "email": "ahmed.hassan@email.com",
+        "phone": "+20 123 456 7890",
+        "linkedin": "linkedin.com/in/ahmed-hassan",
+        "github": "github.com/ahmed-hassan",
+        "location": "New Cairo, Egypt"
+      },
+      "summary": "Experienced Software Engineer with 5+ years in full-stack web development. Specialized in React.js, Node.js, and cloud technologies. Led development teams and delivered 15+ successful projects. Passionate about clean code and scalable architectures.",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "Python",
+        "Java",
+        "React.js",
+        "Redux",
+        "HTML5",
+        "CSS3",
+        "Sass",
+        "Bootstrap",
+        "Node.js",
+        "Express.js",
+        "Django",
+        "Spring Boot",
+        "PostgreSQL",
+        "MongoDB",
+        "Redis",
+        "MySQL",
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Jenkins",
+        "Git"
+      ],
+      "experience": [
+        {
+          "company": "Vodafone Egypt",
+          "position": "Senior Software Engineer",
+          "duration": "Jan 2022 - Present",
+          "achievements": [
+            "Led development of customer portal serving 2M+ users",
+            "Improved application performance by 45%",
+            "Mentored team of 4 junior developers",
+            "Implemented CI/CD pipelines reducing deployment time from 2 hours to 15 minutes"
+          ]
+        },
+        {
+          "company": "ITWorx",
+          "position": "Full Stack Developer",
+          "duration": "Mar 2020 - Dec 2021",
+          "achievements": [
+            "Developed e-commerce platform processing $500K+ monthly transactions",
+            "Built RESTful APIs handling 10,000+ requests per minute",
+            "Reduced page load times by 60%",
+            "Maintained 99.9% uptime for critical business applications"
+          ]
+        }
+      ],
+      "education": {
+        "degree": "Bachelor of Computer Science",
+        "institution": "Cairo University, Faculty of Computers and Information",
+        "graduation_year": "2019",
+        "gpa": "3.7/4.0"
+      },
+      "certifications": [
+        "AWS Certified Solutions Architect - Associate (2023)",
+        "React Developer Certification - Meta (2022)",
+        "Scrum Master Certified (2021)"
+      ],
+      "languages": [
+        "Arabic (Native)",
+        "English (Fluent)"
+      ]
+    },
+    "quality_scores": {
+      "ats_score": 92,
+      "completeness": 95,
+      "formatting": 88,
+      "keywords_density": 85,
+      "measurable_achievements": 90
+    }
+  }
+]

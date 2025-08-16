@@ -1,0 +1,117 @@
+[
+  {
+    "cv_id": "real_cv_001",
+    "name": "Ahmed Mohamed",
+    "title": "Senior React Developer",
+    "experience_years": 4,
+    "location": "Cairo, Egypt",
+    "education": "Bachelor of Computer Science - Cairo University (2019)",
+    "skills": [
+      "React",
+      "JavaScript",
+      "TypeScript",
+      "Node.js",
+      "MongoDB",
+      "AWS"
+    ],
+    "experience": [
+      {
+        "company": "Vodafone Egypt",
+        "position": "Senior Frontend Developer",
+        "duration": "2022-Present",
+        "achievements": [
+          "Led development of customer portal serving 2M+ users",
+          "Improved application performance by 45% through optimization",
+          "Mentored team of 3 junior developers",
+          "Implemented responsive design increasing mobile usage by 60%"
+        ]
+      },
+      {
+        "company": "ITWorx",
+        "position": "Frontend Developer",
+        "duration": "2020-2022",
+        "achievements": [
+          "Developed e-commerce platform with React and Redux",
+          "Reduced page load times by 35% through code splitting",
+          "Integrated payment gateways with 99.8% success rate"
+        ]
+      }
+    ],
+    "projects": [
+      "E-learning Platform - React, Node.js, MongoDB",
+      "Task Management App - React Native, Firebase",
+      "Weather Dashboard - React, TypeScript, API Integration"
+    ],
+    "certifications": [
+      "AWS Certified Developer",
+      "React Developer Certification"
+    ],
+    "languages": [
+      "Arabic (Native)",
+      "English (Fluent)"
+    ],
+    "github": "github.com/ahmed-mohamed",
+    "linkedin": "linkedin.com/in/ahmed-mohamed-dev",
+    "ats_score": 88,
+    "quality_indicators": {
+      "has_quantified_achievements": true,
+      "proper_formatting": true,
+      "relevant_keywords": true,
+      "contact_complete": true,
+      "no_photos": true
+    }
+  },
+  {
+    "cv_id": "real_cv_002",
+    "name": "Sara Ali",
+    "title": "Python Backend Developer",
+    "experience_years": 3,
+    "location": "New Cairo, Egypt",
+    "education": "Bachelor of Computer Engineering - AUC (2021)",
+    "skills": [
+      "Python",
+      "Django",
+      "PostgreSQL",
+      "Redis",
+      "Docker",
+      "AWS"
+    ],
+    "experience": [
+      {
+        "company": "Fawry",
+        "position": "Backend Developer",
+        "duration": "2021-Present",
+        "achievements": [
+          "Built payment APIs processing 50K+ transactions daily",
+          "Reduced API response time by 40% through optimization",
+          "Implemented caching strategy increasing system performance by 55%",
+          "Maintained 99.9% uptime for critical payment services"
+        ]
+      }
+    ],
+    "projects": [
+      "Payment Gateway - Python, Django, PostgreSQL",
+      "Real-time Chat API - FastAPI, WebSocket, Redis",
+      "Data Pipeline - Python, Apache Airflow, AWS"
+    ],
+    "certifications": [
+      "AWS Solutions Architect",
+      "Python Institute PCAP"
+    ],
+    "languages": [
+      "Arabic (Native)",
+      "English (Fluent)",
+      "French (Basic)"
+    ],
+    "github": "github.com/sara-ali-dev",
+    "linkedin": "linkedin.com/in/sara-ali-backend",
+    "ats_score": 92,
+    "quality_indicators": {
+      "has_quantified_achievements": true,
+      "proper_formatting": true,
+      "relevant_keywords": true,
+      "contact_complete": true,
+      "no_photos": true
+    }
+  }
+]

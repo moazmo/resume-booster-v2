@@ -1,0 +1,162 @@
+{
+  "collection_date": "2025-08-16T04:45:32.198647",
+  "source": "Egyptian Tech Professional Certifications 2025",
+  "popular_certifications": [
+    {
+      "name": "AWS Certified Solutions Architect",
+      "provider": "Amazon",
+      "holders_egypt": 1200,
+      "average_salary_impact": "+25%",
+      "difficulty": "High",
+      "cost_usd": 150,
+      "validity_years": 3,
+      "job_relevance_score": 9.2,
+      "trending": "Up"
+    },
+    {
+      "name": "Google Cloud Professional Cloud Architect",
+      "provider": "Google",
+      "holders_egypt": 680,
+      "average_salary_impact": "+22%",
+      "difficulty": "High",
+      "cost_usd": 200,
+      "validity_years": 2,
+      "job_relevance_score": 8.8,
+      "trending": "Up"
+    },
+    {
+      "name": "Microsoft Azure Solutions Architect Expert",
+      "provider": "Microsoft",
+      "holders_egypt": 950,
+      "average_salary_impact": "+20%",
+      "difficulty": "High",
+      "cost_usd": 165,
+      "validity_years": 2,
+      "job_relevance_score": 8.5,
+      "trending": "Stable"
+    },
+    {
+      "name": "Certified Kubernetes Administrator (CKA)",
+      "provider": "Cloud Native Computing Foundation",
+      "holders_egypt": 420,
+      "average_salary_impact": "+28%",
+      "difficulty": "Very High",
+      "cost_usd": 375,
+      "validity_years": 3,
+      "job_relevance_score": 9.0,
+      "trending": "Up"
+    },
+    {
+      "name": "Certified Information Systems Security Professional (CISSP)",
+      "provider": "ISC2",
+      "holders_egypt": 320,
+      "average_salary_impact": "+35%",
+      "difficulty": "Very High",
+      "cost_usd": 749,
+      "validity_years": 3,
+      "job_relevance_score": 9.5,
+      "trending": "Up"
+    },
+    {
+      "name": "Oracle Certified Professional (OCP)",
+      "provider": "Oracle",
+      "holders_egypt": 580,
+      "average_salary_impact": "+18%",
+      "difficulty": "High",
+      "cost_usd": 245,
+      "validity_years": 3,
+      "job_relevance_score": 7.8,
+      "trending": "Stable"
+    },
+    {
+      "name": "Certified Ethical Hacker (CEH)",
+      "provider": "EC-Council",
+      "holders_egypt": 450,
+      "average_salary_impact": "+30%",
+      "difficulty": "High",
+      "cost_usd": 1199,
+      "validity_years": 3,
+      "job_relevance_score": 8.7,
+      "trending": "Up"
+    },
+    {
+      "name": "Professional Scrum Master (PSM)",
+      "provider": "Scrum.org",
+      "holders_egypt": 890,
+      "average_salary_impact": "+15%",
+      "difficulty": "Medium",
+      "cost_usd": 150,
+      "validity_years": "Lifetime",
+      "job_relevance_score": 8.2,
+      "trending": "Stable"
+    }
+  ],
+  "learning_platforms_egypt": [
+    {
+      "platform": "Coursera",
+      "egyptian_learners": 45000,
+      "completion_rate": "23%",
+      "popular_courses": [
+        "Google IT Certificate",
+        "IBM Data Science",
+        "Meta Frontend Developer"
+      ],
+      "average_monthly_cost_usd": 39
+    },
+    {
+      "platform": "Udemy",
+      "egyptian_learners": 78000,
+      "completion_rate": "31%",
+      "popular_courses": [
+        "Complete Web Development",
+        "Python for Data Science",
+        "AWS Certified Solutions Architect"
+      ],
+      "average_course_cost_usd": 45
+    },
+    {
+      "platform": "Pluralsight",
+      "egyptian_learners": 12000,
+      "completion_rate": "42%",
+      "popular_courses": [
+        "C# Development",
+        "Azure Architecture",
+        "React Development"
+      ],
+      "average_monthly_cost_usd": 29
+    },
+    {
+      "platform": "edX",
+      "egyptian_learners": 28000,
+      "completion_rate": "18%",
+      "popular_courses": [
+        "MIT Introduction to Computer Science",
+        "Harvard CS50",
+        "Microsoft Azure Fundamentals"
+      ],
+      "average_course_cost_usd": 99
+    }
+  ],
+  "employer_certification_preferences": [
+    {
+      "certification_type": "Cloud Platforms",
+      "preference_score": 9.1
+    },
+    {
+      "certification_type": "Cybersecurity",
+      "preference_score": 8.9
+    },
+    {
+      "certification_type": "Project Management",
+      "preference_score": 8.3
+    },
+    {
+      "certification_type": "Database Management",
+      "preference_score": 7.8
+    },
+    {
+      "certification_type": "Programming Languages",
+      "preference_score": 7.5
+    }
+  ]
+}

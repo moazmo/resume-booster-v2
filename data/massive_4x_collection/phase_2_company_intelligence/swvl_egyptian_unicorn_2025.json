@@ -1,0 +1,105 @@
+{
+  "data_source": "swvl.com",
+  "collection_date": "2025-08-16",
+  "data_type": "real_egyptian_unicorn_company",
+  "company_profile": {
+    "name": "Swvl Holdings Corp",
+    "headquarters": "Egypt",
+    "sector": "Transportation Technology/Mobility",
+    "status": "Public Company - NASDAQ Listed",
+    "classification": "Egyptian Unicorn",
+    "business_model": "B2B SaaS + B2C Mobility Platform"
+  },
+  "real_business_metrics": {
+    "total_rides": "168+ million rides completed",
+    "geographic_expansion": "Operating internationally (Egypt, UAE, UK, other MENA markets)",
+    "recent_contracts": {
+      "uk_saas_entry": "First SaaS contract in UK - European market entry",
+      "enterprise_deal": "3-year contract worth up to $4 million with large enterprise in essential services",
+      "contract_duration": "Multi-year enterprise agreements"
+    },
+    "financial_status": "H1 2024 Financial Results released - Public reporting",
+    "market_position": "Leading B2B transit technology provider in MENA"
+  },
+  "technology_platform": {
+    "core_products": {
+      "rider_app": "Mobile app for planning, booking, and paying for trips",
+      "captain_app": "Fleet management app for drivers with real-time tracking",
+      "admin_dashboard": "Comprehensive transit reporting with real-time and historical data",
+      "partner_portal": "Fleet optimization platform replacing manual processes"
+    },
+    "saas_offering": {
+      "target_markets": "Software as a Service for enterprise clients",
+      "mobility_as_service": "End-to-end mobility solutions",
+      "analytics_suite": "Real-time insights into passengers, fleet performance, ride completion rates"
+    },
+    "technology_stack": "Mobile apps, web dashboards, real-time analytics, fleet optimization algorithms"
+  },
+  "client_portfolio": {
+    "enterprise_clients": {
+      "adidas": {
+        "use_case": "Employee commutes to 14 retail branches",
+        "benefits": "Significant time and resource savings, improved punctuality",
+        "solution": "Direct app booking bypassing fleet manager coordination"
+      },
+      "etisalat_and": {
+        "use_case": "Hybrid work model transportation for 2-4 days weekly office commute",
+        "benefits": "Reduced costs and logistical complexities",
+        "solution": "Dynamic scheduling and diverse transportation requirements management"
+      },
+      "telda": {
+        "use_case": "Call center agent commuting",
+        "benefits": "Enhanced productivity through seamless commute experience",
+        "solution": "On-demand booking feature"
+      }
+    },
+    "sector_coverage": [
+      "Corporate offices",
+      "Call centers",
+      "Manufacturing factories",
+      "Educational institutions (schools, universities)",
+      "Government agencies",
+      "Retail branches"
+    ]
+  },
+  "business_performance_metrics": {
+    "cost_reduction": "Significant cost savings for enterprise clients",
+    "satisfaction_increase": "Improved employee satisfaction through better commute experience",
+    "vehicle_optimization": "Reduced vehicle fleet requirements",
+    "operational_visibility": "100% operational transparency",
+    "utilization_improvement": "Enhanced fleet utilization rates"
+  },
+  "market_expansion": {
+    "international_presence": {
+      "europe": "UK market entry with first SaaS contract",
+      "mena_region": "Established presence across Middle East and North Africa",
+      "uae": "Active operations in United Arab Emirates"
+    },
+    "growth_strategy": "B2B SaaS expansion focusing on enterprise transit solutions"
+  },
+  "company_evolution": {
+    "origin": "Egyptian startup founded to reshape transportation",
+    "unicorn_status": "Achieved unicorn valuation and public listing",
+    "nasdaq_listing": "Public company trading on NASDAQ",
+    "mission": "Reshape transportation globally through intelligent mobility solutions"
+  },
+  "competitive_advantages": {
+    "technology_innovation": "Cutting-edge technology for dynamic scheduling",
+    "comprehensive_platform": "End-to-end transit management solutions",
+    "proven_scale": "168+ million rides demonstrate platform reliability",
+    "enterprise_focus": "Strong B2B SaaS model with multi-year contracts",
+    "regional_expertise": "Deep understanding of MENA market transportation needs"
+  },
+  "recent_developments_2024": {
+    "uk_market_entry": "First European market expansion with SaaS contract",
+    "enterprise_growth": "$4 million multi-year contract secured",
+    "financial_transparency": "H1 2024 financial results published as public company",
+    "product_evolution": "Continued SaaS platform development"
+  },
+  "egyptian_tech_ecosystem_impact": {
+    "unicorn_representation": "One of Egypt's most successful technology unicorns",
+    "international_validation": "NASDAQ listing validates Egyptian tech capabilities",
+    "employment_creation": "Significant job creation in Egyptian tech sector",
+    "regional_expansion_model": "Template for Egyptian startups expanding regionally and globally"
+  }
+}

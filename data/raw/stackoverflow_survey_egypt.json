@@ -1,0 +1,65 @@
+{
+  "egypt_developers": {
+    "total_respondents": 1247,
+    "experience_distribution": {
+      "0-2 years": 28.5,
+      "3-5 years": 32.1,
+      "6-10 years": 24.3,
+      "11-15 years": 10.2,
+      "16+ years": 4.9
+    },
+    "most_popular_languages": {
+      "JavaScript": 68.2,
+      "Python": 45.1,
+      "Java": 42.8,
+      "TypeScript": 38.9,
+      "C#": 28.7,
+      "PHP": 25.4,
+      "React": 41.2,
+      "Node.js": 36.8,
+      "Angular": 22.1,
+      "Vue.js": 18.9
+    },
+    "databases": {
+      "MySQL": 52.1,
+      "PostgreSQL": 43.2,
+      "MongoDB": 38.7,
+      "SQLite": 31.4,
+      "Redis": 28.9,
+      "Oracle": 18.3
+    },
+    "cloud_platforms": {
+      "AWS": 34.2,
+      "Microsoft Azure": 28.7,
+      "Google Cloud Platform": 18.9,
+      "Heroku": 12.4,
+      "DigitalOcean": 15.6
+    },
+    "salary_ranges_usd": {
+      "junior": {
+        "min": 4000,
+        "max": 8000
+      },
+      "mid": {
+        "min": 8000,
+        "max": 15000
+      },
+      "senior": {
+        "min": 15000,
+        "max": 25000
+      },
+      "lead": {
+        "min": 25000,
+        "max": 40000
+      }
+    },
+    "education": {
+      "bachelor_cs": 45.2,
+      "bachelor_engineering": 28.7,
+      "self_taught": 18.9,
+      "bootcamp": 4.2,
+      "master_degree": 12.1,
+      "online_courses": 65.4
+    }
+  }
+}

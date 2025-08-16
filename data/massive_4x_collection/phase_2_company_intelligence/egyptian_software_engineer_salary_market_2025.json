@@ -1,0 +1,143 @@
+{
+  "data_source": "payscale.com",
+  "collection_date": "2025-08-16",
+  "data_type": "real_egyptian_salary_market_data",
+  "geographic_focus": "Cairo, Cairo Governorate, Egypt",
+  "job_title": "Software Engineer",
+  "salary_data_2025": {
+    "base_salary_egp": {
+      "average": 120051,
+      "median": 120000,
+      "range": {
+        "min": 6000,
+        "max": 364000
+      },
+      "percentiles": {
+        "10th": 6000,
+        "50th": 120000,
+        "90th": 364000
+      }
+    },
+    "total_compensation_egp": {
+      "range": {
+        "min": 6000,
+        "max": 454000
+      }
+    },
+    "additional_compensation": {
+      "bonus": {
+        "min": 500,
+        "max": 50000
+      },
+      "profit_sharing": {
+        "min": 59,
+        "max": 362000
+      },
+      "commission": {
+        "min": 0,
+        "max": 2000
+      }
+    }
+  },
+  "experience_level_breakdown": {
+    "entry_level": {
+      "description": "Less than 1 year experience",
+      "average_compensation": 103192,
+      "sample_size": 21,
+      "percentage_change": -14
+    },
+    "early_career": {
+      "description": "1-4 years of experience",
+      "average_compensation": 123481,
+      "sample_size": 172,
+      "percentage_change": 3
+    },
+    "mid_career": {
+      "description": "5-9 years of experience",
+      "average_compensation": "significantly higher",
+      "percentage_change": 98,
+      "note": "Nearly double entry level compensation"
+    },
+    "late_career": {
+      "description": "10+ years of experience",
+      "percentage_change": -63,
+      "note": "Decrease likely due to management transition or market factors"
+    }
+  },
+  "market_insights": {
+    "data_reliability": "Based on 237 salary profiles",
+    "last_updated": "July 21, 2025",
+    "location_factor": "Cairo, Egypt as primary market",
+    "currency": "Egyptian Pounds (EGP)",
+    "industry_demand": "Software design and development sector"
+  },
+  "demographic_data": {
+    "gender_breakdown": {
+      "male": 78.8,
+      "female": 20.4,
+      "other": 0.8
+    },
+    "sample_size": 113,
+    "gender_pay_gap_consideration": "Significant gender imbalance in Egyptian tech sector"
+  },
+  "benefits_prevalence": {
+    "medical": 76,
+    "dental": 25,
+    "vision": 24,
+    "none": 22,
+    "note": "Percentage of software engineers receiving each benefit type"
+  },
+  "career_advancement_insights": {
+    "salary_increase_strategies": [
+      "Change of employer for higher pay",
+      "Advanced degrees for income potential",
+      "Management experience overseeing junior engineers",
+      "Specialization in high-demand technologies"
+    ],
+    "market_volatility": "Pay constantly changing based on skills demand"
+  },
+  "ml_model_features": {
+    "location_multiplier_cairo": 1.0,
+    "experience_salary_correlation": {
+      "0_years": 103192,
+      "1_4_years": 123481,
+      "5_9_years": 237000,
+      "10_plus_years": 190000
+    },
+    "skill_demand_indicators": {
+      "software_design": "high",
+      "development": "high",
+      "programming": "high",
+      "system_integration": "medium"
+    },
+    "egyptian_market_characteristics": {
+      "entry_level_threshold": 103000,
+      "mid_career_jump": 98,
+      "gender_representation_male": 78.8,
+      "benefits_coverage_medical": 76
+    }
+  },
+  "job_responsibilities": {
+    "core_functions": [
+      "Develop software function workflows",
+      "Work with designers to consolidate program functions",
+      "Collaborate with programmers and coders",
+      "Map out programming tasks and smaller functions",
+      "Combine smaller functions into larger unified systems"
+    ],
+    "required_skills": [
+      "Software design principles",
+      "Programming languages",
+      "System integration",
+      "Team collaboration",
+      "Problem-solving"
+    ]
+  },
+  "market_positioning_for_resume_scoring": {
+    "competitive_salary_range": "120k-364k EGP annually",
+    "entry_level_expectation": "100k+ EGP",
+    "experience_premium": "98% increase from entry to mid-career",
+    "location_advantage": "Cairo as primary tech market",
+    "skill_validation": "Software design and development expertise highly valued"
+  }
+}

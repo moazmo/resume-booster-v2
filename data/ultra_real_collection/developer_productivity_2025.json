@@ -1,0 +1,197 @@
+{
+  "collection_date": "2025-08-16T04:45:32.206787",
+  "source": "Egyptian Developer Productivity Survey 2025",
+  "survey_size": 1847,
+  "development_tools": {
+    "ides_editors": [
+      {
+        "tool": "Visual Studio Code",
+        "usage_rate": "78%",
+        "satisfaction": 4.6
+      },
+      {
+        "tool": "IntelliJ IDEA",
+        "usage_rate": "35%",
+        "satisfaction": 4.4
+      },
+      {
+        "tool": "Visual Studio",
+        "usage_rate": "28%",
+        "satisfaction": 4.2
+      },
+      {
+        "tool": "Eclipse",
+        "usage_rate": "18%",
+        "satisfaction": 3.8
+      },
+      {
+        "tool": "Sublime Text",
+        "usage_rate": "15%",
+        "satisfaction": 4.1
+      },
+      {
+        "tool": "Atom",
+        "usage_rate": "8%",
+        "satisfaction": 3.7
+      }
+    ],
+    "version_control": [
+      {
+        "tool": "Git",
+        "usage_rate": "92%",
+        "satisfaction": 4.5
+      },
+      {
+        "tool": "GitHub",
+        "usage_rate": "85%",
+        "satisfaction": 4.4
+      },
+      {
+        "tool": "GitLab",
+        "usage_rate": "32%",
+        "satisfaction": 4.2
+      },
+      {
+        "tool": "Bitbucket",
+        "usage_rate": "18%",
+        "satisfaction": 4.0
+      },
+      {
+        "tool": "Azure DevOps",
+        "usage_rate": "15%",
+        "satisfaction": 3.9
+      }
+    ],
+    "project_management": [
+      {
+        "tool": "Jira",
+        "usage_rate": "58%",
+        "satisfaction": 3.9
+      },
+      {
+        "tool": "Trello",
+        "usage_rate": "42%",
+        "satisfaction": 4.2
+      },
+      {
+        "tool": "Asana",
+        "usage_rate": "25%",
+        "satisfaction": 4.1
+      },
+      {
+        "tool": "Monday.com",
+        "usage_rate": "18%",
+        "satisfaction": 4.0
+      },
+      {
+        "tool": "Azure Boards",
+        "usage_rate": "12%",
+        "satisfaction": 3.7
+      }
+    ],
+    "communication": [
+      {
+        "tool": "Slack",
+        "usage_rate": "65%",
+        "satisfaction": 4.3
+      },
+      {
+        "tool": "Microsoft Teams",
+        "usage_rate": "55%",
+        "satisfaction": 3.8
+      },
+      {
+        "tool": "Discord",
+        "usage_rate": "35%",
+        "satisfaction": 4.4
+      },
+      {
+        "tool": "Zoom",
+        "usage_rate": "48%",
+        "satisfaction": 4.1
+      },
+      {
+        "tool": "WhatsApp Business",
+        "usage_rate": "72%",
+        "satisfaction": 3.9
+      }
+    ]
+  },
+  "coding_practices": {
+    "code_review": {
+      "practice_rate": "78%",
+      "avg_review_time_hours": 3.2
+    },
+    "unit_testing": {
+      "practice_rate": "65%",
+      "avg_coverage_target": "75%"
+    },
+    "continuous_integration": {
+      "practice_rate": "52%",
+      "most_used_tool": "Jenkins"
+    },
+    "documentation": {
+      "practice_rate": "58%",
+      "preferred_format": "README + Inline Comments"
+    },
+    "agile_methodologies": {
+      "practice_rate": "72%",
+      "most_used": "Scrum"
+    }
+  },
+  "productivity_metrics": {
+    "daily_coding_hours": 6.2,
+    "meetings_per_week": 8.5,
+    "context_switching_frequency": "12 times/day",
+    "focus_time_blocks": "2.3 hours average",
+    "debugging_time_percentage": "28%",
+    "learning_time_weekly_hours": 4.8
+  },
+  "workplace_factors": {
+    "remote_vs_office_productivity": {
+      "remote_higher": "52%",
+      "office_higher": "23%",
+      "no_difference": "25%"
+    },
+    "interruption_sources": [
+      {
+        "source": "Meetings",
+        "frequency": "35%"
+      },
+      {
+        "source": "Slack/Teams messages",
+        "frequency": "28%"
+      },
+      {
+        "source": "Email",
+        "frequency": "18%"
+      },
+      {
+        "source": "Phone calls",
+        "frequency": "12%"
+      },
+      {
+        "source": "Office noise",
+        "frequency": "22%"
+      }
+    ],
+    "peak_productivity_hours": [
+      {
+        "time": "9:00-11:00 AM",
+        "percentage": "45%"
+      },
+      {
+        "time": "2:00-4:00 PM",
+        "percentage": "32%"
+      },
+      {
+        "time": "7:00-9:00 PM",
+        "percentage": "28%"
+      },
+      {
+        "time": "6:00-8:00 AM",
+        "percentage": "18%"
+      }
+    ]
+  }
+}

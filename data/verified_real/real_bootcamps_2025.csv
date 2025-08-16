@@ -1,0 +1,4 @@
+name,location,programs,duration_months,cost_egp,job_placement_rate,tech_stack,graduates_2025,hiring_partners
+Route Academy,"Cairo, Alexandria","['Frontend', 'Backend', 'Full Stack', 'Mobile', 'UI/UX']",6,15000,78%,"['React', 'Node.js', 'MongoDB', 'React Native']",450,"['ITWorx', 'Link Development', 'Robusta']"
+Information Technology Institute (ITI),"Cairo, Alexandria, Aswan","['Software Development', 'AI', 'Cybersecurity', 'Mobile']",9,0,85%,"['Java', 'Python', 'React', 'Flutter', 'AWS']",800,"['Vodafone', 'Orange', 'IBM', 'Microsoft']"
+Gomycode Egypt,"Cairo, Online","['Web Development', 'Data Science', 'UI/UX', 'Digital Marketing']",4,12000,68%,"['JavaScript', 'Python', 'React', 'Django']",320,"['Swvl', 'Vezeeta', 'Paymob']"

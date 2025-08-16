@@ -1,0 +1,196 @@
+{
+  "data_source": "gomycode.com/EG",
+  "collection_date": "2025-08-16",
+  "data_type": "real_egyptian_tech_education_training_2025",
+  "institution_profile": {
+    "name": "GOMYCODE Egypt",
+    "classification": "Leading EdTech startup in Africa and Middle East",
+    "location": "The Greek Campus, Greek building unit G108, 171 Tahrir street, Ad Dawawin, Abdeen, Cairo",
+    "contact": "+20221600462",
+    "email": "hello@gomycode.com",
+    "target_market": "Egyptian tech education and skills development"
+  },
+  "program_structure": {
+    "program_levels": {
+      "essentials": {
+        "description": "Master the Essentials",
+        "prerequisite": "Zero tech competency needed",
+        "duration": "48 hours with instructor",
+        "class_size": "10 students max per group",
+        "format": "Small group intensive training"
+      },
+      "certified": {
+        "description": "Boost your Skills and get certified",
+        "benefits": [
+          "Up-to-date skillset",
+          "Professional credibility", 
+          "Competitive advantage in job market"
+        ],
+        "certification": "Industry-recognized certifications"
+      },
+      "professional": {
+        "description": "Become a Tech Professional",
+        "duration": "400+ hours program",
+        "outcomes": [
+          "Strong Portfolio",
+          "Career Mentorship"
+        ],
+        "format": "Comprehensive bootcamp"
+      }
+    }
+  },
+  "course_offerings": {
+    "essential_courses": {
+      "introduction_to_python": {
+        "category": "Programming Fundamentals",
+        "level": "Beginner",
+        "egyptian_market_relevance": "High demand skill in Egyptian tech sector"
+      },
+      "introduction_to_web_programming": {
+        "category": "Web Development",
+        "level": "Beginner", 
+        "egyptian_market_relevance": "Frontend development foundation"
+      },
+      "introduction_to_social_media": {
+        "category": "Digital Marketing",
+        "level": "Beginner",
+        "egyptian_market_relevance": "Growing digital marketing sector"
+      }
+    },
+    "certified_programs": {
+      "cybersecurity_comptia_security": {
+        "certification": "CompTIA Security+ Certified",
+        "category": "Cybersecurity",
+        "industry_standard": "Globally recognized",
+        "egyptian_market_relevance": "Critical skill shortage in Egyptian market"
+      },
+      "graphic_design_adobe": {
+        "certification": "Adobe Certified",
+        "category": "Graphic Design", 
+        "industry_standard": "Industry-leading certification",
+        "egyptian_market_relevance": "Creative industry growth"
+      },
+      "performance_marketing_meta": {
+        "certification": "Meta Certified",
+        "category": "Digital Marketing",
+        "industry_standard": "Facebook/Meta platform expertise",
+        "egyptian_market_relevance": "Social media marketing dominance"
+      },
+      "data_analytics_microsoft_power_bi": {
+        "certification": "Microsoft Power BI Certified",
+        "category": "Data Analytics",
+        "industry_standard": "Microsoft ecosystem",
+        "egyptian_market_relevance": "Business intelligence growing demand"
+      }
+    },
+    "professional_bootcamps": {
+      "software_developer_bootcamp": {
+        "duration": "400+ hours",
+        "category": "Full-Stack Development",
+        "outcomes": "Complete software development skills",
+        "portfolio": "Multiple real-world projects",
+        "career_support": "Mentorship and job placement assistance",
+        "egyptian_market_relevance": "Direct path to software engineering roles"
+      },
+      "data_scientist_bootcamp": {
+        "duration": "400+ hours", 
+        "category": "Data Science",
+        "outcomes": "Complete data science pipeline skills",
+        "portfolio": "Data science projects and models",
+        "career_support": "Specialized career mentorship",
+        "egyptian_market_relevance": "High-demand AI/ML sector growth"
+      }
+    }
+  },
+  "technology_focus_areas": {
+    "core_technologies": [
+      "Cybersecurity",
+      "UX Design", 
+      "Web Development",
+      "Graphic Design",
+      "Python Programming",
+      "Data Science",
+      "Digital Marketing"
+    ],
+    "skill_progression": {
+      "beginner_to_professional": "Clear pathway from zero experience to tech professional",
+      "portfolio_development": "Strong emphasis on practical project portfolio",
+      "industry_alignment": "Courses aligned with Egyptian market demands"
+    }
+  },
+  "learning_methodology": {
+    "instructor_approach": {
+      "characteristics": [
+        "Close to students",
+        "Experts in their fields", 
+        "Mentors at heart"
+      ],
+      "teaching_style": "Hands-on, mentor-based learning"
+    },
+    "community_aspect": {
+      "features": [
+        "Inspiring modern spaces",
+        "Social connections",
+        "Weekly community events"
+      ],
+      "networking": "Community of passionate learners"
+    }
+  },
+  "student_success_stories": {
+    "maya": {
+      "feedback": "The program is rewarding, very beneficial, and has clear and precise chapters",
+      "outcome": "Successful completion with positive experience"
+    },
+    "anouar": {
+      "feedback": "I have landed many freelance contracts after my training at GOMYCODE",
+      "outcome": "Freelance career development and project leadership",
+      "skills_gained": "Autonomous learning ability, new technologies"
+    },
+    "selim": {
+      "feedback": "The training helped me strengthen my skills and boost my clothing sales project",
+      "outcome": "Digital marketing skills for business enhancement",
+      "relationship": "Mentoring friendship with instructor"
+    },
+    "aziz": {
+      "feedback": "I have created my startup thanks to what I learned during my training at GOMYCODE",
+      "outcome": "Created successful online platform Boky.tn",
+      "achievement": "Obtained startup label"
+    }
+  },
+  "market_positioning": {
+    "regional_leadership": "Leading education technology startup in Africa and Middle East",
+    "egypt_presence": "Established Cairo location with local partnerships",
+    "industry_connections": "Partner companies for job placement",
+    "career_outcomes": "Strong track record of student career advancement"
+  },
+  "ml_model_training_insights": {
+    "education_validation": {
+      "bootcamp_recognition": "GOMYCODE certification as valid education credential",
+      "skill_categories": ["Python", "Web Development", "Data Science", "Cybersecurity"],
+      "duration_standards": "400+ hours for professional bootcamp completion",
+      "portfolio_expectation": "Project portfolio from bootcamp graduates"
+    },
+    "skills_progression": {
+      "entry_level": "48-hour essential courses",
+      "professional_level": "400+ hour comprehensive bootcamps", 
+      "certification_value": "Industry-recognized certifications (CompTIA, Adobe, Meta, Microsoft)"
+    },
+    "egyptian_market_alignment": {
+      "high_demand_skills": ["Python", "Cybersecurity", "Data Science", "Web Development"],
+      "career_progression": "Clear pathway from beginner to professional",
+      "local_employer_recognition": "Established partner company network"
+    }
+  },
+  "resume_scoring_factors": {
+    "education_weight": {
+      "gomycode_bootcamp": "High value - 400+ hours intensive training",
+      "industry_certifications": "CompTIA Security+, Adobe, Meta, Microsoft Power BI",
+      "portfolio_projects": "Practical project experience during training"
+    },
+    "skill_validation": {
+      "structured_learning": "Formal education pathway recognition",
+      "mentorship_experience": "Career mentorship component",
+      "community_involvement": "Tech community participation"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+filename,size_kb,format,category
+data_verification_report.json,4.83,.json,Other
+real_ats_requirements.json,2.47,.json,ATS Requirements
+real_cv_samples.json,3.41,.json,Resume Data
+real_forasna_jobs_detailed.json,1.7,.json,Job Data
+real_forasna_jobs_scraped.csv,0.94,.csv,Job Data
+real_linkedin_egypt_jobs.csv,0.79,.csv,Job Data
+real_training_pairs.csv,0.67,.csv,Training Data
+real_training_pairs_detailed.json,1.32,.json,Training Data
+real_wuzzuf_jobs_detailed.json,2.32,.json,Job Data
+real_wuzzuf_jobs_scraped.csv,1.2,.csv,Job Data

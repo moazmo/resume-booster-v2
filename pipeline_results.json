@@ -1,0 +1,89 @@
+[
+  {
+    "timestamp": "2025-08-16T14:23:14.813919",
+    "status": "success",
+    "steps": {
+      "data_validation": {
+        "success": true,
+        "sources_found": [
+          "communities",
+          "certifications",
+          "remote_work",
+          "specializations"
+        ],
+        "missing_sources": [],
+        "data_quality": {
+          "communities": {
+            "size_kb": 7.66015625,
+            "has_content": true,
+            "structure_valid": true
+          },
+          "certifications": {
+            "size_kb": 10.8369140625,
+            "has_content": true,
+            "structure_valid": true
+          },
+          "remote_work": {
+            "size_kb": 7.8916015625,
+            "has_content": true,
+            "structure_valid": true
+          },
+          "specializations": {
+            "size_kb": 9.7958984375,
+            "has_content": true,
+            "structure_valid": true
+          }
+        }
+      },
+      "model_training": {
+        "success": true,
+        "version_path": "models\\v2.0.0_20250816_142314",
+        "timestamp": "2025-08-16T14:23:14.813919",
+        "model_versions": {
+          "ats_scorer": "2.0.0",
+          "salary_predictor": "2.0.0",
+          "job_matcher": "2.0.0"
+        }
+      },
+      "model_testing": {
+        "all_tests_passed": true,
+        "tests": {
+          "ats_scorer": {
+            "success": true,
+            "score": 82.5,
+            "has_recommendations": true,
+            "model_version": "2.0.0"
+          },
+          "salary_predictor": {
+            "success": true,
+            "predicted_salary": 55199,
+            "currency": "EGP",
+            "confidence": 0.9999999999999999
+          },
+          "job_matcher": {
+            "success": true,
+            "matches_found": 1,
+            "has_career_progression": true,
+            "has_market_insights": true
+          }
+        }
+      },
+      "backup": {
+        "success": true,
+        "backup_path": "F:\\VsCodeFolders\\ML_Real_world_projects\\Resume_Booster\\models_backup\\backup_20250816_142314",
+        "original_path": "models\\v2.0.0_20250816_142314"
+      },
+      "deployment": {
+        "success": true,
+        "deployed_version": "models\\v2.0.0_20250816_142314",
+        "timestamp": "2025-08-16T14:23:14.862154"
+      },
+      "smoke_tests": {
+        "success": true,
+        "ats_responsive": true,
+        "salary_responsive": true,
+        "job_matcher_responsive": true
+      }
+    }
+  }
+]

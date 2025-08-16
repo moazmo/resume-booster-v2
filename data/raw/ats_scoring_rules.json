@@ -1,0 +1,87 @@
+{
+  "formatting_scores": {
+    "file_format": {
+      "pdf": 10,
+      "docx": 8,
+      "doc": 6,
+      "txt": 4,
+      "jpg": -5,
+      "png": -5
+    },
+    "font_readability": {
+      "standard_fonts": 5,
+      "custom_fonts": -2,
+      "consistent_formatting": 5,
+      "inconsistent_formatting": -3
+    },
+    "structure": {
+      "clear_sections": 8,
+      "bullet_points": 5,
+      "proper_spacing": 3,
+      "contact_info_clear": 5,
+      "has_tables": -3,
+      "has_images": -5,
+      "has_columns": -4
+    }
+  },
+  "content_scores": {
+    "contact_information": {
+      "has_email": 5,
+      "has_phone": 5,
+      "has_location": 3,
+      "has_linkedin": 3,
+      "has_github": 2
+    },
+    "professional_summary": {
+      "has_summary": 5,
+      "keyword_rich": 8,
+      "quantified_achievements": 10,
+      "clear_value_proposition": 5
+    },
+    "experience_section": {
+      "reverse_chronological": 5,
+      "job_titles_clear": 5,
+      "company_names": 3,
+      "dates_included": 5,
+      "achievements_quantified": 10,
+      "action_verbs_used": 5,
+      "employment_gaps_explained": 3
+    },
+    "skills_section": {
+      "relevant_skills_listed": 10,
+      "technical_skills_separated": 5,
+      "skill_proficiency_indicated": 3,
+      "too_many_skills": -2
+    },
+    "education": {
+      "degree_listed": 5,
+      "institution_name": 3,
+      "graduation_date": 2,
+      "relevant_coursework": 2,
+      "gpa_if_good": 2
+    }
+  },
+  "keyword_matching": {
+    "exact_matches": 3,
+    "partial_matches": 1,
+    "synonym_matches": 2,
+    "context_relevance": 5
+  },
+  "red_flags": {
+    "typos_grammar_errors": -5,
+    "inappropriate_email": -3,
+    "missing_contact_info": -10,
+    "employment_gaps_unexplained": -3,
+    "job_hopping": -2,
+    "irrelevant_information": -2,
+    "unprofessional_formatting": -5
+  },
+  "bonus_points": {
+    "industry_certifications": 5,
+    "relevant_projects": 3,
+    "volunteer_experience": 2,
+    "publications_patents": 3,
+    "languages_listed": 2,
+    "portfolio_links": 3
+  }
+}

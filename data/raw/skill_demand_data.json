@@ -1,0 +1,147 @@
+{
+  "2024_q3": {
+    "programming_languages": {
+      "JavaScript": {
+        "demand_score": 95,
+        "avg_salary": 28000,
+        "job_postings": 450
+      },
+      "Python": {
+        "demand_score": 90,
+        "avg_salary": 32000,
+        "job_postings": 380
+      },
+      "Java": {
+        "demand_score": 85,
+        "avg_salary": 35000,
+        "job_postings": 320
+      },
+      "TypeScript": {
+        "demand_score": 80,
+        "avg_salary": 33000,
+        "job_postings": 280
+      },
+      "C#": {
+        "demand_score": 75,
+        "avg_salary": 30000,
+        "job_postings": 240
+      },
+      "PHP": {
+        "demand_score": 70,
+        "avg_salary": 25000,
+        "job_postings": 200
+      },
+      "Swift": {
+        "demand_score": 65,
+        "avg_salary": 35000,
+        "job_postings": 150
+      },
+      "Kotlin": {
+        "demand_score": 60,
+        "avg_salary": 34000,
+        "job_postings": 140
+      }
+    },
+    "frameworks": {
+      "React": {
+        "demand_score": 95,
+        "avg_salary": 30000,
+        "job_postings": 420
+      },
+      "Node.js": {
+        "demand_score": 90,
+        "avg_salary": 32000,
+        "job_postings": 350
+      },
+      "Django": {
+        "demand_score": 85,
+        "avg_salary": 33000,
+        "job_postings": 280
+      },
+      "Spring Boot": {
+        "demand_score": 80,
+        "avg_salary": 36000,
+        "job_postings": 250
+      },
+      "Angular": {
+        "demand_score": 75,
+        "avg_salary": 31000,
+        "job_postings": 220
+      },
+      "Vue.js": {
+        "demand_score": 70,
+        "avg_salary": 29000,
+        "job_postings": 180
+      },
+      "React Native": {
+        "demand_score": 68,
+        "avg_salary": 34000,
+        "job_postings": 160
+      },
+      "Flutter": {
+        "demand_score": 65,
+        "avg_salary": 33000,
+        "job_postings": 140
+      }
+    },
+    "databases": {
+      "PostgreSQL": {
+        "demand_score": 90,
+        "avg_salary": 31000,
+        "job_postings": 300
+      },
+      "MySQL": {
+        "demand_score": 85,
+        "avg_salary": 28000,
+        "job_postings": 280
+      },
+      "MongoDB": {
+        "demand_score": 80,
+        "avg_salary": 30000,
+        "job_postings": 250
+      },
+      "Redis": {
+        "demand_score": 75,
+        "avg_salary": 32000,
+        "job_postings": 200
+      },
+      "SQL Server": {
+        "demand_score": 70,
+        "avg_salary": 29000,
+        "job_postings": 180
+      },
+      "Oracle": {
+        "demand_score": 65,
+        "avg_salary": 35000,
+        "job_postings": 120
+      }
+    },
+    "cloud_platforms": {
+      "AWS": {
+        "demand_score": 95,
+        "avg_salary": 40000,
+        "job_postings": 320
+      },
+      "Azure": {
+        "demand_score": 85,
+        "avg_salary": 38000,
+        "job_postings": 250
+      },
+      "Google Cloud": {
+        "demand_score": 75,
+        "avg_salary": 39000,
+        "job_postings": 180
+      },
+      "Docker": {
+        "demand_score": 90,
+        "avg_salary": 35000,
+        "job_postings": 300
+      },
+      "Kubernetes": {
+        "demand_score": 80,
+        "avg_salary": 42000,
+        "job_postings": 200
+      }
+    }
+  }
+}

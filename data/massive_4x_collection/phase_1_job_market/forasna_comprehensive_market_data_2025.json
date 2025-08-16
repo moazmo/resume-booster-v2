@@ -1,0 +1,118 @@
+{
+  "data_source": "forasna.com",
+  "collection_date": "2025-08-16",
+  "search_query": "Egyptian job market comprehensive data",
+  "total_jobs": 3071,
+  "data_type": "real_job_market_analysis",
+  "market_analysis": {
+    "total_active_jobs": "3,071 وظائف خالية (3,071 active jobs)",
+    "geographic_distribution": "All Egyptian governorates covered",
+    "market_activity": "Daily job postings with active recruitment"
+  },
+  "real_market_data": {
+    "job_categories": {
+      "marketing_sales": {
+        "count": 898,
+        "percentage": "29.2%",
+        "popular_roles": ["مبيعات خارجية وتوزيع", "تسويق إلكتروني/سوشيال ميديا", "تسويق ومبيعات عقارية", "منسق دعاية وعروض/أشرزة"]
+      },
+      "technology_it": {
+        "count": 46,
+        "percentage": "1.5%",
+        "roles": ["تصميم جرافيك", "دعم فنى", "حاسبات وشبكات", "برمجة", "صيانة كمبيوتر"],
+        "market_note": "Focused on practical IT support and development"
+      },
+      "engineering_architecture": {
+        "count": 238,
+        "percentage": "7.7%",
+        "specializations": ["هندسة ميكانيكا", "هندسة كهرباء واتصالات", "هندسة عمارة وديكور", "هندسة مدنية", "هندسة صيانة", "هندسة زراعية"]
+      },
+      "administrative_business": {
+        "significant_presence": true,
+        "roles": ["سكرتارية واستقبال", "شئون طلبة/موظفين"]
+      },
+      "transportation_delivery": {
+        "count": 250,
+        "percentage": "8.1%",
+        "roles": ["قيادة سيارات ركوب ونقل ثقيل", "توصيل", "قيادة الاوناش والمعدات الثقيلة", "اشراف حركة", "تحصيل"]
+      },
+      "manufacturing_agriculture": {
+        "specialized_roles": ["سلامة وصحة مهنية وأمن صناعى", "النسيج والملابس الجاهزة", "صيانة وتركيب دوائر الكترونية", "تعبئة وتغليف المنتجات", "إنتاج زراعى وحيوانى"]
+      },
+      "construction": {
+        "count": 15,
+        "roles": ["الاشراف على اعمال التشييد والبناء", "أعمال ديكور وتشطيبات", "تمديدات الغاز", "النقاشة ودهان الحوائط", "مساحة طرق"]
+      },
+      "tourism_hospitality": {
+        "count": 131,
+        "percentage": "4.3%",
+        "roles": ["الطبخ", "تقديم الاطعمة والمشروبات", "ضيافة واستقبال", "نظافة واشراف داخلي", "حجوزات", "خدمات الشاطئ"]
+      },
+      "education_teaching": {
+        "count": 17,
+        "roles": ["تدريس"]
+      },
+      "medical_pharmacy": {
+        "count": 22
+      },
+      "services": {
+        "count": 219,
+        "roles": ["ساعي بوفيه/Office Boy", "غسيل سيارات", "عمالة", "تنسيق ارفف", "عمالة منزلية"]
+      },
+      "financial_legal": {
+        "count": 264,
+        "roles": ["محاماة"]
+      },
+      "crafts_trades": {
+        "significant_presence": true,
+        "roles": ["لحام", "صيانة هواتف محمولة", "حدادة وخراطة", "صيانة عامة/صيانة مباني", "صيانة وتركيب فلاتر"]
+      }
+    },
+    "geographic_distribution": {
+      "cairo": {
+        "count": 1400,
+        "percentage": "45.6%",
+        "districts": ["مدينة نصر", "مصر الجديدة", "التجمع الخامس", "المعادى", "القاهرة الجديدة", "المقطم", "وسط البلد"]
+      },
+      "giza": {
+        "count": 733,
+        "percentage": "23.9%",
+        "districts": ["السادس من اكتوبر", "الجيزة", "الهرم", "الشيخ زايد", "الدقى", "المهندسين", "فيصل"]
+      },
+      "alexandria": {
+        "count": 190,
+        "percentage": "6.2%",
+        "districts": ["سموحة", "العامرية", "برج العرب", "العجمى", "المنتزه"]
+      },
+      "sharqia": {
+        "count": 219,
+        "percentage": "7.1%",
+        "districts": ["العاشر من رمضان", "بلبيس", "الزقازيق", "منيا القمح"]
+      },
+      "qalyubia": {
+        "count": 173,
+        "percentage": "5.6%",
+        "districts": ["مدينة العبور", "شبرا الخيمة", "مسطرد", "الخانكة"]
+      }
+    }
+  },
+  "company_landscape": {
+    "featured_companies": ["الشركة المتحدة لتصنيع لافتات الإعلانات", "صافولا"],
+    "company_types": ["Large corporations", "SMEs", "Startups", "Government entities"],
+    "hiring_patterns": "Active recruitment across all sectors"
+  },
+  "market_insights": {
+    "job_availability": "High volume with 3,071+ active positions",
+    "sector_dominance": "Sales/Marketing leads with 29.2% of opportunities",
+    "geographic_concentration": "Cairo-Giza corridor dominates with 69.5% of jobs",
+    "skills_demand": ["Sales expertise", "Engineering specializations", "Technical trades", "Service sector skills"],
+    "employment_types": ["Full-time permanent", "Part-time", "Contract work", "Skilled trades"],
+    "market_activity": "Daily job postings indicating healthy recruitment market"
+  },
+  "recruitment_channels": {
+    "forasna_platform": "Primary job board for Egyptian market",
+    "application_process": "Direct company applications through platform",
+    "candidate_registration": "Free job seeker registration available",
+    "employer_services": "Company registration and posting services"
+  }
+}

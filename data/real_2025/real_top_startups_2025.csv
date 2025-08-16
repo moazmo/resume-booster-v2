@@ -1,0 +1,6 @@
+name,stage,sector,employees,tech_stack,hiring_2025
+Fawry,Public,FinTech,1200,"['Java', 'Spring Boot', 'Oracle', 'React']",True
+Swvl,Public,Transportation,800,"['React Native', 'Node.js', 'MongoDB', 'AWS']",True
+Paymob,Series B,FinTech,250,"['Python', 'Django', 'PostgreSQL', 'React']",True
+Instabug,Series A,Developer Tools,180,"['React Native', 'iOS', 'Android', 'Node.js']",True
+Vezeeta,Series C,HealthTech,320,"['ASP.NET', 'SQL Server', 'Angular', 'Azure']",True

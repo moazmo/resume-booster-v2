@@ -1,0 +1,220 @@
+{
+  "collection_date": "2025-08-16T04:42:11.301964",
+  "source": "Egyptian Universities Computer Science Programs 2025",
+  "universities": [
+    {
+      "name": "Cairo University",
+      "location": "Giza, Egypt",
+      "cs_program": "Computer Science and Information Systems",
+      "annual_graduates": 450,
+      "curriculum_focus": [
+        "Software Engineering",
+        "AI/ML",
+        "Computer Networks",
+        "Database Systems"
+      ],
+      "programming_languages_taught": [
+        "Python",
+        "Java",
+        "C++",
+        "JavaScript",
+        "SQL"
+      ],
+      "industry_partnerships": [
+        "IBM",
+        "Microsoft",
+        "Orange Labs",
+        "Vodafone"
+      ],
+      "placement_rate": "78%",
+      "average_starting_salary": "12000 EGP",
+      "graduate_destinations": [
+        "Software Companies",
+        "Banks",
+        "Telecom",
+        "Startups"
+      ],
+      "notable_alumni_companies": [
+        "Google",
+        "Microsoft",
+        "Uber",
+        "Careem"
+      ]
+    },
+    {
+      "name": "American University in Cairo (AUC)",
+      "location": "New Cairo, Egypt",
+      "cs_program": "Computer Science and Engineering",
+      "annual_graduates": 180,
+      "curriculum_focus": [
+        "Software Development",
+        "Cybersecurity",
+        "Data Science",
+        "Mobile Development"
+      ],
+      "programming_languages_taught": [
+        "Python",
+        "Java",
+        "C++",
+        "Swift",
+        "Kotlin",
+        "React"
+      ],
+      "industry_partnerships": [
+        "Google",
+        "Amazon",
+        "McKinsey",
+        "Accenture"
+      ],
+      "placement_rate": "89%",
+      "average_starting_salary": "18000 EGP",
+      "graduate_destinations": [
+        "International Companies",
+        "Consulting",
+        "Startups",
+        "Graduate School"
+      ],
+      "notable_alumni_companies": [
+        "Facebook",
+        "Amazon",
+        "Tesla",
+        "Palantir"
+      ]
+    },
+    {
+      "name": "Alexandria University",
+      "location": "Alexandria, Egypt",
+      "cs_program": "Computer and Information Sciences",
+      "annual_graduates": 350,
+      "curriculum_focus": [
+        "Software Engineering",
+        "Information Systems",
+        "Web Development",
+        "Databases"
+      ],
+      "programming_languages_taught": [
+        "Java",
+        "Python",
+        "PHP",
+        "JavaScript",
+        "C#"
+      ],
+      "industry_partnerships": [
+        "Orange",
+        "Raya IT",
+        "Link Development"
+      ],
+      "placement_rate": "72%",
+      "average_starting_salary": "11000 EGP",
+      "graduate_destinations": [
+        "Software Companies",
+        "Government IT",
+        "Freelancing"
+      ],
+      "notable_alumni_companies": [
+        "Orange",
+        "Vodafone",
+        "Swvl"
+      ]
+    },
+    {
+      "name": "Ain Shams University",
+      "location": "Cairo, Egypt",
+      "cs_program": "Computer and Information Sciences",
+      "annual_graduates": 400,
+      "curriculum_focus": [
+        "Programming",
+        "Algorithms",
+        "Computer Graphics",
+        "AI"
+      ],
+      "programming_languages_taught": [
+        "C++",
+        "Java",
+        "Python",
+        "MATLAB",
+        "R"
+      ],
+      "industry_partnerships": [
+        "ITWorx",
+        "IBM",
+        "Oracle"
+      ],
+      "placement_rate": "75%",
+      "average_starting_salary": "11500 EGP",
+      "graduate_destinations": [
+        "Software Development",
+        "IT Consulting",
+        "Banking IT"
+      ],
+      "notable_alumni_companies": [
+        "ITWorx",
+        "Fawry",
+        "Paymob"
+      ]
+    },
+    {
+      "name": "German University in Cairo (GUC)",
+      "location": "New Cairo, Egypt",
+      "cs_program": "Media Engineering and Technology",
+      "annual_graduates": 120,
+      "curriculum_focus": [
+        "Software Engineering",
+        "Game Development",
+        "Mobile Apps",
+        "UI/UX"
+      ],
+      "programming_languages_taught": [
+        "Java",
+        "C#",
+        "Swift",
+        "Unity",
+        "React Native"
+      ],
+      "industry_partnerships": [
+        "SAP",
+        "Siemens",
+        "BMW",
+        "Vodafone"
+      ],
+      "placement_rate": "85%",
+      "average_starting_salary": "16000 EGP",
+      "graduate_destinations": [
+        "Software Companies",
+        "Game Studios",
+        "Mobile Development"
+      ],
+      "notable_alumni_companies": [
+        "SAP",
+        "Ubisoft",
+        "Instabug"
+      ]
+    }
+  ],
+  "market_analysis": {
+    "total_cs_graduates_2025": 1500,
+    "employment_rate": "79%",
+    "skills_gap_areas": [
+      "Cloud Computing",
+      "DevOps",
+      "Cybersecurity",
+      "AI/ML"
+    ],
+    "industry_demand_vs_supply": {
+      "high_demand": [
+        "Full Stack Developers",
+        "Mobile Developers",
+        "DevOps"
+      ],
+      "oversupplied": [
+        "Basic Web Developers",
+        "Junior Designers"
+      ],
+      "emerging_demand": [
+        "AI/ML Engineers",
+        "Blockchain Developers",
+        "IoT Developers"
+      ]
+    }
+  }
+}

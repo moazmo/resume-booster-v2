@@ -1,0 +1,185 @@
+{
+  "frontend_developer": {
+    "skills": [
+      "React",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "TypeScript",
+      "Redux",
+      "Vue.js",
+      "Angular"
+    ],
+    "experience_keywords": [
+      "UI/UX",
+      "responsive design",
+      "component",
+      "frontend",
+      "web development"
+    ],
+    "tools": [
+      "Git",
+      "Webpack",
+      "npm",
+      "Sass",
+      "Bootstrap",
+      "Material-UI"
+    ]
+  },
+  "backend_developer": {
+    "skills": [
+      "Python",
+      "Java",
+      "Node.js",
+      "Django",
+      "Spring Boot",
+      "FastAPI",
+      "Express.js"
+    ],
+    "experience_keywords": [
+      "API",
+      "database",
+      "microservices",
+      "backend",
+      "server-side"
+    ],
+    "tools": [
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "PostgreSQL",
+      "MongoDB",
+      "Redis"
+    ]
+  },
+  "fullstack_developer": {
+    "skills": [
+      "React",
+      "Node.js",
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "Django",
+      "Express.js"
+    ],
+    "experience_keywords": [
+      "full-stack",
+      "end-to-end",
+      "frontend",
+      "backend",
+      "web application"
+    ],
+    "tools": [
+      "Git",
+      "Docker",
+      "AWS",
+      "PostgreSQL",
+      "MongoDB",
+      "Webpack"
+    ]
+  },
+  "mobile_developer": {
+    "skills": [
+      "React Native",
+      "Flutter",
+      "Swift",
+      "Kotlin",
+      "Java",
+      "Dart",
+      "iOS",
+      "Android"
+    ],
+    "experience_keywords": [
+      "mobile app",
+      "iOS",
+      "Android",
+      "mobile development",
+      "app store"
+    ],
+    "tools": [
+      "Xcode",
+      "Android Studio",
+      "Firebase",
+      "App Store",
+      "Google Play"
+    ]
+  },
+  "ai_ml_engineer": {
+    "skills": [
+      "Python",
+      "TensorFlow",
+      "PyTorch",
+      "scikit-learn",
+      "Pandas",
+      "NumPy",
+      "Keras"
+    ],
+    "experience_keywords": [
+      "machine learning",
+      "deep learning",
+      "AI",
+      "neural networks",
+      "model"
+    ],
+    "tools": [
+      "Jupyter",
+      "Docker",
+      "AWS",
+      "GCP",
+      "MLflow",
+      "Kubeflow"
+    ]
+  },
+  "data_engineer": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Apache Spark",
+      "Kafka",
+      "Airflow",
+      "Hadoop",
+      "Scala"
+    ],
+    "experience_keywords": [
+      "data pipeline",
+      "ETL",
+      "data warehouse",
+      "big data",
+      "streaming"
+    ],
+    "tools": [
+      "AWS",
+      "GCP",
+      "Snowflake",
+      "Databricks",
+      "Docker",
+      "Kubernetes"
+    ]
+  },
+  "data_analyst": {
+    "skills": [
+      "SQL",
+      "Python",
+      "R",
+      "Excel",
+      "Tableau",
+      "Power BI",
+      "Pandas",
+      "NumPy"
+    ],
+    "experience_keywords": [
+      "data analysis",
+      "reporting",
+      "dashboard",
+      "insights",
+      "visualization"
+    ],
+    "tools": [
+      "Tableau",
+      "Power BI",
+      "Excel",
+      "Google Analytics",
+      "Looker"
+    ]
+  }
+}

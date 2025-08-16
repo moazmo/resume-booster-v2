@@ -1,0 +1,124 @@
+{
+  "collection_date": "2025-08-16T04:45:32.198647",
+  "source": "Egyptian Government Digital Transformation Initiatives 2025",
+  "initiatives": [
+    {
+      "name": "Digital Egypt 2030",
+      "ministry": "Ministry of Communications and Information Technology",
+      "budget_egp": "50 billion",
+      "timeline": "2025-2030",
+      "job_opportunities": 15000,
+      "focus_areas": [
+        "AI",
+        "Cybersecurity",
+        "Digital Infrastructure",
+        "E-Government"
+      ],
+      "skill_requirements": [
+        "Cloud Computing",
+        "Data Analytics",
+        "Cybersecurity",
+        "AI/ML"
+      ],
+      "training_programs": 8,
+      "university_partnerships": 12
+    },
+    {
+      "name": "Egypt Technology Parks",
+      "ministry": "MCIT + NTRA",
+      "budget_egp": "12 billion",
+      "timeline": "2025-2027",
+      "job_opportunities": 8000,
+      "focus_areas": [
+        "Software Development",
+        "Research & Development",
+        "Innovation Hubs"
+      ],
+      "skill_requirements": [
+        "Software Engineering",
+        "Research Skills",
+        "Innovation Management"
+      ],
+      "training_programs": 5,
+      "university_partnerships": 8
+    },
+    {
+      "name": "National AI Strategy",
+      "ministry": "MCIT + Academy of Scientific Research",
+      "budget_egp": "3 billion",
+      "timeline": "2025-2028",
+      "job_opportunities": 3500,
+      "focus_areas": [
+        "AI Research",
+        "Machine Learning Applications",
+        "Data Science"
+      ],
+      "skill_requirements": [
+        "Python",
+        "TensorFlow",
+        "PyTorch",
+        "Data Science",
+        "Research"
+      ],
+      "training_programs": 12,
+      "university_partnerships": 15
+    },
+    {
+      "name": "Cybersecurity Excellence Centers",
+      "ministry": "MCIT + National Telecom Regulatory Authority",
+      "budget_egp": "2.5 billion",
+      "timeline": "2025-2026",
+      "job_opportunities": 2800,
+      "focus_areas": [
+        "Critical Infrastructure Protection",
+        "Cyber Threat Intelligence"
+      ],
+      "skill_requirements": [
+        "Ethical Hacking",
+        "CISSP",
+        "Security Analysis",
+        "Incident Response"
+      ],
+      "training_programs": 6,
+      "university_partnerships": 10
+    }
+  ],
+  "tech_skills_demand_forecast": {
+    "2025": [
+      "Cloud Computing",
+      "AI/ML",
+      "Cybersecurity",
+      "Data Analytics"
+    ],
+    "2026": [
+      "IoT Development",
+      "Blockchain",
+      "AR/VR",
+      "Quantum Computing"
+    ],
+    "2027": [
+      "Edge Computing",
+      "Advanced AI",
+      "Autonomous Systems",
+      "Digital Twins"
+    ]
+  },
+  "government_hiring_criteria": {
+    "essential_skills": [
+      "Arabic Language Proficiency",
+      "English Proficiency",
+      "Technical Expertise"
+    ],
+    "preferred_qualifications": [
+      "Egyptian Citizenship",
+      "Local Market Knowledge",
+      "Government Experience"
+    ],
+    "evaluation_criteria": [
+      "Technical Assessment (40%)",
+      "Experience (30%)",
+      "Education (20%)",
+      "Interview (10%)"
+    ]
+  }
+}

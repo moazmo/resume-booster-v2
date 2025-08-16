@@ -1,0 +1,190 @@
+{
+  "collection_date": "2025-08-16T04:42:11.310258",
+  "source": "Egyptian Tech Interview Process Analysis 2025",
+  "survey_respondents": 892,
+  "company_interview_processes": [
+    {
+      "company": "Vodafone Egypt",
+      "typical_process": [
+        "CV Screening (2-3 days)",
+        "HR Phone Call (30 min)",
+        "Technical Assessment (Online)",
+        "Technical Interview (60 min)",
+        "Behavioral Interview (45 min)",
+        "Final Interview with Manager (30 min)"
+      ],
+      "total_duration": "2-3 weeks",
+      "technical_focus": [
+        "System Design",
+        "Coding Problems",
+        "Technology Specific"
+      ],
+      "common_questions": [
+        "Explain REST API design principles",
+        "Solve algorithm problem (arrays/strings)",
+        "Design a scalable system",
+        "Experience with cloud platforms"
+      ],
+      "feedback_quality": "Good",
+      "candidate_experience_rating": 4.2
+    },
+    {
+      "company": "Fawry",
+      "typical_process": [
+        "Application Review (1-2 days)",
+        "Phone Screening (20 min)",
+        "Technical Challenge (Take-home)",
+        "Technical Interview (90 min)",
+        "Cultural Fit Interview (45 min)"
+      ],
+      "total_duration": "1-2 weeks",
+      "technical_focus": [
+        "Code Quality",
+        "Problem Solving",
+        "Architecture"
+      ],
+      "common_questions": [
+        "Implement payment processing logic",
+        "Database optimization scenarios",
+        "Microservices communication",
+        "Security best practices"
+      ],
+      "feedback_quality": "Excellent",
+      "candidate_experience_rating": 4.5
+    },
+    {
+      "company": "Swvl",
+      "typical_process": [
+        "Resume Screening (3-5 days)",
+        "Recruiter Call (25 min)",
+        "Technical Screen (45 min)",
+        "Onsite/Virtual Panel (3 hours)",
+        "Team Lead Interview (30 min)"
+      ],
+      "total_duration": "2-4 weeks",
+      "technical_focus": [
+        "Scalability",
+        "Real-time Systems",
+        "Mobile"
+      ],
+      "common_questions": [
+        "Design ride matching algorithm",
+        "Handle high-frequency location updates",
+        "Mobile app architecture",
+        "Real-time data processing"
+      ],
+      "feedback_quality": "Good",
+      "candidate_experience_rating": 4.1
+    }
+  ],
+  "common_technical_topics": [
+    {
+      "topic": "Data Structures & Algorithms",
+      "frequency": "85%"
+    },
+    {
+      "topic": "System Design",
+      "frequency": "72%"
+    },
+    {
+      "topic": "Database Design",
+      "frequency": "68%"
+    },
+    {
+      "topic": "API Design",
+      "frequency": "65%"
+    },
+    {
+      "topic": "Framework Knowledge",
+      "frequency": "78%"
+    },
+    {
+      "topic": "Problem Solving",
+      "frequency": "92%"
+    },
+    {
+      "topic": "Code Review",
+      "frequency": "45%"
+    },
+    {
+      "topic": "Testing Strategies",
+      "frequency": "38%"
+    }
+  ],
+  "behavioral_questions_frequency": [
+    {
+      "question": "Tell me about yourself",
+      "frequency": "95%"
+    },
+    {
+      "question": "Why do you want to work here?",
+      "frequency": "88%"
+    },
+    {
+      "question": "Describe a challenging project",
+      "frequency": "82%"
+    },
+    {
+      "question": "How do you handle tight deadlines?",
+      "frequency": "75%"
+    },
+    {
+      "question": "Conflict resolution example",
+      "frequency": "65%"
+    },
+    {
+      "question": "Where do you see yourself in 5 years?",
+      "frequency": "70%"
+    },
+    {
+      "question": "Learning from failure example",
+      "frequency": "58%"
+    }
+  ],
+  "rejection_reasons": [
+    {
+      "reason": "Insufficient technical skills",
+      "frequency": "35%"
+    },
+    {
+      "reason": "Lack of relevant experience",
+      "frequency": "28%"
+    },
+    {
+      "reason": "Poor communication skills",
+      "frequency": "18%"
+    },
+    {
+      "reason": "Cultural fit concerns",
+      "frequency": "15%"
+    },
+    {
+      "reason": "Salary expectations mismatch",
+      "frequency": "12%"
+    },
+    {
+      "reason": "Better candidate found",
+      "frequency": "25%"
+    },
+    {
+      "reason": "Position on hold",
+      "frequency": "8%"
+    }
+  ],
+  "candidate_preparation_tips": {
+    "technical_preparation": [
+      "Practice coding on LeetCode/HackerRank",
+      "Review system design fundamentals",
+      "Know your resume projects deeply",
+      "Practice explaining technical concepts",
+      "Understand company's tech stack"
+    ],
+    "behavioral_preparation": [
+      "Prepare STAR method examples",
+      "Research company culture and values",
+      "Practice common behavioral questions",
+      "Prepare thoughtful questions to ask",
+      "Review job description thoroughly"
+    ]
+  }
+}

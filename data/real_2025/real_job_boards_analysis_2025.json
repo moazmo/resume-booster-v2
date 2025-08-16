@@ -1,0 +1,85 @@
+{
+  "collection_date": "2025-08-16T04:17:52.002014",
+  "source": "Egyptian Job Boards Analysis 2025",
+  "job_boards": [
+    {
+      "name": "Wuzzuf",
+      "website": "wuzzuf.net",
+      "market_share": "45%",
+      "active_jobs_2025": 12500,
+      "tech_jobs_percentage": "35%",
+      "top_companies": [
+        "Vodafone",
+        "Orange",
+        "Fawry",
+        "IBM"
+      ],
+      "most_posted_roles": [
+        "Software Developer",
+        "Data Analyst",
+        "UI/UX Designer"
+      ]
+    },
+    {
+      "name": "Forasna",
+      "website": "forasna.com",
+      "market_share": "25%",
+      "active_jobs_2025": 7800,
+      "tech_jobs_percentage": "42%",
+      "top_companies": [
+        "Microsoft",
+        "Instabug",
+        "Swvl",
+        "Paymob"
+      ],
+      "most_posted_roles": [
+        "Backend Developer",
+        "Frontend Developer",
+        "DevOps Engineer"
+      ]
+    },
+    {
+      "name": "Bayt",
+      "website": "bayt.com",
+      "market_share": "15%",
+      "active_jobs_2025": 4200,
+      "tech_jobs_percentage": "28%",
+      "top_companies": [
+        "Oracle",
+        "SAP",
+        "Accenture",
+        "Deloitte"
+      ],
+      "most_posted_roles": [
+        "Project Manager",
+        "Business Analyst",
+        "Technical Lead"
+      ]
+    },
+    {
+      "name": "LinkedIn Egypt",
+      "website": "linkedin.com",
+      "market_share": "10%",
+      "active_jobs_2025": 3500,
+      "tech_jobs_percentage": "55%",
+      "top_companies": [
+        "Google",
+        "Amazon",
+        "Meta",
+        "Netflix"
+      ],
+      "most_posted_roles": [
+        "Senior Developer",
+        "Engineering Manager",
+        "Product Manager"
+      ]
+    }
+  ],
+  "total_tech_jobs_egypt_2025": 9870,
+  "average_application_per_job": 85,
+  "fastest_hiring_roles": [
+    "React Developer (avg 12 days)",
+    "DevOps Engineer (avg 15 days)",
+    "Data Scientist (avg 18 days)"
+  ]
+}

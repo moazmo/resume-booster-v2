@@ -1,0 +1,120 @@
+title,company,location,description,salary,experience_level,role_category,posted_date,skills
+Senior React Developer,Vodafone Egypt,"Smart Village, Cairo","We are looking for a Senior React Developer to join our digital transformation team.
+
+Requirements:
+• 4+ years of experience with React.js and modern JavaScript
+• Strong knowledge of TypeScript, Redux, and React Hooks
+• Experience with responsive design and cross-browser compatibility
+• Familiarity with RESTful APIs and GraphQL
+• Experience with testing frameworks (Jest, React Testing Library)
+• Knowledge of CI/CD pipelines and Git workflows
+• Bachelor's degree in Computer Science or related field
+
+Responsibilities:
+• Develop and maintain high-quality React applications
+• Collaborate with UX/UI designers and backend developers
+• Optimize applications for maximum speed and scalability
+• Mentor junior developers and conduct code reviews
+• Participate in architectural decisions and technical planning
+
+Nice to have:
+• Experience with Next.js or Gatsby
+• Knowledge of mobile development (React Native)
+• Familiarity with cloud platforms (AWS, Azure)
+• Experience with micro-frontends architecture","25,000 - 40,000 EGP",Senior,frontend_developer,2024-08-10,"['React', 'JavaScript', 'TypeScript', 'Redux', 'HTML', 'CSS', 'Git']"
+Python Backend Developer,Fawry,New Cairo,"Join our backend engineering team to build scalable payment solutions.
+
+Requirements:
+• 3+ years of Python development experience
+• Strong experience with Django or FastAPI
+• Solid understanding of PostgreSQL and Redis
+• Experience with RESTful API design and development
+• Knowledge of microservices architecture
+• Familiarity with Docker and Kubernetes
+• Experience with payment systems is a plus
+
+Responsibilities:
+• Design and develop robust backend services
+• Build and maintain payment processing APIs
+• Optimize database performance and queries
+• Implement security best practices
+• Work closely with mobile and frontend teams
+• Monitor and troubleshoot production systems
+
+Benefits:
+• Competitive salary and benefits
+• Remote work flexibility
+• Learning and development opportunities
+• Health insurance coverage","20,000 - 35,000 EGP",Mid-level,backend_developer,2024-08-12,"['Python', 'Django', 'PostgreSQL', 'Redis', 'Docker', 'API', 'Microservices']"
+Data Analyst,Swvl,Cairo,"We're seeking a Data Analyst to help drive data-driven decisions in our transportation platform.
+
+Requirements:
+• 2+ years of data analysis experience
+• Proficiency in SQL and Python/R
+• Experience with data visualization tools (Tableau, Power BI)
+• Strong statistical analysis skills
+• Knowledge of A/B testing and experimental design
+• Experience with Google Analytics and business intelligence tools
+• Bachelor's degree in Statistics, Mathematics, or related field
+
+Responsibilities:
+• Analyze user behavior and business metrics
+• Create dashboards and automated reports
+• Conduct A/B tests and analyze results
+• Collaborate with product and engineering teams
+• Present insights to stakeholders and management
+• Monitor KPIs and identify optimization opportunities
+
+What we offer:
+• Dynamic startup environment
+• Opportunity to impact millions of users
+• Professional development budget
+• Flexible working hours","15,000 - 28,000 EGP",Mid-level,data_analyst,2024-08-14,"['SQL', 'Python', 'Tableau', 'Excel', 'Statistics', 'A/B Testing', 'Google Analytics']"
+Mobile App Developer (React Native),Instabug,Cairo,"Join our mobile team to build cutting-edge developer tools and SDKs.
+
+Requirements:
+• 3+ years of mobile development experience
+• Strong proficiency in React Native
+• Experience with native iOS/Android development
+• Knowledge of mobile app performance optimization
+• Familiarity with app store deployment processes
+• Experience with crash reporting and analytics tools
+• Understanding of mobile security best practices
+
+Responsibilities:
+• Develop and maintain React Native applications
+• Build native modules and bridge components
+• Optimize app performance and user experience
+• Integrate with third-party APIs and services
+• Collaborate with design and backend teams
+• Participate in code reviews and technical discussions
+
+Why Instabug:
+• Work on products used by top tech companies
+• Remote-first culture with flexible hours
+• Comprehensive health insurance
+• Annual learning stipend","22,000 - 38,000 EGP",Mid-level,mobile_developer,2024-08-13,"['React Native', 'JavaScript', 'iOS', 'Android', 'Firebase', 'API Integration']"
+Full Stack Developer,Robusta,Alexandria,"Looking for a Full Stack Developer to work on innovative web applications.
+
+Requirements:
+• 3+ years of full-stack development experience
+• Proficiency in React.js and Node.js
+• Experience with MongoDB and PostgreSQL
+• Knowledge of GraphQL and RESTful APIs
+• Familiarity with AWS services
+• Experience with Agile development methodologies
+• Strong problem-solving and communication skills
+
+Responsibilities:
+• Develop end-to-end web applications
+• Build responsive user interfaces with React
+• Design and implement backend APIs
+• Work with databases and optimize performance
+• Deploy applications to cloud platforms
+• Collaborate with cross-functional teams
+
+Company Culture:
+• Innovative and collaborative environment
+• Continuous learning opportunities
+• Work-life balance prioritized
+• Competitive compensation package","18,000 - 32,000 EGP",Mid-level,fullstack_developer,2024-08-11,"['React', 'Node.js', 'MongoDB', 'PostgreSQL', 'GraphQL', 'AWS', 'JavaScript']"

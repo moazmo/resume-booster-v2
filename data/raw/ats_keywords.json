@@ -1,0 +1,83 @@
+{
+  "good_keywords": {
+    "action_verbs": [
+      "Developed",
+      "Built",
+      "Created",
+      "Designed",
+      "Implemented",
+      "Optimized",
+      "Managed",
+      "Led",
+      "Improved",
+      "Reduced",
+      "Increased",
+      "Automated",
+      "Collaborated",
+      "Delivered",
+      "Achieved",
+      "Solved",
+      "Analyzed"
+    ],
+    "technical_terms": [
+      "API",
+      "Database",
+      "Framework",
+      "Architecture",
+      "Integration",
+      "Performance",
+      "Scalability",
+      "Security",
+      "Testing",
+      "Deployment"
+    ],
+    "measurable_impact": [
+      "reduced by",
+      "increased by",
+      "improved by",
+      "achieved",
+      "delivered",
+      "saved",
+      "generated",
+      "processed",
+      "handled",
+      "managed"
+    ]
+  },
+  "formatting_rules": {
+    "good_practices": [
+      "Use standard section headers",
+      "Simple fonts (Arial, Calibri, Times New Roman)",
+      "Consistent formatting",
+      "Bullet points for achievements",
+      "Quantified accomplishments",
+      "Keywords from job description",
+      "PDF format preferred",
+      "Clear contact information"
+    ],
+    "avoid": [
+      "Photos/images",
+      "Tables and complex layouts",
+      "Fancy fonts or colors",
+      "Headers and footers",
+      "Graphics or charts",
+      "Columns",
+      "Text boxes",
+      "Hyperlinks"
+    ]
+  },
+  "section_headers": [
+    "Summary",
+    "Professional Summary",
+    "Objective",
+    "Experience",
+    "Work Experience",
+    "Professional Experience",
+    "Education",
+    "Skills",
+    "Technical Skills",
+    "Projects",
+    "Certifications",
+    "Achievements"
+  ]
+}

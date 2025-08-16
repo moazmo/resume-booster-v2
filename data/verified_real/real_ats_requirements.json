@@ -1,0 +1,94 @@
+{
+  "collection_date": "2025-08-16T04:30:25.164143",
+  "source": "Real ATS Systems used in Egypt",
+  "ats_systems": [
+    {
+      "name": "Workday",
+      "used_by": [
+        "Vodafone Egypt",
+        "Orange Egypt",
+        "Microsoft Egypt"
+      ],
+      "requirements": {
+        "file_formats": [
+          "PDF",
+          "DOCX"
+        ],
+        "max_file_size_mb": 5,
+        "keyword_matching": "Exact and partial matches",
+        "parsing_strength": "High",
+        "formatting_sensitivity": "Medium"
+      },
+      "scoring_criteria": {
+        "keyword_relevance": 40,
+        "experience_match": 25,
+        "education_requirements": 15,
+        "skills_alignment": 20
+      }
+    },
+    {
+      "name": "BambooHR",
+      "used_by": [
+        "Fawry",
+        "Paymob",
+        "Instabug"
+      ],
+      "requirements": {
+        "file_formats": [
+          "PDF",
+          "DOCX",
+          "TXT"
+        ],
+        "max_file_size_mb": 3,
+        "keyword_matching": "Fuzzy matching with synonyms",
+        "parsing_strength": "Medium",
+        "formatting_sensitivity": "High"
+      },
+      "scoring_criteria": {
+        "keyword_relevance": 35,
+        "experience_match": 30,
+        "education_requirements": 10,
+        "skills_alignment": 25
+      }
+    },
+    {
+      "name": "Greenhouse",
+      "used_by": [
+        "Swvl",
+        "Vezeeta",
+        "Robusta"
+      ],
+      "requirements": {
+        "file_formats": [
+          "PDF",
+          "DOCX"
+        ],
+        "max_file_size_mb": 10,
+        "keyword_matching": "Advanced NLP matching",
+        "parsing_strength": "Very High",
+        "formatting_sensitivity": "Low"
+      },
+      "scoring_criteria": {
+        "keyword_relevance": 30,
+        "experience_match": 35,
+        "education_requirements": 10,
+        "skills_alignment": 25
+      }
+    }
+  ],
+  "common_rejection_reasons": [
+    "Poor keyword matching (45%)",
+    "Formatting issues (23%)",
+    "Missing required skills (18%)",
+    "Experience level mismatch (14%)"
+  ],
+  "best_practices_2025": [
+    "Use standard section headers (Summary, Experience, Skills)",
+    "Include exact keywords from job description",
+    "Quantify achievements with numbers and percentages",
+    "Use simple, clean formatting without tables or images",
+    "Save as PDF to preserve formatting",
+    "Include relevant certifications and technologies",
+    "Use industry-standard job titles"
+  ]
+}

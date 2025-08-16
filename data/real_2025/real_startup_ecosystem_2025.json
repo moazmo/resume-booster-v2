@@ -1,0 +1,111 @@
+{
+  "collection_date": "2025-08-16T04:17:52.009791",
+  "source": "Egyptian Startup Ecosystem 2025",
+  "total_active_startups": 847,
+  "tech_startups": 623,
+  "funding_rounds_2025": 156,
+  "total_funding_usd": "89.5M",
+  "top_funded_startups": [
+    {
+      "name": "Fawry",
+      "stage": "Public",
+      "sector": "FinTech",
+      "employees": 1200,
+      "tech_stack": [
+        "Java",
+        "Spring Boot",
+        "Oracle",
+        "React"
+      ],
+      "hiring_2025": true
+    },
+    {
+      "name": "Swvl",
+      "stage": "Public",
+      "sector": "Transportation",
+      "employees": 800,
+      "tech_stack": [
+        "React Native",
+        "Node.js",
+        "MongoDB",
+        "AWS"
+      ],
+      "hiring_2025": true
+    },
+    {
+      "name": "Paymob",
+      "stage": "Series B",
+      "sector": "FinTech",
+      "employees": 250,
+      "tech_stack": [
+        "Python",
+        "Django",
+        "PostgreSQL",
+        "React"
+      ],
+      "hiring_2025": true
+    },
+    {
+      "name": "Instabug",
+      "stage": "Series A",
+      "sector": "Developer Tools",
+      "employees": 180,
+      "tech_stack": [
+        "React Native",
+        "iOS",
+        "Android",
+        "Node.js"
+      ],
+      "hiring_2025": true
+    },
+    {
+      "name": "Vezeeta",
+      "stage": "Series C",
+      "sector": "HealthTech",
+      "employees": 320,
+      "tech_stack": [
+        "ASP.NET",
+        "SQL Server",
+        "Angular",
+        "Azure"
+      ],
+      "hiring_2025": true
+    }
+  ],
+  "emerging_sectors_2025": [
+    {
+      "sector": "FinTech",
+      "startups": 87,
+      "growth": "23%"
+    },
+    {
+      "sector": "HealthTech",
+      "startups": 45,
+      "growth": "34%"
+    },
+    {
+      "sector": "EdTech",
+      "startups": 38,
+      "growth": "28%"
+    },
+    {
+      "sector": "E-commerce",
+      "startups": 156,
+      "growth": "18%"
+    },
+    {
+      "sector": "FoodTech",
+      "startups": 29,
+      "growth": "41%"
+    }
+  ],
+  "tech_talent_demand": {
+    "most_hired_roles": [
+      "Full Stack Developer",
+      "Mobile Developer",
+      "DevOps Engineer"
+    ],
+    "average_equity": "0.25%",
+    "remote_work_adoption": "78%"
+  }
+}

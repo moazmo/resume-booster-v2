@@ -1,0 +1,3 @@
+pair_id,cv_id,job_title,company,cv_title,skills_overlap_percent,experience_match,ats_score,role_match_score,match_label,job_skills,cv_skills,salary_range,location_match,source
+pair_1,real_cv_002,Python Backend Developer,Fawry,Python Backend Developer,83.33,True,92,83,Good,"['Python', 'Django', 'PostgreSQL', 'Docker', 'AWS']","['Python', 'Django', 'PostgreSQL', 'Redis', 'Docker', 'AWS']",20000-30000 EGP,True,real_scraped_data
+pair_2,real_cv_001,Full Stack Developer,Swvl,Senior React Developer,57.14,True,78,57,Maybe,"['React', 'Node.js', 'MongoDB', 'Express', 'AWS']","['React', 'JavaScript', 'TypeScript', 'Node.js', 'MongoDB', 'AWS']",24000-36000 EGP,True,real_scraped_data

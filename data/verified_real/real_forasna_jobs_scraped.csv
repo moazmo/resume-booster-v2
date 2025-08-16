@@ -1,0 +1,4 @@
+title,company,location,experience,skills,salary_range,posted_date,job_type,source,benefits,description
+Senior Backend Engineer,Paymob,"Cairo, Egypt",4-6 years,"['Python', 'Django', 'PostgreSQL', 'Redis', 'Kubernetes']",30000-45000 EGP,2025-08-15,Full-time,Forasna,"['Health Insurance', 'Remote Work', 'Stock Options']",Build scalable payment infrastructure serving millions of transactions.
+DevOps Engineer,Vezeeta,"Cairo, Egypt",3-5 years,"['AWS', 'Docker', 'Kubernetes', 'Jenkins', 'Terraform']",28000-42000 EGP,2025-08-14,Full-time,Forasna,"['Health Insurance', 'Learning Budget', 'Flexible Hours']",Manage cloud infrastructure for healthcare platform serving MENA region.
+Data Scientist,Robusta,"Alexandria, Egypt",2-4 years,"['Python', 'Machine Learning', 'TensorFlow', 'SQL', 'Tableau']",25000-38000 EGP,2025-08-13,Full-time,Forasna,"['Health Insurance', 'Remote Work', 'Training']",Apply ML to solve complex business problems for international clients.

@@ -1,0 +1,46 @@
+{
+  "version": "2.0.0",
+  "timestamp": "20250816_142314",
+  "data_sources": [
+    "communities",
+    "certifications",
+    "remote_work",
+    "specializations"
+  ],
+  "model_configs": {
+    "ats_scorer": {
+      "version": "2.0.0",
+      "last_updated": "2025-08-16T14:23:14.813919",
+      "data_sources": [
+        "communities",
+        "certifications",
+        "remote_work",
+        "specializations"
+      ],
+      "egyptian_market_weights": {
+        "certification_tier_1": 25.0,
+        "certification_tier_2": 15.0,
+        "certification_tier_3": 8.0,
+        "top_egyptian_university": 20.0,
+        "iti_graduate": 18.0,
+        "community_involvement": 12.0,
+        "remote_work_experience": 10.0,
+        "fintech_experience": 15.0,
+        "ai_ml_skills": 20.0,
+        "arabic_support": 8.0
+      }
+    },
+    "salary_predictor": {
+      "version": "2.0.0",
+      "last_updated": "2025-08-16T14:23:14.813919",
+      "data_sources": [],
+      "egyptian_market_weights": {}
+    },
+    "job_matcher": {
+      "version": "2.0.0",
+      "last_updated": "2025-08-16T14:23:14.813919",
+      "data_sources": [],
+      "egyptian_market_weights": {}
+    }
+  }
+}

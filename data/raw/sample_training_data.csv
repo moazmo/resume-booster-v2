@@ -1,0 +1,5 @@
+cv_text,job_description,role,ats_score,role_match_score,label
+"Senior React Developer with 5+ years experience. Built 10+ web applications using React, Redux, TypeScript. Improved performance by 40%. Led team of 4 developers.","Senior Frontend Developer position. React, Redux, TypeScript required. 4+ years experience. Team leadership preferred.",frontend_developer,85,92,Good
+"Full-stack Developer. Node.js, Express, MongoDB, React. 3 years experience. Built e-commerce platform handling 1000+ daily users. Reduced load time by 50%.","Full-stack Developer needed. Node.js, React, MongoDB. 2+ years experience. E-commerce experience preferred.",fullstack_developer,78,88,Good
+Software Developer with Java experience. Worked on enterprise applications. 2 years experience. Basic knowledge of Spring Boot.,"Senior Java Developer. Spring Boot, Microservices. 5+ years experience required.",backend_developer,65,45,Maybe
+Marketing Manager with 3 years experience in digital marketing campaigns. Managed social media accounts.,"Senior Python Developer. Django, Flask, PostgreSQL. 4+ years experience.",backend_developer,25,15,Poor

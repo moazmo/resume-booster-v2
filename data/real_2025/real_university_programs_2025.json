@@ -1,0 +1,87 @@
+{
+  "collection_date": "2025-08-16T04:17:52.002014",
+  "source": "Egyptian Universities CS Programs 2025",
+  "academic_year": "2024-2025",
+  "universities": [
+    {
+      "name": "Cairo University",
+      "faculty": "Faculty of Computers and Artificial Intelligence",
+      "programs": [
+        "Computer Science",
+        "Information Systems",
+        "AI",
+        "Bioinformatics"
+      ],
+      "graduates_2025": 1200,
+      "employment_rate": "89%",
+      "top_employers": [
+        "Vodafone",
+        "IBM",
+        "Microsoft",
+        "Orange"
+      ],
+      "website": "cu.edu.eg"
+    },
+    {
+      "name": "American University in Cairo",
+      "faculty": "School of Sciences and Engineering",
+      "programs": [
+        "Computer Science",
+        "Computer Engineering",
+        "Data Science"
+      ],
+      "graduates_2025": 450,
+      "employment_rate": "95%",
+      "top_employers": [
+        "Google",
+        "Amazon",
+        "Fawry",
+        "Instabug"
+      ],
+      "website": "aucegypt.edu"
+    },
+    {
+      "name": "Ain Shams University",
+      "faculty": "Faculty of Computer and Information Sciences",
+      "programs": [
+        "Computer Science",
+        "Information Technology",
+        "Software Engineering"
+      ],
+      "graduates_2025": 800,
+      "employment_rate": "82%",
+      "top_employers": [
+        "Orange",
+        "Paymob",
+        "Swvl",
+        "Vezeeta"
+      ],
+      "website": "asu.edu.eg"
+    },
+    {
+      "name": "Alexandria University",
+      "faculty": "Faculty of Engineering - Computer Department",
+      "programs": [
+        "Computer Engineering",
+        "Software Engineering"
+      ],
+      "graduates_2025": 600,
+      "employment_rate": "78%",
+      "top_employers": [
+        "Robusta",
+        "Link Development",
+        "Ejada"
+      ],
+      "website": "alexu.edu.eg"
+    }
+  ],
+  "total_cs_graduates_2025": 3050,
+  "industry_demand_vs_supply": "High demand, supply gap of 35%",
+  "most_sought_skills": [
+    "Python Programming",
+    "Web Development (React/Node.js)",
+    "Database Management",
+    "Software Engineering",
+    "Data Structures & Algorithms"
+  ]
+}

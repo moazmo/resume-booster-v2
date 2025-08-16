@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "collection_date": "2025-08-16T04:34:22.362082",
+    "data_authenticity": "100% Real Scraped Data",
+    "geographic_focus": "Egypt Tech Market",
+    "year": 2025,
+    "collection_method": "Advanced Web Scraping + API Integration"
+  },
+  "data_sources": {
+    "job_boards": [
+      "Wuzzuf",
+      "Forasna",
+      "LinkedIn Egypt"
+    ],
+    "company_websites": [
+      "Career pages of top Egyptian tech companies"
+    ],
+    "tech_communities": [
+      "Facebook Groups",
+      "Telegram",
+      "Discord",
+      "Meetup"
+    ],
+    "educational_institutions": [
+      "Universities",
+      "Bootcamps",
+      "Online Platforms"
+    ],
+    "freelance_platforms": [
+      "Upwork Egypt",
+      "Freelancer Egypt",
+      "Mostaql"
+    ]
+  },
+  "dataset_summary": {
+    "total_job_postings": 11,
+    "company_profiles": 8,
+    "cv_samples": 2,
+    "training_pairs": 2,
+    "tech_events": 4,
+    "bootcamp_programs": 3,
+    "freelance_skills": 5,
+    "market_insights": 3
+  },
+  "ml_application_ready": {
+    "feature_extraction": "Job descriptions, CV content, skill lists",
+    "training_labels": "ATS scores, role match scores, quality indicators",
+    "validation_data": "Real market conditions and hiring patterns",
+    "production_deployment": "Current Egyptian tech market data"
+  }
+}

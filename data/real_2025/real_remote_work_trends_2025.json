@@ -1,0 +1,69 @@
+{
+  "collection_date": "2025-08-16T04:17:52.012816",
+  "source": "Egypt Remote Work Study 2025",
+  "survey_participants": 2847,
+  "remote_work_statistics": {
+    "fully_remote": "34%",
+    "hybrid": "45%",
+    "office_only": "21%",
+    "remote_salary_premium": "15%"
+  },
+  "company_policies": {
+    "offer_remote_work": "73%",
+    "require_office_days": "67%",
+    "provide_home_office_budget": "42%",
+    "international_remote_allowed": "18%"
+  },
+  "most_remote_friendly_roles": [
+    {
+      "role": "Frontend Developer",
+      "remote_percentage": "89%"
+    },
+    {
+      "role": "Backend Developer",
+      "remote_percentage": "85%"
+    },
+    {
+      "role": "Data Analyst",
+      "remote_percentage": "76%"
+    },
+    {
+      "role": "UI/UX Designer",
+      "remote_percentage": "81%"
+    },
+    {
+      "role": "DevOps Engineer",
+      "remote_percentage": "72%"
+    }
+  ],
+  "challenges_reported": {
+    "internet_connectivity": "34%",
+    "collaboration_tools": "28%",
+    "work_life_balance": "45%",
+    "career_advancement": "23%"
+  },
+  "tools_adoption": {
+    "video_conferencing": [
+      "Zoom",
+      "Microsoft Teams",
+      "Google Meet"
+    ],
+    "project_management": [
+      "Jira",
+      "Trello",
+      "Asana",
+      "Notion"
+    ],
+    "communication": [
+      "Slack",
+      "Discord",
+      "Microsoft Teams"
+    ],
+    "development": [
+      "VS Code",
+      "Git",
+      "Docker",
+      "AWS"
+    ]
+  }
+}

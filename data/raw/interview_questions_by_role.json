@@ -1,0 +1,83 @@
+{
+  "frontend_developer": {
+    "technical": [
+      "What's the difference between let, const, and var in JavaScript?",
+      "Explain React hooks and when to use them",
+      "How do you optimize React application performance?",
+      "What is the Virtual DOM and how does it work?",
+      "Explain CSS specificity and how to manage it",
+      "What are the differences between REST and GraphQL?",
+      "How do you handle state management in large React applications?",
+      "Explain the concept of responsive design",
+      "What is TypeScript and why would you use it?",
+      "How do you implement lazy loading in React?"
+    ],
+    "behavioral": [
+      "Tell me about a challenging frontend project you worked on",
+      "How do you stay updated with frontend technologies?",
+      "Describe a time when you had to optimize a slow website",
+      "How do you handle disagreements with designers about UI/UX?",
+      "Tell me about a time you mentored a junior developer"
+    ],
+    "system_design": [
+      "Design a simple e-commerce product page",
+      "How would you implement a real-time chat interface?",
+      "Design a dashboard with multiple widgets",
+      "How would you handle authentication in a SPA?"
+    ]
+  },
+  "backend_developer": {
+    "technical": [
+      "Explain the difference between SQL and NoSQL databases",
+      "What is a RESTful API and what are its principles?",
+      "How do you handle database transactions?",
+      "Explain microservices architecture pros and cons",
+      "What is caching and how would you implement it?",
+      "How do you handle authentication and authorization?",
+      "Explain database indexing and when to use it",
+      "What is the CAP theorem?",
+      "How do you handle concurrent requests?",
+      "Explain the concept of API rate limiting"
+    ],
+    "behavioral": [
+      "Tell me about a time you optimized database performance",
+      "How do you handle system downtime and debugging?",
+      "Describe a complex backend system you designed",
+      "How do you ensure code quality in your team?",
+      "Tell me about a time you had to learn a new technology quickly"
+    ],
+    "system_design": [
+      "Design a URL shortener like bit.ly",
+      "Design a notification system",
+      "How would you design a payment processing system?",
+      "Design a chat application backend"
+    ]
+  },
+  "data_analyst": {
+    "technical": [
+      "Explain the difference between supervised and unsupervised learning",
+      "How do you handle missing data in datasets?",
+      "What is A/B testing and how do you analyze results?",
+      "Explain different types of joins in SQL",
+      "How do you detect outliers in data?",
+      "What is the difference between correlation and causation?",
+      "How do you validate the accuracy of your analysis?",
+      "Explain different data visualization techniques",
+      "What is statistical significance?",
+      "How do you handle imbalanced datasets?"
+    ],
+    "behavioral": [
+      "Tell me about a data analysis project that influenced business decisions",
+      "How do you present complex data to non-technical stakeholders?",
+      "Describe a time when your analysis was wrong and how you handled it",
+      "How do you ensure data quality and accuracy?",
+      "Tell me about a time you had to work with incomplete data"
+    ],
+    "case_study": [
+      "Analyze user engagement metrics for a mobile app",
+      "Design an experiment to test a new feature",
+      "How would you measure the success of a marketing campaign?",
+      "Analyze customer churn and recommend solutions"
+    ]
+  }
+}

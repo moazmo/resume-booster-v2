@@ -1,0 +1,18 @@
+{
+  "model_version": "2.0.0",
+  "deployment_date": "2025-08-16T14:23:00.946787",
+  "features": [
+    "egyptian_market_intelligence",
+    "enhanced_ats_scoring",
+    "industry_specialization_analysis",
+    "community_involvement_scoring",
+    "advanced_job_matching",
+    "ci_cd_pipeline_support"
+  ],
+  "data_sources": [
+    "egyptian_tech_communities_meetups_2025",
+    "egyptian_tech_certification_training_standards_2025",
+    "egyptian_remote_work_freelance_patterns_2025",
+    "egyptian_tech_specializations_emerging_trends_2025"
+  ]
+}

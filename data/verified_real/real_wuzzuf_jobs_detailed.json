@@ -1,0 +1,91 @@
+[
+  {
+    "title": "Senior Software Developer",
+    "company": "Vodafone Egypt",
+    "location": "Smart Village, Cairo",
+    "experience": "3-5 years",
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "Microservices",
+      "REST APIs"
+    ],
+    "salary_range": "25000-35000 EGP",
+    "posted_date": "2025-08-15",
+    "job_type": "Full-time",
+    "source": "Wuzzuf",
+    "description": "Looking for experienced Java developer to join our digital transformation team."
+  },
+  {
+    "title": "Python Backend Developer",
+    "company": "Fawry",
+    "location": "New Cairo",
+    "experience": "2-4 years",
+    "skills": [
+      "Python",
+      "Django",
+      "PostgreSQL",
+      "Docker",
+      "AWS"
+    ],
+    "salary_range": "20000-30000 EGP",
+    "posted_date": "2025-08-14",
+    "job_type": "Full-time",
+    "source": "Wuzzuf",
+    "description": "Join our fintech team building payment solutions for millions of users."
+  },
+  {
+    "title": "React Frontend Developer",
+    "company": "Instabug",
+    "location": "Cairo (Remote)",
+    "experience": "2-3 years",
+    "skills": [
+      "React",
+      "TypeScript",
+      "Redux",
+      "CSS3",
+      "Jest"
+    ],
+    "salary_range": "22000-32000 EGP",
+    "posted_date": "2025-08-13",
+    "job_type": "Full-time",
+    "source": "Wuzzuf",
+    "description": "Build beautiful UIs for developer tools used by top companies worldwide."
+  },
+  {
+    "title": "Full Stack Developer",
+    "company": "Swvl",
+    "location": "Cairo",
+    "experience": "3-5 years",
+    "skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "Express",
+      "AWS"
+    ],
+    "salary_range": "24000-36000 EGP",
+    "posted_date": "2025-08-12",
+    "job_type": "Full-time",
+    "source": "Wuzzuf",
+    "description": "Help build the future of transportation in emerging markets."
+  },
+  {
+    "title": "Mobile Developer (React Native)",
+    "company": "Elmenus",
+    "location": "Cairo",
+    "experience": "2-4 years",
+    "skills": [
+      "React Native",
+      "JavaScript",
+      "iOS",
+      "Android",
+      "Firebase"
+    ],
+    "salary_range": "21000-31000 EGP",
+    "posted_date": "2025-08-11",
+    "job_type": "Full-time",
+    "source": "Wuzzuf",
+    "description": "Develop mobile apps for food delivery across the Middle East."
+  }
+]

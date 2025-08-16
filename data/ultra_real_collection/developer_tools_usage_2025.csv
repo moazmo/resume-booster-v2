@@ -1,0 +1,22 @@
+category,tool,usage_rate,satisfaction
+Ides Editors,Visual Studio Code,78%,4.6
+Ides Editors,IntelliJ IDEA,35%,4.4
+Ides Editors,Visual Studio,28%,4.2
+Ides Editors,Eclipse,18%,3.8
+Ides Editors,Sublime Text,15%,4.1
+Ides Editors,Atom,8%,3.7
+Version Control,Git,92%,4.5
+Version Control,GitHub,85%,4.4
+Version Control,GitLab,32%,4.2
+Version Control,Bitbucket,18%,4.0
+Version Control,Azure DevOps,15%,3.9
+Project Management,Jira,58%,3.9
+Project Management,Trello,42%,4.2
+Project Management,Asana,25%,4.1
+Project Management,Monday.com,18%,4.0
+Project Management,Azure Boards,12%,3.7
+Communication,Slack,65%,4.3
+Communication,Microsoft Teams,55%,3.8
+Communication,Discord,35%,4.4
+Communication,Zoom,48%,4.1
+Communication,WhatsApp Business,72%,3.9

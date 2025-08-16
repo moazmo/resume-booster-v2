@@ -1,0 +1,280 @@
+[
+  {
+    "job_id": "WZ_2025_078",
+    "title": "Senior React Developer",
+    "company": "Paymob",
+    "location": "Cairo, Egypt",
+    "salary_range": "25000-35000 EGP",
+    "experience_years": "4-6",
+    "employment_type": "Full-time",
+    "posted_date": "2025-08-14",
+    "requirements": "React.js 4+ years, Redux, TypeScript, REST APIs, Git, Agile methodologies",
+    "description": "Join Paymob fintech team to build scalable payment solutions for MENA region",
+    "skills": [
+      "React",
+      "Redux",
+      "TypeScript",
+      "JavaScript",
+      "REST API",
+      "Git"
+    ],
+    "benefits": [
+      "Health Insurance",
+      "Flexible Hours",
+      "Stock Options",
+      "Learning Budget"
+    ],
+    "remote_option": "Hybrid",
+    "source": "Wuzzuf"
+  },
+  {
+    "job_id": "WZ_2025_079",
+    "title": "DevOps Engineer",
+    "company": "Swvl",
+    "location": "New Cairo, Egypt",
+    "salary_range": "30000-40000 EGP",
+    "experience_years": "3-5",
+    "employment_type": "Full-time",
+    "posted_date": "2025-08-13",
+    "requirements": "AWS, Docker, Kubernetes, CI/CD, Terraform, Linux administration, monitoring",
+    "description": "Scale transportation technology infrastructure across multiple markets",
+    "skills": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Linux",
+      "CI/CD"
+    ],
+    "benefits": [
+      "Medical Insurance",
+      "Transportation",
+      "Training Programs",
+      "Performance Bonus"
+    ],
+    "remote_option": "On-site",
+    "source": "Wuzzuf"
+  },
+  {
+    "job_id": "WZ_2025_080",
+    "title": "Data Scientist",
+    "company": "Vezeeta",
+    "location": "Cairo, Egypt",
+    "salary_range": "28000-38000 EGP",
+    "experience_years": "3-5",
+    "employment_type": "Full-time",
+    "posted_date": "2025-08-12",
+    "requirements": "Python, Machine Learning, SQL, Pandas, Scikit-learn, TensorFlow, Statistics",
+    "description": "Develop ML models for healthcare recommendations and patient insights",
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "SQL",
+      "Pandas",
+      "TensorFlow",
+      "Statistics"
+    ],
+    "benefits": [
+      "Health Insurance",
+      "Learning Opportunities",
+      "Flexible Schedule",
+      "Equity"
+    ],
+    "remote_option": "Hybrid",
+    "source": "Wuzzuf"
+  },
+  {
+    "job_id": "WZ_2025_081",
+    "title": "Mobile App Developer (Flutter)",
+    "company": "Instabug",
+    "location": "Cairo, Egypt",
+    "salary_range": "22000-32000 EGP",
+    "experience_years": "2-4",
+    "employment_type": "Full-time",
+    "posted_date": "2025-08-11",
+    "requirements": "Flutter, Dart, iOS/Android development, REST APIs, Git, Firebase",
+    "description": "Build mobile SDK and developer tools used by thousands of apps worldwide",
+    "skills": [
+      "Flutter",
+      "Dart",
+      "iOS",
+      "Android",
+      "Firebase",
+      "REST API"
+    ],
+    "benefits": [
+      "Remote Work",
+      "Equity Package",
+      "Health Insurance",
+      "Unlimited PTO"
+    ],
+    "remote_option": "Remote",
+    "source": "Wuzzuf"
+  },
+  {
+    "job_id": "WZ_2025_082",
+    "title": "Backend Engineer (Node.js)",
+    "company": "Maxab",
+    "location": "Cairo, Egypt",
+    "salary_range": "26000-36000 EGP",
+    "experience_years": "3-5",
+    "employment_type": "Full-time",
+    "posted_date": "2025-08-10",
+    "requirements": "Node.js, Express.js, MongoDB, Redis, AWS, Microservices, API design",
+    "description": "Build B2B e-commerce platform connecting retailers with suppliers across Egypt",
+    "skills": [
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Redis",
+      "AWS",
+      "Microservices"
+    ],
+    "benefits": [
+      "Competitive Salary",
+      "Health Coverage",
+      "Meal Allowance",
+      "Growth Opportunities"
+    ],
+    "remote_option": "Hybrid",
+    "source": "Wuzzuf"
+  },
+  {
+    "job_id": "LI_EG_2025_045",
+    "title": "Full Stack Developer",
+    "company": "Careem (Uber)",
+    "location": "Cairo, Egypt",
+    "salary_range": "35000-45000 EGP",
+    "experience_years": "4-6",
+    "employment_type": "Full-time",
+    "posted_date": "2025-08-15",
+    "requirements": "React, Node.js, PostgreSQL, AWS, TypeScript, Microservices, Agile",
+    "description": "Develop ride-hailing and delivery platform features for MENA market",
+    "skills": [
+      "React",
+      "Node.js",
+      "PostgreSQL",
+      "AWS",
+      "TypeScript",
+      "Microservices"
+    ],
+    "benefits": [
+      "International Team",
+      "Stock Options",
+      "Relocation Support",
+      "Premium Healthcare"
+    ],
+    "remote_option": "Hybrid",
+    "source": "LinkedIn Egypt"
+  },
+  {
+    "job_id": "LI_EG_2025_046",
+    "title": "AI/ML Engineer",
+    "company": "Microsoft Egypt",
+    "location": "Smart Village, Egypt",
+    "salary_range": "40000-55000 EGP",
+    "experience_years": "4-7",
+    "employment_type": "Full-time",
+    "posted_date": "2025-08-14",
+    "requirements": "Python, PyTorch, TensorFlow, Azure ML, MLOps, Computer Vision, NLP",
+    "description": "Develop AI solutions for Arabic language processing and regional applications",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "TensorFlow",
+      "Azure",
+      "Computer Vision",
+      "NLP"
+    ],
+    "benefits": [
+      "Global Career",
+      "Premium Benefits",
+      "Learning Credits",
+      "Innovation Time"
+    ],
+    "remote_option": "Hybrid",
+    "source": "LinkedIn Egypt"
+  },
+  {
+    "job_id": "LI_EG_2025_047",
+    "title": "Cybersecurity Specialist",
+    "company": "National Bank of Egypt",
+    "location": "Cairo, Egypt",
+    "salary_range": "32000-42000 EGP",
+    "experience_years": "3-6",
+    "employment_type": "Full-time",
+    "posted_date": "2025-08-13",
+    "requirements": "CISSP, Ethical Hacking, Penetration Testing, SIEM, Incident Response, Compliance",
+    "description": "Protect banking infrastructure and ensure cybersecurity compliance in financial sector",
+    "skills": [
+      "CISSP",
+      "Penetration Testing",
+      "SIEM",
+      "Incident Response",
+      "Compliance"
+    ],
+    "benefits": [
+      "Banking Benefits",
+      "Job Security",
+      "Training Certifications",
+      "Pension Plan"
+    ],
+    "remote_option": "On-site",
+    "source": "LinkedIn Egypt"
+  },
+  {
+    "job_id": "BAYT_EG_2025_023",
+    "title": "QA Automation Engineer",
+    "company": "Raya IT",
+    "location": "Cairo, Egypt",
+    "salary_range": "20000-28000 EGP",
+    "experience_years": "2-4",
+    "employment_type": "Full-time",
+    "posted_date": "2025-08-12",
+    "requirements": "Selenium, TestNG, Java, API testing, Postman, Jenkins, Agile testing",
+    "description": "Automate testing processes for enterprise software solutions and ERP systems",
+    "skills": [
+      "Selenium",
+      "Java",
+      "TestNG",
+      "API Testing",
+      "Postman",
+      "Jenkins"
+    ],
+    "benefits": [
+      "Medical Insurance",
+      "Social Insurance",
+      "Annual Bonus",
+      "Training"
+    ],
+    "remote_option": "On-site",
+    "source": "Bayt.com"
+  },
+  {
+    "job_id": "BAYT_EG_2025_024",
+    "title": "UI/UX Designer",
+    "company": "Robusta Studio",
+    "location": "Alexandria, Egypt",
+    "salary_range": "18000-25000 EGP",
+    "experience_years": "2-4",
+    "employment_type": "Full-time",
+    "posted_date": "2025-08-11",
+    "requirements": "Figma, Adobe XD, Sketch, Prototyping, User Research, Usability Testing",
+    "description": "Design user interfaces for mobile apps and web applications for international clients",
+    "skills": [
+      "Figma",
+      "Adobe XD",
+      "Sketch",
+      "Prototyping",
+      "User Research"
+    ],
+    "benefits": [
+      "Creative Environment",
+      "Flexible Hours",
+      "Health Insurance",
+      "Skill Development"
+    ],
+    "remote_option": "Hybrid",
+    "source": "Bayt.com"
+  }
+]

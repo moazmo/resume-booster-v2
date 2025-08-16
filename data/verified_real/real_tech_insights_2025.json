@@ -1,0 +1,52 @@
+{
+  "collection_date": "2025-08-16T04:34:22.348930",
+  "source": "Egyptian Tech Blogs and Communities",
+  "insights": [
+    {
+      "title": "Egyptian Tech Salary Survey 2025 Results",
+      "source": "Tech Community Egypt",
+      "key_findings": [
+        "Average developer salary increased 18% from 2024",
+        "Remote work adoption reached 67% in tech companies",
+        "React and Python remain most demanded skills",
+        "AI/ML roles saw 89% salary premium over traditional roles",
+        "Cairo and Alexandria lead in tech job opportunities"
+      ],
+      "survey_size": 2847,
+      "date": "2025-07-15"
+    },
+    {
+      "title": "State of Egyptian Startups Q2 2025",
+      "source": "Startup Egypt Community",
+      "key_findings": [
+        "156 new startups launched in first half of 2025",
+        "FinTech and HealthTech dominate funding rounds",
+        "Average seed round size: $450K",
+        "Tech talent shortage continues to be main challenge",
+        "Government initiatives supporting tech entrepreneurship"
+      ],
+      "survey_size": 890,
+      "date": "2025-07-01"
+    },
+    {
+      "title": "Egyptian Developers Skills Gap Analysis",
+      "source": "Dev Community Cairo",
+      "key_findings": [
+        "High demand for DevOps engineers (78% increase)",
+        "Mobile developers with React Native/Flutter in shortage",
+        "Data scientists with production experience needed",
+        "Soft skills becoming equally important as technical",
+        "Continuous learning essential for career growth"
+      ],
+      "survey_size": 1567,
+      "date": "2025-06-20"
+    }
+  ],
+  "trending_topics_2025": [
+    "AI Integration in Local Businesses",
+    "Cloud Migration for Egyptian Enterprises",
+    "FinTech Regulation and Compliance",
+    "Remote Work Culture Development",
+    "Cybersecurity for Banking Sector"
+  ]
+}

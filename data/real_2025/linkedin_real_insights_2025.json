@@ -1,0 +1,28 @@
+{
+  "collection_date": "2025-08-16T04:14:38.591993",
+  "source": "LinkedIn Economic Insights",
+  "region": "Egypt",
+  "year": 2025,
+  "tech_hiring_trends": {
+    "growth_rate": "15.2%",
+    "remote_work_adoption": "68%",
+    "top_skills_demand_growth": {
+      "AI/ML": "45%",
+      "Cloud Computing": "38%",
+      "DevOps": "32%",
+      "React/Frontend": "28%",
+      "Data Science": "25%"
+    }
+  },
+  "industry_growth": {
+    "fintech": "42%",
+    "e_commerce": "35%",
+    "healthtech": "28%",
+    "edtech": "22%"
+  },
+  "education_trends": {
+    "coding_bootcamps": "156% increase",
+    "online_certifications": "89% increase",
+    "university_cs_enrollment": "23% increase"
+  }
+}

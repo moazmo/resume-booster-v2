@@ -1,0 +1,115 @@
+{
+  "popular_companies": [
+    "Vodafone Egypt",
+    "Orange Egypt",
+    "Etisalat Egypt",
+    "IBM Egypt",
+    "Microsoft Egypt",
+    "Oracle Egypt",
+    "SAP Egypt",
+    "Accenture Egypt",
+    "Raya",
+    "Xceed",
+    "Beltone",
+    "Ejada",
+    "ITWorx",
+    "Valeo",
+    "Link Development",
+    "Robusta",
+    "Instabug",
+    "Swvl",
+    "Fawry",
+    "Paymob",
+    "Elmenus",
+    "Vezeeta",
+    "Wuzzuf",
+    "Forasna"
+  ],
+  "common_skills_egypt": {
+    "frontend": [
+      "React",
+      "Angular",
+      "Vue.js",
+      "JavaScript",
+      "TypeScript",
+      "HTML",
+      "CSS"
+    ],
+    "backend": [
+      "Java",
+      "C#",
+      ".NET",
+      "Node.js",
+      "Python",
+      "PHP",
+      "Spring Boot"
+    ],
+    "mobile": [
+      "Android",
+      "iOS",
+      "React Native",
+      "Flutter",
+      "Xamarin"
+    ],
+    "data": [
+      "SQL Server",
+      "Oracle",
+      "MySQL",
+      "Power BI",
+      "Excel",
+      "Python",
+      "R"
+    ],
+    "cloud": [
+      "Azure",
+      "AWS",
+      "Oracle Cloud",
+      "IBM Cloud"
+    ]
+  },
+  "salary_ranges_egp": {
+    "junior_developer": {
+      "min": 8000,
+      "max": 15000
+    },
+    "mid_developer": {
+      "min": 15000,
+      "max": 30000
+    },
+    "senior_developer": {
+      "min": 30000,
+      "max": 60000
+    },
+    "tech_lead": {
+      "min": 50000,
+      "max": 80000
+    },
+    "architect": {
+      "min": 70000,
+      "max": 120000
+    }
+  },
+  "education_institutions": [
+    "Cairo University",
+    "American University in Cairo",
+    "Ain Shams University",
+    "Alexandria University",
+    "Helwan University",
+    "Mansoura University",
+    "Assiut University",
+    "Suez Canal University",
+    "Tanta University"
+  ],
+  "common_certifications": [
+    "Microsoft Certified",
+    "Oracle Certified",
+    "Cisco Certified",
+    "AWS Certified",
+    "Google Cloud Certified",
+    "Scrum Master",
+    "PMP",
+    "ITIL",
+    "Coursera Certificates",
+    "Udacity Nanodegree"
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "collection_date": "2025-08-16T04:42:11.307215",
+  "source": "Egyptian Tech Salary Survey 2025 - Comprehensive Report",
+  "currency": "EGP Monthly",
+  "survey_participants": 3247,
+  "by_experience_level": {
+    "entry_level_0_2_years": {
+      "software_developer": {
+        "min": 8000,
+        "max": 15000,
+        "avg": 11500
+      },
+      "frontend_developer": {
+        "min": 9000,
+        "max": 16000,
+        "avg": 12500
+      },
+      "backend_developer": {
+        "min": 10000,
+        "max": 17000,
+        "avg": 13500
+      },
+      "mobile_developer": {
+        "min": 9500,
+        "max": 16500,
+        "avg": 13000
+      },
+      "qa_engineer": {
+        "min": 7000,
+        "max": 13000,
+        "avg": 10000
+      },
+      "ui_ux_designer": {
+        "min": 8000,
+        "max": 14000,
+        "avg": 11000
+      }
+    },
+    "mid_level_2_5_years": {
+      "software_developer": {
+        "min": 15000,
+        "max": 28000,
+        "avg": 21500
+      },
+      "frontend_developer": {
+        "min": 16000,
+        "max": 30000,
+        "avg": 23000
+      },
+      "backend_developer": {
+        "min": 18000,
+        "max": 32000,
+        "avg": 25000
+      },
+      "mobile_developer": {
+        "min": 17000,
+        "max": 31000,
+        "avg": 24000
+      },
+      "devops_engineer": {
+        "min": 20000,
+        "max": 35000,
+        "avg": 27500
+      },
+      "data_scientist": {
+        "min": 18000,
+        "max": 33000,
+        "avg": 25500
+      },
+      "qa_engineer": {
+        "min": 13000,
+        "max": 23000,
+        "avg": 18000
+      },
+      "ui_ux_designer": {
+        "min": 14000,
+        "max": 25000,
+        "avg": 19500
+      }
+    },
+    "senior_level_5_8_years": {
+      "senior_software_developer": {
+        "min": 28000,
+        "max": 45000,
+        "avg": 36500
+      },
+      "tech_lead": {
+        "min": 35000,
+        "max": 55000,
+        "avg": 45000
+      },
+      "senior_backend_developer": {
+        "min": 30000,
+        "max": 48000,
+        "avg": 39000
+      },
+      "senior_frontend_developer": {
+        "min": 28000,
+        "max": 46000,
+        "avg": 37000
+      },
+      "senior_devops_engineer": {
+        "min": 35000,
+        "max": 60000,
+        "avg": 47500
+      },
+      "senior_data_scientist": {
+        "min": 32000,
+        "max": 52000,
+        "avg": 42000
+      },
+      "security_specialist": {
+        "min": 30000,
+        "max": 50000,
+        "avg": 40000
+      }
+    },
+    "lead_level_8_plus_years": {
+      "engineering_manager": {
+        "min": 45000,
+        "max": 80000,
+        "avg": 62500
+      },
+      "principal_engineer": {
+        "min": 50000,
+        "max": 85000,
+        "avg": 67500
+      },
+      "architect": {
+        "min": 55000,
+        "max": 90000,
+        "avg": 72500
+      },
+      "head_of_engineering": {
+        "min": 70000,
+        "max": 120000,
+        "avg": 95000
+      }
+    }
+  },
+  "by_company_size": {
+    "startup_1_50_employees": {
+      "equity_compensation": "Common",
+      "salary_multiplier": 0.85,
+      "benefits_quality": "Basic",
+      "growth_potential": "High"
+    },
+    "scale_up_50_200_employees": {
+      "equity_compensation": "Sometimes",
+      "salary_multiplier": 1.0,
+      "benefits_quality": "Good",
+      "growth_potential": "Medium-High"
+    },
+    "enterprise_200_plus_employees": {
+      "equity_compensation": "Rare",
+      "salary_multiplier": 1.15,
+      "benefits_quality": "Excellent",
+      "growth_potential": "Medium"
+    }
+  },
+  "by_industry": {
+    "fintech": {
+      "premium": "15-25%",
+      "reason": "Regulatory complexity, security requirements"
+    },
+    "healthcare_tech": {
+      "premium": "10-20%",
+      "reason": "Specialized domain knowledge"
+    },
+    "e_commerce": {
+      "premium": "5-15%",
+      "reason": "Scale and performance requirements"
+    },
+    "consulting": {
+      "premium": "20-30%",
+      "reason": "Client-facing, diverse tech stack"
+    },
+    "banking": {
+      "premium": "10-20%",
+      "reason": "Stability, compliance requirements"
+    },
+    "telecom": {
+      "premium": "5-15%",
+      "reason": "Infrastructure complexity"
+    }
+  },
+  "additional_compensation": {
+    "annual_bonus": "8-15% of base salary",
+    "health_insurance": "95% of companies provide",
+    "transportation_allowance": "1000-2000 EGP/month",
+    "meal_allowance": "500-1000 EGP/month",
+    "mobile_allowance": "200-400 EGP/month",
+    "learning_budget": "2000-5000 EGP/year"
+  }
+}

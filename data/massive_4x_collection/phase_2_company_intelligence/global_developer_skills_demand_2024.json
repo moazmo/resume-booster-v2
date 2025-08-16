@@ -1,0 +1,297 @@
+{
+  "data_source": "survey.stackoverflow.co/2024",
+  "collection_date": "2025-08-16",
+  "data_type": "real_global_developer_skills_demand_2024",
+  "survey_scope": "65,000+ developers worldwide - Stack Overflow Developer Survey 2024",
+  "relevance_to_egyptian_market": "Global trends applicable to Egyptian tech sector",
+  "programming_languages_popularity": {
+    "most_popular": {
+      "javascript": {
+        "percentage": 62.3,
+        "global_ranking": 1,
+        "trend": "Consistent leader across years",
+        "salary_median_usd": 63694,
+        "egyptian_market_relevance": "Critical for web development jobs"
+      },
+      "html_css": {
+        "percentage": 52.9,
+        "global_ranking": 2,
+        "salary_median_usd": 61485,
+        "egyptian_market_relevance": "Essential frontend skills"
+      },
+      "python": {
+        "percentage": 51.0,
+        "global_ranking": 3,
+        "salary_median_usd": 67723,
+        "trend": "High demand in data science and AI",
+        "egyptian_market_relevance": "Growing demand in Egyptian AI/ML sector"
+      },
+      "sql": {
+        "percentage": 51.0,
+        "global_ranking": 4,
+        "salary_median_usd": 64919,
+        "egyptian_market_relevance": "Universal database requirement"
+      },
+      "typescript": {
+        "percentage": 38.5,
+        "global_ranking": 5,
+        "salary_median_usd": 65907,
+        "trend": "Growing adoption for large-scale applications",
+        "egyptian_market_relevance": "Increasing adoption in Egyptian startups"
+      },
+      "bash_shell": {
+        "percentage": 33.9,
+        "global_ranking": 6,
+        "salary_median_usd": 75184,
+        "egyptian_market_relevance": "DevOps and system administration"
+      },
+      "java": {
+        "percentage": 30.3,
+        "global_ranking": 7,
+        "salary_median_usd": 61714,
+        "egyptian_market_relevance": "Enterprise development in Egyptian companies"
+      },
+      "csharp": {
+        "percentage": 27.1,
+        "global_ranking": 8,
+        "salary_median_usd": 66066,
+        "egyptian_market_relevance": "Microsoft stack dominance in Egyptian enterprises"
+      },
+      "cpp": {
+        "percentage": 23.0,
+        "global_ranking": 9,
+        "salary_median_usd": 64444,
+        "egyptian_market_relevance": "System programming and performance-critical applications"
+      },
+      "php": {
+        "percentage": 18.2,
+        "global_ranking": 11,
+        "salary_median_usd": 49586,
+        "egyptian_market_relevance": "Web development legacy systems"
+      }
+    },
+    "high_paying_languages": {
+      "erlang": {
+        "salary_median_usd": 100636,
+        "percentage": "specialist",
+        "egyptian_market_relevance": "Limited but high-value telecom sector"
+      },
+      "elixir": {
+        "salary_median_usd": 96000,
+        "percentage": "specialist",
+        "egyptian_market_relevance": "Emerging for scalable systems"
+      },
+      "clojure": {
+        "salary_median_usd": 95541,
+        "percentage": "specialist",
+        "egyptian_market_relevance": "Fintech applications"
+      },
+      "rust": {
+        "percentage": 12.6,
+        "salary_median_usd": 76292,
+        "admired_percentage": 82.2,
+        "egyptian_market_relevance": "Growing interest in performance-critical applications"
+      },
+      "go": {
+        "percentage": 13.5,
+        "salary_median_usd": 76433,
+        "admired_percentage": 67.7,
+        "egyptian_market_relevance": "Backend microservices, cloud infrastructure"
+      }
+    }
+  },
+  "web_frameworks_demand": {
+    "most_popular": {
+      "nodejs": {
+        "percentage": 40.8,
+        "ranking": 1,
+        "egyptian_market_relevance": "Backend JavaScript development"
+      },
+      "react": {
+        "percentage": 39.5,
+        "ranking": 2,
+        "admired_percentage": 62.2,
+        "egyptian_market_relevance": "Frontend framework leader in Egyptian startups"
+      },
+      "nextjs": {
+        "percentage": 17.9,
+        "ranking": 4,
+        "egyptian_market_relevance": "Modern React applications"
+      },
+      "express": {
+        "percentage": 17.8,
+        "ranking": 5,
+        "egyptian_market_relevance": "Node.js backend development"
+      },
+      "angular": {
+        "percentage": 17.1,
+        "ranking": 6,
+        "egyptian_market_relevance": "Enterprise applications"
+      },
+      "vuejs": {
+        "percentage": 15.4,
+        "ranking": 8,
+        "egyptian_market_relevance": "Alternative frontend framework"
+      },
+      "flask": {
+        "percentage": 12.9,
+        "ranking": 10,
+        "egyptian_market_relevance": "Python web development"
+      },
+      "django": {
+        "percentage": 12.0,
+        "ranking": 12,
+        "egyptian_market_relevance": "Python full-stack development"
+      },
+      "fastapi": {
+        "percentage": 9.9,
+        "ranking": 14,
+        "admired_percentage": 64.9,
+        "egyptian_market_relevance": "Modern Python API development"
+      }
+    }
+  },
+  "databases_demand": {
+    "most_popular": {
+      "postgresql": {
+        "percentage": 48.7,
+        "ranking": 1,
+        "admired_percentage": 74.5,
+        "egyptian_market_relevance": "Primary choice for new Egyptian projects"
+      },
+      "mysql": {
+        "percentage": 40.3,
+        "ranking": 2,
+        "egyptian_market_relevance": "Legacy systems and LAMP stack"
+      },
+      "sqlite": {
+        "percentage": 33.1,
+        "ranking": 3,
+        "egyptian_market_relevance": "Mobile and embedded applications"
+      },
+      "mongodb": {
+        "percentage": 24.8,
+        "ranking": 5,
+        "egyptian_market_relevance": "NoSQL for modern web applications"
+      },
+      "redis": {
+        "percentage": 20.0,
+        "ranking": 6,
+        "egyptian_market_relevance": "Caching and session management"
+      }
+    }
+  },
+  "cloud_platforms_demand": {
+    "most_popular": {
+      "aws": {
+        "percentage": 48.0,
+        "ranking": 1,
+        "egyptian_market_relevance": "Dominant cloud provider in Egyptian enterprises"
+      },
+      "azure": {
+        "percentage": 27.8,
+        "ranking": 2,
+        "egyptian_market_relevance": "Microsoft ecosystem integration"
+      },
+      "google_cloud": {
+        "percentage": 25.1,
+        "ranking": 3,
+        "egyptian_market_relevance": "AI/ML services growing adoption"
+      }
+    }
+  },
+  "development_tools_demand": {
+    "most_popular": {
+      "docker": {
+        "percentage": 53.9,
+        "ranking": 1,
+        "admired_percentage": 77.5,
+        "egyptian_market_relevance": "Containerization standard"
+      },
+      "npm": {
+        "percentage": 49.6,
+        "ranking": 2,
+        "egyptian_market_relevance": "JavaScript package management"
+      },
+      "kubernetes": {
+        "percentage": 19.4,
+        "ranking": 9,
+        "egyptian_market_relevance": "Container orchestration for scale"
+      }
+    }
+  },
+  "ide_preferences": {
+    "visual_studio_code": {
+      "percentage": 73.6,
+      "ranking": 1,
+      "egyptian_market_relevance": "Universal IDE choice"
+    },
+    "visual_studio": {
+      "percentage": 29.3,
+      "ranking": 2,
+      "egyptian_market_relevance": "Microsoft stack development"
+    },
+    "intellij_idea": {
+      "percentage": 26.8,
+      "ranking": 3,
+      "egyptian_market_relevance": "Java enterprise development"
+    }
+  },
+  "ai_tools_adoption": {
+    "chatgpt": {
+      "percentage": 82.1,
+      "ranking": 1,
+      "admired_percentage": 74.4,
+      "egyptian_market_relevance": "Widespread adoption for coding assistance"
+    },
+    "github_copilot": {
+      "percentage": 41.2,
+      "ranking": 2,
+      "admired_percentage": 72.1,
+      "egyptian_market_relevance": "Professional development tool"
+    }
+  },
+  "ml_model_training_insights": {
+    "ats_scoring_priorities": {
+      "javascript": "High demand skill - weight 0.25",
+      "python": "High demand skill - weight 0.25", 
+      "react": "Frontend framework leader - weight 0.20",
+      "nodejs": "Backend standard - weight 0.15",
+      "sql": "Universal requirement - weight 0.15",
+      "typescript": "Growing adoption - weight 0.10",
+      "docker": "DevOps essential - weight 0.10"
+    },
+    "salary_prediction_factors": {
+      "high_paying_skills": ["Erlang", "Elixir", "Rust", "Go", "Bash/Shell"],
+      "mainstream_good_pay": ["Python", "TypeScript", "C#", "Java"],
+      "entry_level_accessible": ["JavaScript", "HTML/CSS", "PHP"]
+    },
+    "job_matching_relevance": {
+      "frontend_developer": ["JavaScript", "React", "HTML/CSS", "TypeScript"],
+      "backend_developer": ["Python", "Node.js", "Java", "C#", "SQL"],
+      "fullstack_developer": ["JavaScript", "Python", "React", "Node.js", "SQL"],
+      "devops_engineer": ["Docker", "Kubernetes", "AWS", "Bash/Shell"],
+      "data_scientist": ["Python", "SQL", "Pandas", "NumPy"]
+    }
+  },
+  "egyptian_market_adaptation": {
+    "priority_skills": [
+      "JavaScript (62.3% global demand)",
+      "Python (51% global demand)", 
+      "React (39.5% global demand)",
+      "SQL (51% global demand)",
+      "Node.js (40.8% global demand)"
+    ],
+    "emerging_skills": [
+      "TypeScript (38.5% global demand)",
+      "Docker (53.9% global demand)",
+      "AWS (48% cloud market leader)"
+    ],
+    "salary_expectations": {
+      "python_developers": "Above median at $67,723 USD equivalent",
+      "javascript_developers": "Median at $63,694 USD equivalent",
+      "react_specialists": "Premium frontend rates",
+      "cloud_aws_experts": "High demand premium rates"
+    }
+  }
+}

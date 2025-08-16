@@ -1,0 +1,143 @@
+{
+  "programming_languages": {
+    "web": [
+      "JavaScript",
+      "TypeScript",
+      "HTML",
+      "CSS",
+      "PHP",
+      "Ruby"
+    ],
+    "backend": [
+      "Python",
+      "Java",
+      "C#",
+      "C++",
+      "Go",
+      "Rust",
+      "Scala",
+      "Kotlin"
+    ],
+    "mobile": [
+      "Swift",
+      "Objective-C",
+      "Kotlin",
+      "Java",
+      "Dart"
+    ],
+    "data": [
+      "Python",
+      "R",
+      "SQL",
+      "Scala",
+      "Julia",
+      "MATLAB"
+    ]
+  },
+  "frameworks_libraries": {
+    "frontend": [
+      "React",
+      "Angular",
+      "Vue.js",
+      "Svelte",
+      "jQuery",
+      "Bootstrap"
+    ],
+    "backend": [
+      "Django",
+      "Flask",
+      "FastAPI",
+      "Spring Boot",
+      "Express.js",
+      "Ruby on Rails"
+    ],
+    "mobile": [
+      "React Native",
+      "Flutter",
+      "Xamarin",
+      "Ionic"
+    ],
+    "data": [
+      "Pandas",
+      "NumPy",
+      "scikit-learn",
+      "TensorFlow",
+      "PyTorch",
+      "Keras"
+    ]
+  },
+  "databases": {
+    "relational": [
+      "MySQL",
+      "PostgreSQL",
+      "SQL Server",
+      "Oracle",
+      "SQLite"
+    ],
+    "nosql": [
+      "MongoDB",
+      "Cassandra",
+      "Redis",
+      "Elasticsearch",
+      "DynamoDB"
+    ],
+    "cloud": [
+      "Amazon RDS",
+      "Azure SQL",
+      "Google Cloud SQL",
+      "Firebase"
+    ]
+  },
+  "cloud_platforms": {
+    "aws": [
+      "EC2",
+      "S3",
+      "Lambda",
+      "RDS",
+      "CloudWatch",
+      "IAM"
+    ],
+    "azure": [
+      "App Service",
+      "SQL Database",
+      "Functions",
+      "Storage",
+      "Monitor"
+    ],
+    "gcp": [
+      "Compute Engine",
+      "Cloud Storage",
+      "Cloud Functions",
+      "BigQuery"
+    ]
+  },
+  "tools_technologies": {
+    "version_control": [
+      "Git",
+      "GitHub",
+      "GitLab",
+      "Bitbucket",
+      "SVN"
+    ],
+    "ci_cd": [
+      "Jenkins",
+      "GitHub Actions",
+      "GitLab CI",
+      "Azure DevOps",
+      "CircleCI"
+    ],
+    "containerization": [
+      "Docker",
+      "Kubernetes",
+      "Podman",
+      "OpenShift"
+    ],
+    "monitoring": [
+      "Prometheus",
+      "Grafana",
+      "ELK Stack",
+      "Datadog",
+      "New Relic"
+    ]
+  }
+}

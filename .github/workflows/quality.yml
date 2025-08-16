@@ -1,0 +1,76 @@
+name: Code Quality
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v4
+    
+    - name: Set up Python 3.11
+      uses: actions/setup-python@v4
+      with:
+        python-version: 3.11
+    
+    - name: Install quality tools
+      run: |
+        python -m pip install --upgrade pip
+        pip install black isort flake8 mypy bandit safety
+        pip install -r requirements.txt
+    
+    - name: Format check with Black
+      run: |
+        black --check --diff .
+    
+    - name: Import sorting check with isort
+      run: |
+        isort --check-only --diff .
+    
+    - name: Lint with flake8
+      run: |
+        flake8 . --max-line-length=88 --extend-ignore=E203,W503
+    
+    - name: Type checking with mypy
+      run: |
+        mypy enhanced_ml_models_v2.py ml_pipeline.py deploy_v2.py --ignore-missing-imports
+    
+    - name: Security check with bandit
+      run: |
+        bandit -r . -x .venv/,test_* -f json -o bandit-report.json
+    
+    - name: Dependency security check
+      run: |
+        safety check --json --output safety-report.json
+    
+    - name: Upload security reports
+      uses: actions/upload-artifact@v3
+      if: always()
+      with:
+        name: security-reports
+        path: |
+          bandit-report.json
+          safety-report.json
+    
+    - name: Performance test
+      run: |
+        python -c "
+        import time
+        from enhanced_ml_models_v2 import ModelManager
+        
+        start_time = time.time()
+        manager = ModelManager()
+        manager.load_models()
+        load_time = time.time() - start_time
+        
+        print(f'Model loading time: {load_time:.2f}s')
+        if load_time > 30:
+            print('⚠️ Model loading is slow')
+        else:
+            print('✅ Model loading performance OK')
+        "

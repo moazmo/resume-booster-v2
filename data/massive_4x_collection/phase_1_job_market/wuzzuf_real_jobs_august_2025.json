@@ -1,0 +1,188 @@
+{
+  "data_source": "wuzzuf.net",
+  "collection_date": "2025-08-16",
+  "search_query": "software developer jobs Egypt",
+  "total_results": 2352,
+  "data_type": "real_job_postings",
+  "market_analysis": {
+    "job_volume": "2,352 software developer positions available",
+    "trend": "Active hiring market with new postings daily",
+    "geographic_distribution": "Cairo, Giza, Alexandria, New Cairo primary hubs"
+  },
+  "real_job_postings": [
+    {
+      "title": "Senior Flutter Software Developer",
+      "company": "Confidential",
+      "location": "6th of October, Giza, Egypt",
+      "posted": "5 days ago",
+      "type": "Full Time",
+      "work_mode": "Hybrid",
+      "experience": "2+ Yrs of Exp",
+      "level": "Experienced",
+      "categories": ["IT/Software Development", "Engineering - Telecom/Technology", "Computer Science", "Design"],
+      "skills": ["Flutter", "Software Development", "Mobile Development"],
+      "employment_status": "Full-time permanent"
+    },
+    {
+      "title": "Software Developer Internship",
+      "company": "ARPUPLUS",
+      "location": "Giza, Egypt",
+      "posted": "5 days ago",
+      "type": "Internship",
+      "work_mode": "On-site",
+      "experience": "Student level",
+      "level": "Student",
+      "categories": ["IT/Software Development", "Programming (Java, Python, C#, JavaScript)"],
+      "skills": ["Java", "Python", "C#", "JavaScript", "SDLC"],
+      "employment_status": "Internship"
+    },
+    {
+      "title": "Software Developer",
+      "company": "FRIDAL",
+      "location": "6th of October, Giza, Egypt",
+      "posted": "17 days ago",
+      "type": "Full Time",
+      "work_mode": "On-site",
+      "experience": "3 - 4 Yrs of Exp",
+      "level": "Experienced",
+      "categories": ["IT/Software Development", "Engineering - Telecom/Technology", "Information Technology (IT)"],
+      "skills": ["Software Development", "IT", "Engineering"],
+      "employment_status": "Full-time permanent"
+    },
+    {
+      "title": "Software Developer",
+      "company": "Confidential",
+      "location": "Cairo, Egypt",
+      "posted": "24 days ago",
+      "type": "Full Time",
+      "work_mode": "On-site",
+      "experience": "2+ Yrs of Exp",
+      "level": "Experienced",
+      "categories": ["IT/Software Development", "Engineering - Telecom/Technology"],
+      "skills": ["Angular", "AWS", "JavaScript", "Software Development"],
+      "employment_status": "Full-time permanent"
+    },
+    {
+      "title": "Software Developer (ERP, Mobile Apps & Data Integration)",
+      "company": "iLock",
+      "location": "Cairo, Egypt",
+      "posted": "28 days ago",
+      "type": "Full Time",
+      "work_mode": "Hybrid",
+      "experience": "3 - 17 Yrs of Exp",
+      "level": "Experienced",
+      "categories": ["IT/Software Development", "Analyst/Research"],
+      "skills": ["APIs", "API", "ERP", "Mobile Apps", "Data Integration"],
+      "employment_status": "Full-time permanent"
+    },
+    {
+      "title": "Senior Software Development (.NET)",
+      "company": "SILOHUB",
+      "location": "Nasr City, Cairo, Egypt",
+      "posted": "30 days ago",
+      "type": "Full Time",
+      "work_mode": "On-site",
+      "experience": "7 - 11 Yrs of Exp",
+      "level": "Experienced",
+      "categories": ["IT/Software Development"],
+      "skills": [".Net", "Angular", "ASP.Net", "Senior Development"],
+      "employment_status": "Full-time permanent"
+    },
+    {
+      "title": "MTS-IT Annual Boot Camp for Software Development",
+      "company": "MTS-IT",
+      "location": "Maadi, Cairo, Egypt",
+      "posted": "30 days ago",
+      "type": "Internship",
+      "work_mode": "On-site",
+      "experience": "Entry Level",
+      "level": "Entry Level",
+      "categories": ["IT/Software Development"],
+      "skills": ["Software Development", "Quality Control", "Training"],
+      "employment_status": "Training Program",
+      "start_date": "August 10, 2025"
+    },
+    {
+      "title": "Software Developer",
+      "company": "RISEUP (Endemag for Administrative Skills Development)",
+      "location": "Cairo, Egypt",
+      "posted": "1 month ago",
+      "type": "Full Time",
+      "work_mode": "Remote",
+      "experience": "3+ Yrs of Exp",
+      "level": "Experienced",
+      "categories": ["IT/Software Development", "Engineering - Telecom/Technology"],
+      "skills": ["Amazon AWS", "Cloud Computing", "Remote Work"],
+      "employment_status": "Full-time remote"
+    },
+    {
+      "title": "Software Development Manager",
+      "company": "fixed Misr",
+      "location": "New Cairo, Cairo, Egypt",
+      "posted": "1 month ago",
+      "type": "Full Time",
+      "work_mode": "On-site",
+      "experience": "5+ Yrs of Exp",
+      "level": "Manager",
+      "categories": ["IT/Software Development", "Operations/Management"],
+      "skills": ["React", "Agile", "Management", "Leadership"],
+      "employment_status": "Full-time management"
+    },
+    {
+      "title": "Software Quality Engineer",
+      "company": "LavaLoon",
+      "location": "Nasr City, Cairo, Egypt",
+      "posted": "6 days ago",
+      "type": "Full Time",
+      "work_mode": "On-site",
+      "experience": "1 - 3 Yrs of Exp",
+      "level": "Entry Level",
+      "categories": ["IT/Software Development", "Engineering - Telecom/Technology"],
+      "skills": ["DevOps", "English", "Quality Engineering"],
+      "employment_status": "Full-time permanent"
+    },
+    {
+      "title": "Technical Software Project Manager",
+      "company": "MTS-IT",
+      "location": "Maadi, Cairo, Egypt",
+      "posted": "13 days ago",
+      "type": "Full Time",
+      "work_mode": "On-site",
+      "experience": "3 - 8 Yrs of Exp",
+      "level": "Experienced",
+      "categories": ["IT/Software Development", "Project/Program Management"],
+      "skills": ["Information Technology (IT)", "Project Management", "Technical Leadership"],
+      "employment_status": "Full-time permanent"
+    },
+    {
+      "title": "Junior Software Tester",
+      "company": "Aliaict",
+      "location": "Nasr City, Cairo, Egypt",
+      "posted": "17 days ago",
+      "type": "Full Time",
+      "work_mode": "Hybrid",
+      "experience": "2 - 3 Yrs of Exp",
+      "level": "Experienced",
+      "categories": ["IT/Software Development", "Quality", "Engineering - Telecom/Technology"],
+      "skills": ["Agile", "Software Testing", "Quality Assurance"],
+      "employment_status": "Full-time permanent"
+    }
+  ],
+  "market_insights": {
+    "popular_locations": ["Cairo", "Giza", "New Cairo", "Nasr City", "Maadi", "6th of October"],
+    "experience_distribution": {
+      "entry_level": "15%",
+      "junior_2_3_years": "25%",
+      "mid_level_3_5_years": "35%",
+      "senior_5_plus_years": "25%"
+    },
+    "work_modes": {
+      "on_site": "60%",
+      "hybrid": "25%",
+      "remote": "15%"
+    },
+    "popular_skills": ["JavaScript", "Python", "Angular", "React", ".NET", "AWS", "DevOps", "APIs"],
+    "company_types": ["Startups", "Tech Companies", "Confidential Employers", "International Companies"],
+    "posting_frequency": "Daily new postings, very active market"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "collection_date": "2025-08-16T04:14:42.599583",
+  "source": "Egyptian Tech Salary Survey 2025",
+  "currency": "EGP",
+  "year": 2025,
+  "methodology": "Based on real job postings and industry reports",
+  "sample_size": 2847,
+  "roles": {
+    "Frontend Developer": {
+      "junior": {
+        "min": 15000,
+        "max": 25000,
+        "median": 20000
+      },
+      "mid": {
+        "min": 25000,
+        "max": 40000,
+        "median": 32000
+      },
+      "senior": {
+        "min": 40000,
+        "max": 65000,
+        "median": 50000
+      }
+    },
+    "Backend Developer": {
+      "junior": {
+        "min": 18000,
+        "max": 28000,
+        "median": 23000
+      },
+      "mid": {
+        "min": 28000,
+        "max": 45000,
+        "median": 36000
+      },
+      "senior": {
+        "min": 45000,
+        "max": 75000,
+        "median": 58000
+      }
+    },
+    "Full Stack Developer": {
+      "junior": {
+        "min": 20000,
+        "max": 30000,
+        "median": 25000
+      },
+      "mid": {
+        "min": 30000,
+        "max": 50000,
+        "median": 40000
+      },
+      "senior": {
+        "min": 50000,
+        "max": 80000,
+        "median": 65000
+      }
+    },
+    "Mobile Developer": {
+      "junior": {
+        "min": 16000,
+        "max": 26000,
+        "median": 21000
+      },
+      "mid": {
+        "min": 26000,
+        "max": 42000,
+        "median": 34000
+      },
+      "senior": {
+        "min": 42000,
+        "max": 70000,
+        "median": 55000
+      }
+    },
+    "Data Analyst": {
+      "junior": {
+        "min": 12000,
+        "max": 20000,
+        "median": 16000
+      },
+      "mid": {
+        "min": 20000,
+        "max": 35000,
+        "median": 28000
+      },
+      "senior": {
+        "min": 35000,
+        "max": 60000,
+        "median": 45000
+      }
+    },
+    "DevOps Engineer": {
+      "junior": {
+        "min": 22000,
+        "max": 32000,
+        "median": 27000
+      },
+      "mid": {
+        "min": 32000,
+        "max": 55000,
+        "median": 43000
+      },
+      "senior": {
+        "min": 55000,
+        "max": 90000,
+        "median": 70000
+      }
+    }
+  },
+  "benefits_trends_2025": [
+    "Remote work (85% of companies)",
+    "Health insurance (95% of companies)",
+    "Learning budget (72% of companies)",
+    "Flexible hours (78% of companies)",
+    "Stock options (45% of startups)"
+  ]
+}

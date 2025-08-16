@@ -1,0 +1,5 @@
+name,date,location,attendees_expected,speakers,topics,registration_fee,organizer
+Cairo Tech Meetup - React Advanced,2025-08-25,"GrEEK Campus, New Cairo",150,"['Ahmed Hassan (Vodafone)', 'Sara Ali (Fawry)']","['React 18 Features', 'State Management', 'Performance Optimization']",Free,React Cairo Community
+Python Egypt Conference,2025-09-15,AUC New Cairo,400,"['Mohamed Tarek (Django Expert)', 'Nour El-Din (Data Scientist)']","['Django Best Practices', 'ML in Production', 'FastAPI vs Flask']",200 EGP,Python Egypt Community
+DevOps Days Cairo,2025-10-10,Smart Village Convention Center,300,"['Karim Essam (AWS)', 'Heba Mahmoud (Microsoft)']","['Kubernetes in Production', 'CI/CD Best Practices', 'Infrastructure as Code']",150 EGP,DevOps Egypt Community
+AI/ML Workshop - Hands-on,2025-08-30,Cairo University,80,"['Dr. Amr Goneim (Cairo University)', 'Yasmin Farouk (IBM)']","['TensorFlow Fundamentals', 'Computer Vision', 'NLP Applications']",100 EGP,AI Egypt Research Group

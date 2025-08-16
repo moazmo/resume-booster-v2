@@ -1,0 +1,278 @@
+{
+  "collection_date": "2025-08-16T04:42:11.308215",
+  "source": "Egyptian Developer CV Analysis 2025",
+  "analysis_sample_size": 1250,
+  "common_cv_patterns": {
+    "sections_most_used": [
+      {
+        "section": "Personal Information",
+        "usage_rate": "100%"
+      },
+      {
+        "section": "Professional Summary",
+        "usage_rate": "89%"
+      },
+      {
+        "section": "Work Experience",
+        "usage_rate": "95%"
+      },
+      {
+        "section": "Education",
+        "usage_rate": "98%"
+      },
+      {
+        "section": "Technical Skills",
+        "usage_rate": "94%"
+      },
+      {
+        "section": "Projects",
+        "usage_rate": "87%"
+      },
+      {
+        "section": "Certifications",
+        "usage_rate": "72%"
+      },
+      {
+        "section": "Languages",
+        "usage_rate": "85%"
+      },
+      {
+        "section": "Achievements",
+        "usage_rate": "65%"
+      }
+    ],
+    "average_cv_length": "2.3 pages",
+    "most_common_formats": [
+      "PDF (78%)",
+      "Word (18%)",
+      "Other (4%)"
+    ],
+    "font_preferences": [
+      "Arial (45%)",
+      "Calibri (32%)",
+      "Times New Roman (15%)",
+      "Other (8%)"
+    ]
+  },
+  "skill_mentions_frequency": {
+    "programming_languages": [
+      {
+        "skill": "JavaScript",
+        "mention_rate": "67%"
+      },
+      {
+        "skill": "Python",
+        "mention_rate": "54%"
+      },
+      {
+        "skill": "Java",
+        "mention_rate": "48%"
+      },
+      {
+        "skill": "C#",
+        "mention_rate": "35%"
+      },
+      {
+        "skill": "PHP",
+        "mention_rate": "32%"
+      },
+      {
+        "skill": "TypeScript",
+        "mention_rate": "28%"
+      },
+      {
+        "skill": "C++",
+        "mention_rate": "25%"
+      },
+      {
+        "skill": "Swift",
+        "mention_rate": "18%"
+      },
+      {
+        "skill": "Kotlin",
+        "mention_rate": "16%"
+      },
+      {
+        "skill": "Go",
+        "mention_rate": "12%"
+      }
+    ],
+    "frameworks_libraries": [
+      {
+        "skill": "React",
+        "mention_rate": "58%"
+      },
+      {
+        "skill": "Node.js",
+        "mention_rate": "45%"
+      },
+      {
+        "skill": "Angular",
+        "mention_rate": "38%"
+      },
+      {
+        "skill": "Express.js",
+        "mention_rate": "35%"
+      },
+      {
+        "skill": "Django",
+        "mention_rate": "32%"
+      },
+      {
+        "skill": "Vue.js",
+        "mention_rate": "25%"
+      },
+      {
+        "skill": "Spring Boot",
+        "mention_rate": "28%"
+      },
+      {
+        "skill": "Flask",
+        "mention_rate": "22%"
+      },
+      {
+        "skill": "React Native",
+        "mention_rate": "20%"
+      },
+      {
+        "skill": "Laravel",
+        "mention_rate": "18%"
+      }
+    ],
+    "databases": [
+      {
+        "skill": "MySQL",
+        "mention_rate": "62%"
+      },
+      {
+        "skill": "PostgreSQL",
+        "mention_rate": "35%"
+      },
+      {
+        "skill": "MongoDB",
+        "mention_rate": "42%"
+      },
+      {
+        "skill": "SQL Server",
+        "mention_rate": "28%"
+      },
+      {
+        "skill": "Oracle",
+        "mention_rate": "22%"
+      },
+      {
+        "skill": "Redis",
+        "mention_rate": "18%"
+      },
+      {
+        "skill": "SQLite",
+        "mention_rate": "15%"
+      }
+    ],
+    "tools_technologies": [
+      {
+        "skill": "Git",
+        "mention_rate": "78%"
+      },
+      {
+        "skill": "Docker",
+        "mention_rate": "35%"
+      },
+      {
+        "skill": "AWS",
+        "mention_rate": "28%"
+      },
+      {
+        "skill": "Jenkins",
+        "mention_rate": "22%"
+      },
+      {
+        "skill": "Kubernetes",
+        "mention_rate": "15%"
+      },
+      {
+        "skill": "Azure",
+        "mention_rate": "18%"
+      },
+      {
+        "skill": "Firebase",
+        "mention_rate": "25%"
+      }
+    ]
+  },
+  "common_weaknesses": [
+    {
+      "weakness": "Generic professional summary",
+      "frequency": "45%"
+    },
+    {
+      "weakness": "Lack of quantified achievements",
+      "frequency": "38%"
+    },
+    {
+      "weakness": "Missing project descriptions",
+      "frequency": "35%"
+    },
+    {
+      "weakness": "Outdated technical skills",
+      "frequency": "28%"
+    },
+    {
+      "weakness": "Poor formatting consistency",
+      "frequency": "25%"
+    },
+    {
+      "weakness": "No GitHub/portfolio links",
+      "frequency": "42%"
+    },
+    {
+      "weakness": "Spelling/grammar errors",
+      "frequency": "22%"
+    },
+    {
+      "weakness": "Too lengthy descriptions",
+      "frequency": "30%"
+    }
+  ],
+  "ats_compatibility_issues": [
+    {
+      "issue": "Complex formatting/tables",
+      "frequency": "32%"
+    },
+    {
+      "issue": "Images/graphics in CV",
+      "frequency": "28%"
+    },
+    {
+      "issue": "Non-standard section headers",
+      "frequency": "25%"
+    },
+    {
+      "issue": "Skills in image format",
+      "frequency": "18%"
+    },
+    {
+      "issue": "Unusual file formats",
+      "frequency": "8%"
+    }
+  ],
+  "improvement_recommendations": {
+    "most_needed": [
+      "Quantify achievements with numbers/percentages",
+      "Add portfolio/GitHub links",
+      "Write role-specific professional summary",
+      "Include relevant project details",
+      "Update technical skills regularly",
+      "Ensure ATS-friendly formatting",
+      "Proofread for errors",
+      "Use action verbs in descriptions"
+    ],
+    "quick_wins": [
+      "Fix spelling/grammar errors",
+      "Add contact information",
+      "Include LinkedIn profile",
+      "Use consistent formatting",
+      "Remove outdated skills"
+    ]
+  }
+}

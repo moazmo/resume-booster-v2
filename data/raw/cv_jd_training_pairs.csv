@@ -1,0 +1,1074 @@
+cv_id,job_id,cv_text,job_description,target_role,ats_score,role_match_score,label,skills_overlap,experience_years,has_github,has_linkedin
+frontend_developer_resume_7,frontend_developer_1,"Sara Ali
+Frontend Developer
+
+EDUCATION
+Bachelor of Computer Science
+Ain Shams University
+2021 - 2025
+
+TECHNICAL SKILLS
+React, JavaScript, HTML, CSS, Redux, Git
+
+PROFESSIONAL EXPERIENCE
+InnovateSoft - Senior React Developer (2019 - 2022)
+• Developed responsive web applications using React and Redux
+• Optimized application performance reducing load time by 40%
+
+
+PROJECTS
+• Task Management App - Vue.js, Firebase
+• Portfolio Website - HTML, CSS, JavaScript
+
+LANGUAGES
+Arabic (Native), English (Fluent)","Frontend Developer - Instabug
+
+Location: Giza
+Experience Level: Mid-level
+Employment Type: Contract
+
+Job Requirements:
+• Experience with HTML5, CSS3, and responsive design
+• Proficiency in React.js and modern JavaScript (ES6+)
+• Familiarity with build tools (Webpack, Vite)
+• Understanding of RESTful APIs
+• 3+ years of experience in frontend development
+
+Responsibilities:
+• Participate in code reviews and team meetings
+• Build reusable components and front-end libraries
+• Develop user-facing features using React.js
+• Collaborate with UX/UI designers and backend developers
+• Ensure cross-browser compatibility and responsive design
+• Optimize applications for maximum speed and scalability
+
+Nice to Have:
+• Understanding of accessibility standards
+• Experience with Next.js or Gatsby
+• Knowledge of CSS preprocessors (Sass, Less)
+• Familiarity with testing frameworks (Jest, Cypress)
+
+Salary Range: 12,000 - 35,000 EGP
+Application Deadline: 2025-09-07",frontend_developer,92,90.0,Good,66.66666666666666,6,False,False
+frontend_developer_resume_9,frontend_developer_2,"Fatma Ibrahim
+Frontend Developer
+
+EDUCATION
+Bachelor of Computer Science
+Alexandria University
+2021 - 2025
+
+TECHNICAL SKILLS
+Angular, RxJS, Bootstrap, Material-UI, Cypress, Storybook
+
+PROFESSIONAL EXPERIENCE
+CodeCrafters - Junior React Developer (2023 - 2025)
+• Collaborated with UX team to implement pixel-perfect designs
+• Optimized application performance reducing load time by 40%
+• Built reusable UI components improving development efficiency by 30%
+
+DigitalSolutions - Mid-level React Developer (2024 - Present)
+• Developed responsive web applications using React and Redux
+• Implemented automated testing increasing code coverage to 85%
+
+DigitalSolutions - Senior React Developer (2025 - Present)
+• Optimized application performance reducing load time by 40%
+• Developed responsive web applications using React and Redux
+• Implemented automated testing increasing code coverage to 85%
+• Built reusable UI components improving development efficiency by 30%
+
+
+PROJECTS
+• Task Management App - Vue.js, Firebase
+• Portfolio Website - HTML, CSS, JavaScript
+
+LANGUAGES
+Arabic (Native), English (Fluent)","React Developer - Raya
+
+Location: Smart Village
+Experience Level: Mid-level
+Employment Type: Full-time
+
+Job Requirements:
+• 3+ years of experience in frontend development
+• Proficiency in React.js and modern JavaScript (ES6+)
+• Bachelor's degree in Computer Science or related field
+• Understanding of RESTful APIs
+• Experience with version control (Git)
+• Familiarity with build tools (Webpack, Vite)
+
+Responsibilities:
+• Write clean, maintainable, and well-documented code
+• Collaborate with UX/UI designers and backend developers
+• Optimize applications for maximum speed and scalability
+• Ensure cross-browser compatibility and responsive design
+
+Nice to Have:
+• Familiarity with testing frameworks (Jest, Cypress)
+• Knowledge of CSS preprocessors (Sass, Less)
+• Understanding of accessibility standards
+• Experience with Next.js or Gatsby
+
+Salary Range: 12,000 - 35,000 EGP
+Application Deadline: 2025-08-23",frontend_developer,77,67.0,Good,16.666666666666664,2,False,False
+frontend_developer_resume_4,frontend_developer_3,"Ahmed Mohamed
+Frontend Developer
+
+EDUCATION
+Bachelor of Computer Science
+AUC
+2021 - 2025
+
+TECHNICAL SKILLS
+Angular, RxJS, Bootstrap, Material-UI, Cypress, Storybook
+
+PROFESSIONAL EXPERIENCE
+CodeCrafters - Junior React Developer (2021 - 2024)
+• Implemented automated testing increasing code coverage to 85%
+• Developed responsive web applications using React and Redux
+
+TechCorp Egypt - Junior React Developer (2022 - 2024)
+• Collaborated with UX team to implement pixel-perfect designs
+• Built reusable UI components improving development efficiency by 30%
+• Developed responsive web applications using React and Redux
+
+
+PROJECTS
+• Portfolio Website - HTML, CSS, JavaScript
+• Task Management App - Vue.js, Firebase
+
+LANGUAGES
+Arabic (Native), English (Fluent)","JavaScript Developer - Robusta
+
+Location: New Cairo
+Experience Level: Senior
+Employment Type: Full-time
+
+Job Requirements:
+• Bachelor's degree in Computer Science or related field
+• Proficiency in React.js and modern JavaScript (ES6+)
+• Familiarity with build tools (Webpack, Vite)
+• 3+ years of experience in frontend development
+
+Responsibilities:
+• Optimize applications for maximum speed and scalability
+• Collaborate with UX/UI designers and backend developers
+• Write clean, maintainable, and well-documented code
+• Participate in code reviews and team meetings
+• Develop user-facing features using React.js
+
+Nice to Have:
+• Familiarity with testing frameworks (Jest, Cypress)
+• Experience with TypeScript
+• Understanding of accessibility standards
+
+Salary Range: 12,000 - 35,000 EGP
+Application Deadline: 2025-09-08",frontend_developer,78,71.66666666666667,Good,16.666666666666664,4,True,True
+frontend_developer_resume_3,frontend_developer_4,"Ahmed Mohamed
+Frontend Developer
+
+EDUCATION
+Bachelor of Computer Science
+Alexandria University
+2021 - 2025
+
+TECHNICAL SKILLS
+React, JavaScript, HTML, CSS, Redux, Git
+
+PROFESSIONAL EXPERIENCE
+CodeCrafters - Mid-level React Developer (2017 - 2018)
+• Developed responsive web applications using React and Redux
+• Collaborated with UX team to implement pixel-perfect designs
+• Built reusable UI components improving development efficiency by 30%
+
+
+PROJECTS
+• Task Management App - Vue.js, Firebase
+• E-commerce Platform - React, Redux, Node.js
+
+LANGUAGES
+Arabic (Native), English (Fluent)","JavaScript Developer - Instabug
+
+Location: Giza
+Experience Level: Junior
+Employment Type: Contract
+
+Job Requirements:
+• Bachelor's degree in Computer Science or related field
+• Experience with HTML5, CSS3, and responsive design
+• Experience with version control (Git)
+• 3+ years of experience in frontend development
+• Understanding of RESTful APIs
+• Proficiency in React.js and modern JavaScript (ES6+)
+
+Responsibilities:
+• Collaborate with UX/UI designers and backend developers
+• Develop user-facing features using React.js
+• Optimize applications for maximum speed and scalability
+• Ensure cross-browser compatibility and responsive design
+• Write clean, maintainable, and well-documented code
+
+Nice to Have:
+• Familiarity with testing frameworks (Jest, Cypress)
+• Understanding of accessibility standards
+
+Salary Range: 12,000 - 35,000 EGP
+Application Deadline: 2025-09-11",frontend_developer,86,95.0,Good,83.33333333333334,8,True,True
+frontend_developer_resume_1,frontend_developer_5,"Ahmed Mohamed
+Frontend Developer
+
+EDUCATION
+Bachelor of Computer Science
+Alexandria University
+2021 - 2025
+
+TECHNICAL SKILLS
+Vue.js, TypeScript, Sass, Webpack, Jest, Figma
+
+PROFESSIONAL EXPERIENCE
+CodeCrafters - Junior React Developer (2021 - 2024)
+• Collaborated with UX team to implement pixel-perfect designs
+• Developed responsive web applications using React and Redux
+• Implemented automated testing increasing code coverage to 85%
+
+DigitalSolutions - Senior React Developer (2022 - 2023)
+• Collaborated with UX team to implement pixel-perfect designs
+• Built reusable UI components improving development efficiency by 30%
+• Developed responsive web applications using React and Redux
+• Implemented automated testing increasing code coverage to 85%
+
+CodeCrafters - Mid-level React Developer (2023 - 2025)
+• Implemented automated testing increasing code coverage to 85%
+• Collaborated with UX team to implement pixel-perfect designs
+• Developed responsive web applications using React and Redux
+• Optimized application performance reducing load time by 40%
+
+
+PROJECTS
+• Portfolio Website - HTML, CSS, JavaScript
+• E-commerce Platform - React, Redux, Node.js
+
+LANGUAGES
+Arabic (Native), English (Fluent)","UI Developer - Vodafone Egypt
+
+Location: Giza
+Experience Level: Junior
+Employment Type: Part-time
+
+Job Requirements:
+• 3+ years of experience in frontend development
+• Understanding of RESTful APIs
+• Familiarity with build tools (Webpack, Vite)
+• Experience with HTML5, CSS3, and responsive design
+• Experience with version control (Git)
+
+Responsibilities:
+• Build reusable components and front-end libraries
+• Ensure cross-browser compatibility and responsive design
+• Collaborate with UX/UI designers and backend developers
+• Participate in code reviews and team meetings
+• Develop user-facing features using React.js
+
+Nice to Have:
+• Knowledge of CSS preprocessors (Sass, Less)
+• Experience with TypeScript
+
+Salary Range: 12,000 - 35,000 EGP
+Application Deadline: 2025-09-05",frontend_developer,92,81.66666666666667,Good,50.0,4,True,True
+backend_developer_resume_1,backend_developer_1,"Mohamed Tarek
+Backend Developer
+
+EDUCATION
+Bachelor of Computer Science
+Mansoura University
+2021 - 2025
+
+TECHNICAL SKILLS
+Java, Spring Boot, MySQL, Kafka, Kubernetes, Jenkins
+
+PROFESSIONAL EXPERIENCE
+InnovateSoft - Senior Python Developer (2020 - 2021)
+• Led backend team of 3 developers on critical project deliveries
+• Optimized database queries improving response time by 60%
+
+TechCorp Egypt - Junior Python Developer (2021 - 2022)
+• Designed and implemented RESTful APIs serving 10,000+ daily requests
+• Built microservices architecture reducing system downtime by 50%
+• Led backend team of 3 developers on critical project deliveries
+• Implemented caching strategies reducing server load by 40%
+
+
+PROJECTS
+• Payment Gateway - Python, Django, PostgreSQL
+• Inventory Management System - Java, Spring Boot, MySQL
+
+LANGUAGES
+Arabic (Native), English (Fluent)","Backend Developer - IBM Egypt
+
+Location: Smart Village
+Experience Level: Senior
+Employment Type: Full-time
+
+Job Requirements:
+• Understanding of microservices architecture
+• Familiarity with cloud platforms (AWS, Azure)
+• Experience with RESTful API development
+• Experience with web frameworks (Django, Spring Boot, Express)
+• Bachelor's degree in Computer Science
+• Knowledge of database design and SQL
+
+Responsibilities:
+• Design and develop scalable backend systems
+• Implement security best practices
+• Monitor and troubleshoot production issues
+• Collaborate with frontend developers and DevOps team
+• Build and maintain RESTful APIs
+
+Nice to Have:
+• Knowledge of message queues (RabbitMQ, Kafka)
+• Experience with containerization (Docker, Kubernetes)
+• Understanding of system design principles
+
+Salary Range: 15,000 - 40,000 EGP
+Application Deadline: 2025-08-27",backend_developer,82,80.0,Good,50.0,5,False,False
+backend_developer_resume_5,backend_developer_2,"Heba Mahmoud
+Backend Developer
+
+EDUCATION
+Bachelor of Computer Science
+Cairo University
+2021 - 2025
+
+TECHNICAL SKILLS
+Node.js, Express, MongoDB, Redis, Docker, Azure
+
+PROFESSIONAL EXPERIENCE
+DigitalSolutions - Junior Python Developer (2024 - 2025)
+• Built microservices architecture reducing system downtime by 50%
+• Optimized database queries improving response time by 60%
+• Designed and implemented RESTful APIs serving 10,000+ daily requests
+
+
+PROJECTS
+• Payment Gateway - Python, Django, PostgreSQL
+• Inventory Management System - Java, Spring Boot, MySQL
+
+LANGUAGES
+Arabic (Native), English (Fluent)","Java Developer - Xceed
+
+Location: Giza
+Experience Level: Mid-level
+Employment Type: Full-time
+
+Job Requirements:
+• Bachelor's degree in Computer Science
+• 4+ years of backend development experience
+• Knowledge of database design and SQL
+• Experience with web frameworks (Django, Spring Boot, Express)
+• Understanding of microservices architecture
+• Familiarity with cloud platforms (AWS, Azure)
+
+Responsibilities:
+• Write unit and integration tests
+• Monitor and troubleshoot production issues
+• Design and develop scalable backend systems
+• Work with databases and optimize queries
+
+Nice to Have:
+• Experience with NoSQL databases
+• Understanding of system design principles
+• Familiarity with CI/CD pipelines
+
+Salary Range: 15,000 - 40,000 EGP
+Application Deadline: 2025-09-10",backend_developer,86,70.75,Good,33.33333333333333,1,True,True
+backend_developer_resume_10,backend_developer_3,"Mohamed Tarek
+Backend Developer
+
+EDUCATION
+Bachelor of Computer Science
+Cairo University
+2021 - 2025
+
+TECHNICAL SKILLS
+Java, Spring Boot, MySQL, Kafka, Kubernetes, Jenkins
+
+PROFESSIONAL EXPERIENCE
+InnovateSoft - Senior Python Developer (2017 - 2019)
+• Built microservices architecture reducing system downtime by 50%
+• Designed and implemented RESTful APIs serving 10,000+ daily requests
+
+
+PROJECTS
+• Payment Gateway - Python, Django, PostgreSQL
+• Chat Application - Node.js, Socket.io, MongoDB
+
+LANGUAGES
+Arabic (Native), English (Fluent)","Node.js Developer - Beltone
+
+Location: Smart Village
+Experience Level: Junior
+Employment Type: Contract
+
+Job Requirements:
+• Bachelor's degree in Computer Science
+• Experience with RESTful API development
+• Strong proficiency in Python/Java/Node.js
+• Knowledge of database design and SQL
+
+Responsibilities:
+• Write unit and integration tests
+• Implement security best practices
+• Build and maintain RESTful APIs
+• Monitor and troubleshoot production issues
+• Collaborate with frontend developers and DevOps team
+
+Nice to Have:
+• Familiarity with CI/CD pipelines
+• Understanding of system design principles
+
+Salary Range: 15,000 - 40,000 EGP
+Application Deadline: 2025-09-03",backend_developer,95,70.0,Good,16.666666666666664,8,True,False
+backend_developer_resume_6,backend_developer_4,"Heba Mahmoud
+Backend Developer
+
+EDUCATION
+Bachelor of Computer Science
+Mansoura University
+2021 - 2025
+
+TECHNICAL SKILLS
+Python, Django, PostgreSQL, Redis, Docker, AWS
+
+PROFESSIONAL EXPERIENCE
+CodeCrafters - Junior Python Developer (2023 - 2025)
+• Optimized database queries improving response time by 60%
+• Built microservices architecture reducing system downtime by 50%
+• Designed and implemented RESTful APIs serving 10,000+ daily requests
+• Implemented caching strategies reducing server load by 40%
+
+CodeCrafters - Mid-level Python Developer (2024 - 2025)
+• Designed and implemented RESTful APIs serving 10,000+ daily requests
+• Led backend team of 3 developers on critical project deliveries
+• Built microservices architecture reducing system downtime by 50%
+
+
+PROJECTS
+• Chat Application - Node.js, Socket.io, MongoDB
+• Payment Gateway - Python, Django, PostgreSQL
+
+LANGUAGES
+Arabic (Native), English (Fluent)","Java Developer - Link Development
+
+Location: Cairo
+Experience Level: Mid-level
+Employment Type: Contract
+
+Job Requirements:
+• Knowledge of database design and SQL
+• Experience with web frameworks (Django, Spring Boot, Express)
+• Strong proficiency in Python/Java/Node.js
+• 4+ years of backend development experience
+• Familiarity with cloud platforms (AWS, Azure)
+• Experience with RESTful API development
+
+Responsibilities:
+• Work with databases and optimize queries
+• Implement security best practices
+• Design and develop scalable backend systems
+• Monitor and troubleshoot production issues
+
+Nice to Have:
+• Experience with containerization (Docker, Kubernetes)
+• Familiarity with CI/CD pipelines
+• Experience with NoSQL databases
+
+Salary Range: 15,000 - 40,000 EGP
+Application Deadline: 2025-08-25",backend_developer,82,81.5,Good,66.66666666666666,2,False,True
+backend_developer_resume_4,backend_developer_5,"Mohamed Tarek
+Backend Developer
+
+EDUCATION
+Bachelor of Computer Science
+Assiut University
+2021 - 2025
+
+TECHNICAL SKILLS
+Node.js, Express, MongoDB, Redis, Docker, Azure
+
+PROFESSIONAL EXPERIENCE
+DigitalSolutions - Junior Python Developer (2018 - 2021)
+• Led backend team of 3 developers on critical project deliveries
+• Implemented caching strategies reducing server load by 40%
+• Optimized database queries improving response time by 60%
+
+
+PROJECTS
+• Chat Application - Node.js, Socket.io, MongoDB
+• Inventory Management System - Java, Spring Boot, MySQL
+
+LANGUAGES
+Arabic (Native), English (Fluent)","Node.js Developer - Xceed
+
+Location: New Cairo
+Experience Level: Mid-level
+Employment Type: Full-time
+
+Job Requirements:
+• Strong proficiency in Python/Java/Node.js
+• Familiarity with cloud platforms (AWS, Azure)
+• Experience with web frameworks (Django, Spring Boot, Express)
+• Knowledge of database design and SQL
+
+Responsibilities:
+• Build and maintain RESTful APIs
+• Work with databases and optimize queries
+• Write unit and integration tests
+• Implement security best practices
+• Collaborate with frontend developers and DevOps team
+• Monitor and troubleshoot production issues
+
+Nice to Have:
+• Understanding of system design principles
+• Experience with containerization (Docker, Kubernetes)
+• Familiarity with CI/CD pipelines
+• Experience with NoSQL databases
+
+Salary Range: 15,000 - 40,000 EGP
+Application Deadline: 2025-08-29",backend_developer,93,85.0,Good,66.66666666666666,7,False,False
+backend_developer_resume_5,frontend_developer_2,"Heba Mahmoud
+Backend Developer
+
+EDUCATION
+Bachelor of Computer Science
+Cairo University
+2021 - 2025
+
+TECHNICAL SKILLS
+Node.js, Express, MongoDB, Redis, Docker, Azure
+
+PROFESSIONAL EXPERIENCE
+DigitalSolutions - Junior Python Developer (2024 - 2025)
+• Built microservices architecture reducing system downtime by 50%
+• Optimized database queries improving response time by 60%
+• Designed and implemented RESTful APIs serving 10,000+ daily requests
+
+
+PROJECTS
+• Payment Gateway - Python, Django, PostgreSQL
+• Inventory Management System - Java, Spring Boot, MySQL
+
+LANGUAGES
+Arabic (Native), English (Fluent)","React Developer - Raya
+
+Location: Smart Village
+Experience Level: Mid-level
+Employment Type: Full-time
+
+Job Requirements:
+• 3+ years of experience in frontend development
+• Proficiency in React.js and modern JavaScript (ES6+)
+• Bachelor's degree in Computer Science or related field
+• Understanding of RESTful APIs
+• Experience with version control (Git)
+• Familiarity with build tools (Webpack, Vite)
+
+Responsibilities:
+• Write clean, maintainable, and well-documented code
+• Collaborate with UX/UI designers and backend developers
+• Optimize applications for maximum speed and scalability
+• Ensure cross-browser compatibility and responsive design
+
+Nice to Have:
+• Familiarity with testing frameworks (Jest, Cypress)
+• Knowledge of CSS preprocessors (Sass, Less)
+• Understanding of accessibility standards
+• Experience with Next.js or Gatsby
+
+Salary Range: 12,000 - 35,000 EGP
+Application Deadline: 2025-08-23",frontend_developer,73,58.0,Maybe,27.0,1,True,True
+frontend_developer_resume_1,backend_developer_2,"Ahmed Mohamed
+Frontend Developer
+
+EDUCATION
+Bachelor of Computer Science
+Alexandria University
+2021 - 2025
+
+TECHNICAL SKILLS
+Vue.js, TypeScript, Sass, Webpack, Jest, Figma
+
+PROFESSIONAL EXPERIENCE
+CodeCrafters - Junior React Developer (2021 - 2024)
+• Collaborated with UX team to implement pixel-perfect designs
+• Developed responsive web applications using React and Redux
+• Implemented automated testing increasing code coverage to 85%
+
+DigitalSolutions - Senior React Developer (2022 - 2023)
+• Collaborated with UX team to implement pixel-perfect designs
+• Built reusable UI components improving development efficiency by 30%
+• Developed responsive web applications using React and Redux
+• Implemented automated testing increasing code coverage to 85%
+
+CodeCrafters - Mid-level React Developer (2023 - 2025)
+• Implemented automated testing increasing code coverage to 85%
+• Collaborated with UX team to implement pixel-perfect designs
+• Developed responsive web applications using React and Redux
+• Optimized application performance reducing load time by 40%
+
+
+PROJECTS
+• Portfolio Website - HTML, CSS, JavaScript
+• E-commerce Platform - React, Redux, Node.js
+
+LANGUAGES
+Arabic (Native), English (Fluent)","Java Developer - Xceed
+
+Location: Giza
+Experience Level: Mid-level
+Employment Type: Full-time
+
+Job Requirements:
+• Bachelor's degree in Computer Science
+• 4+ years of backend development experience
+• Knowledge of database design and SQL
+• Experience with web frameworks (Django, Spring Boot, Express)
+• Understanding of microservices architecture
+• Familiarity with cloud platforms (AWS, Azure)
+
+Responsibilities:
+• Write unit and integration tests
+• Monitor and troubleshoot production issues
+• Design and develop scalable backend systems
+• Work with databases and optimize queries
+
+Nice to Have:
+• Experience with NoSQL databases
+• Understanding of system design principles
+• Familiarity with CI/CD pipelines
+
+Salary Range: 15,000 - 40,000 EGP
+Application Deadline: 2025-09-10",backend_developer,66,58.0,Maybe,15.0,4,True,True
+backend_developer_resume_4,data_analyst_5,"Mohamed Tarek
+Backend Developer
+
+EDUCATION
+Bachelor of Computer Science
+Assiut University
+2021 - 2025
+
+TECHNICAL SKILLS
+Node.js, Express, MongoDB, Redis, Docker, Azure
+
+PROFESSIONAL EXPERIENCE
+DigitalSolutions - Junior Python Developer (2018 - 2021)
+• Led backend team of 3 developers on critical project deliveries
+• Implemented caching strategies reducing server load by 40%
+• Optimized database queries improving response time by 60%
+
+
+PROJECTS
+• Chat Application - Node.js, Socket.io, MongoDB
+• Inventory Management System - Java, Spring Boot, MySQL
+
+LANGUAGES
+Arabic (Native), English (Fluent)","Data Scientist - Wuzzuf
+
+Location: Giza
+Experience Level: Mid-level
+Employment Type: Contract
+
+Job Requirements:
+• 2+ years of data analysis experience
+• Experience with Python/R for data analysis
+• Proficiency in SQL and data querying
+• Knowledge of statistical analysis and visualization
+• Strong analytical and problem-solving skills
+• Experience with BI tools (Tableau, Power BI)
+
+Responsibilities:
+• Present findings to management and technical teams
+• Analyze large datasets to identify trends and insights
+• Maintain and improve existing analytical processes
+• Ensure data quality and integrity
+
+Nice to Have:
+• Knowledge of big data tools (Spark, Hadoop)
+• Experience with advanced Excel and pivot tables
+• Familiarity with cloud analytics platforms
+• Understanding of business intelligence concepts
+
+Salary Range: 10,000 - 28,000 EGP
+Application Deadline: 2025-09-06",data_analyst,74,50.0,Maybe,20.0,7,False,False
+frontend_developer_resume_10,mobile_developer_2,"Youssef Ahmed
+Frontend Developer
+
+EDUCATION
+Bachelor of Computer Science
+AUC
+2021 - 2025
+
+TECHNICAL SKILLS
+React, JavaScript, HTML, CSS, Redux, Git
+
+PROFESSIONAL EXPERIENCE
+InnovateSoft - Junior React Developer (2020 - 2021)
+• Collaborated with UX team to implement pixel-perfect designs
+• Implemented automated testing increasing code coverage to 85%
+• Built reusable UI components improving development efficiency by 30%
+
+
+PROJECTS
+• Portfolio Website - HTML, CSS, JavaScript
+• Task Management App - Vue.js, Firebase
+
+LANGUAGES
+Arabic (Native), English (Fluent)","Mobile Developer - Elmenus
+
+Location: Cairo
+Experience Level: Mid-level
+Employment Type: Full-time
+
+Job Requirements:
+• 3+ years of mobile development experience
+• Bachelor's degree in Computer Science
+• Experience with app store deployment
+• Knowledge of mobile UI/UX design principles
+• Proficiency in Swift/Kotlin or React Native/Flutter
+
+Responsibilities:
+• Collaborate with designers and backend developers
+• Test applications on multiple devices and OS versions
+• Maintain and update existing mobile applications
+• Integrate with backend APIs and third-party services
+• Develop native or cross-platform mobile applications
+
+Nice to Have:
+• Experience with CI/CD for mobile apps
+• Knowledge of push notifications and deep linking
+
+Salary Range: 14,000 - 38,000 EGP
+Application Deadline: 2025-09-13",mobile_developer,68,31.0,Maybe,22.0,5,True,True
+backend_developer_resume_7,mobile_developer_1,"Karim Essam
+Backend Developer
+
+EDUCATION
+Bachelor of Computer Science
+Cairo University
+2021 - 2025
+
+TECHNICAL SKILLS
+Java, Spring Boot, MySQL, Kafka, Kubernetes, Jenkins
+
+PROFESSIONAL EXPERIENCE
+InnovateSoft - Junior Python Developer (2018 - 2020)
+• Designed and implemented RESTful APIs serving 10,000+ daily requests
+• Implemented caching strategies reducing server load by 40%
+• Optimized database queries improving response time by 60%
+• Built microservices architecture reducing system downtime by 50%
+
+
+PROJECTS
+• Chat Application - Node.js, Socket.io, MongoDB
+• Payment Gateway - Python, Django, PostgreSQL
+
+LANGUAGES
+Arabic (Native), English (Fluent)","Android Developer - Orange Egypt
+
+Location: Giza
+Experience Level: Senior
+Employment Type: Part-time
+
+Job Requirements:
+• Knowledge of mobile UI/UX design principles
+• Proficiency in Swift/Kotlin or React Native/Flutter
+• Bachelor's degree in Computer Science
+• Experience with app store deployment
+• Understanding of mobile security best practices
+
+Responsibilities:
+• Collaborate with designers and backend developers
+• Optimize app performance and battery usage
+• Integrate with backend APIs and third-party services
+• Test applications on multiple devices and OS versions
+• Maintain and update existing mobile applications
+
+Nice to Have:
+• Familiarity with mobile testing frameworks
+• Understanding of mobile accessibility guidelines
+• Experience with app analytics and crash reporting
+
+Salary Range: 14,000 - 38,000 EGP
+Application Deadline: 2025-09-10",mobile_developer,38,6.0,Poor,2.0,7,True,True
+frontend_developer_resume_4,data_analyst_5,"Ahmed Mohamed
+Frontend Developer
+
+EDUCATION
+Bachelor of Computer Science
+AUC
+2021 - 2025
+
+TECHNICAL SKILLS
+Angular, RxJS, Bootstrap, Material-UI, Cypress, Storybook
+
+PROFESSIONAL EXPERIENCE
+CodeCrafters - Junior React Developer (2021 - 2024)
+• Implemented automated testing increasing code coverage to 85%
+• Developed responsive web applications using React and Redux
+
+TechCorp Egypt - Junior React Developer (2022 - 2024)
+• Collaborated with UX team to implement pixel-perfect designs
+• Built reusable UI components improving development efficiency by 30%
+• Developed responsive web applications using React and Redux
+
+
+PROJECTS
+• Portfolio Website - HTML, CSS, JavaScript
+• Task Management App - Vue.js, Firebase
+
+LANGUAGES
+Arabic (Native), English (Fluent)","Data Scientist - Wuzzuf
+
+Location: Giza
+Experience Level: Mid-level
+Employment Type: Contract
+
+Job Requirements:
+• 2+ years of data analysis experience
+• Experience with Python/R for data analysis
+• Proficiency in SQL and data querying
+• Knowledge of statistical analysis and visualization
+• Strong analytical and problem-solving skills
+• Experience with BI tools (Tableau, Power BI)
+
+Responsibilities:
+• Present findings to management and technical teams
+• Analyze large datasets to identify trends and insights
+• Maintain and improve existing analytical processes
+• Ensure data quality and integrity
+
+Nice to Have:
+• Knowledge of big data tools (Spark, Hadoop)
+• Experience with advanced Excel and pivot tables
+• Familiarity with cloud analytics platforms
+• Understanding of business intelligence concepts
+
+Salary Range: 10,000 - 28,000 EGP
+Application Deadline: 2025-09-06",data_analyst,24,30.0,Poor,9.0,4,True,True
+backend_developer_resume_2,mobile_developer_4,"Karim Essam
+Backend Developer
+
+EDUCATION
+Bachelor of Computer Science
+Assiut University
+2021 - 2025
+
+TECHNICAL SKILLS
+Python, Django, PostgreSQL, Redis, Docker, AWS
+
+PROFESSIONAL EXPERIENCE
+InnovateSoft - Senior Python Developer (2024 - 2025)
+• Built microservices architecture reducing system downtime by 50%
+• Led backend team of 3 developers on critical project deliveries
+
+TechCorp Egypt - Senior Python Developer (2025 - Present)
+• Optimized database queries improving response time by 60%
+• Implemented caching strategies reducing server load by 40%
+• Built microservices architecture reducing system downtime by 50%
+
+TechCorp Egypt - Junior Python Developer (2026 - Present)
+• Built microservices architecture reducing system downtime by 50%
+• Designed and implemented RESTful APIs serving 10,000+ daily requests
+
+
+PROJECTS
+• Chat Application - Node.js, Socket.io, MongoDB
+• Inventory Management System - Java, Spring Boot, MySQL
+
+LANGUAGES
+Arabic (Native), English (Fluent)","Android Developer - Robusta
+
+Location: Giza
+Experience Level: Junior
+Employment Type: Full-time
+
+Job Requirements:
+• Experience with app store deployment
+• Experience with mobile app architecture patterns
+• Knowledge of mobile UI/UX design principles
+• 3+ years of mobile development experience
+• Bachelor's degree in Computer Science
+
+Responsibilities:
+• Maintain and update existing mobile applications
+• Develop native or cross-platform mobile applications
+• Optimize app performance and battery usage
+• Integrate with backend APIs and third-party services
+• Test applications on multiple devices and OS versions
+
+Nice to Have:
+• Experience with app analytics and crash reporting
+• Knowledge of push notifications and deep linking
+• Experience with CI/CD for mobile apps
+
+Salary Range: 14,000 - 38,000 EGP
+Application Deadline: 2025-09-10",mobile_developer,36,10.0,Poor,15.0,1,False,True
+frontend_developer_resume_2,data_analyst_3,"Fatma Ibrahim
+Frontend Developer
+
+EDUCATION
+Bachelor of Computer Science
+Ain Shams University
+2021 - 2025
+
+TECHNICAL SKILLS
+Angular, RxJS, Bootstrap, Material-UI, Cypress, Storybook
+
+PROFESSIONAL EXPERIENCE
+TechCorp Egypt - Junior React Developer (2018 - 2021)
+• Implemented automated testing increasing code coverage to 85%
+• Collaborated with UX team to implement pixel-perfect designs
+• Optimized application performance reducing load time by 40%
+• Developed responsive web applications using React and Redux
+
+TechCorp Egypt - Senior React Developer (2019 - 2020)
+• Implemented automated testing increasing code coverage to 85%
+• Developed responsive web applications using React and Redux
+• Optimized application performance reducing load time by 40%
+• Built reusable UI components improving development efficiency by 30%
+
+
+PROJECTS
+• E-commerce Platform - React, Redux, Node.js
+• Portfolio Website - HTML, CSS, JavaScript
+
+LANGUAGES
+Arabic (Native), English (Fluent)","Data Analyst - Paymob
+
+Location: Alexandria
+Experience Level: Junior
+Employment Type: Full-time
+
+Job Requirements:
+• Proficiency in SQL and data querying
+• 2+ years of data analysis experience
+• Knowledge of statistical analysis and visualization
+• Experience with BI tools (Tableau, Power BI)
+• Experience with Python/R for data analysis
+
+Responsibilities:
+• Present findings to management and technical teams
+• Analyze large datasets to identify trends and insights
+• Perform statistical analysis and A/B testing
+• Create dashboards and reports for stakeholders
+
+Nice to Have:
+• Experience with advanced Excel and pivot tables
+• Experience with machine learning algorithms
+
+Salary Range: 10,000 - 28,000 EGP
+Application Deadline: 2025-08-23",data_analyst,42,29.0,Poor,12.0,7,True,True
+frontend_developer_resume_4,data_analyst_2,"Ahmed Mohamed
+Frontend Developer
+
+EDUCATION
+Bachelor of Computer Science
+AUC
+2021 - 2025
+
+TECHNICAL SKILLS
+Angular, RxJS, Bootstrap, Material-UI, Cypress, Storybook
+
+PROFESSIONAL EXPERIENCE
+CodeCrafters - Junior React Developer (2021 - 2024)
+• Implemented automated testing increasing code coverage to 85%
+• Developed responsive web applications using React and Redux
+
+TechCorp Egypt - Junior React Developer (2022 - 2024)
+• Collaborated with UX team to implement pixel-perfect designs
+• Built reusable UI components improving development efficiency by 30%
+• Developed responsive web applications using React and Redux
+
+
+PROJECTS
+• Portfolio Website - HTML, CSS, JavaScript
+• Task Management App - Vue.js, Firebase
+
+LANGUAGES
+Arabic (Native), English (Fluent)","Business Analyst - Vezeeta
+
+Location: Cairo
+Experience Level: Junior
+Employment Type: Full-time
+
+Job Requirements:
+• Experience with Python/R for data analysis
+• Bachelor's degree in Statistics, Mathematics, or related field
+• Experience with BI tools (Tableau, Power BI)
+• Strong analytical and problem-solving skills
+
+Responsibilities:
+• Present findings to management and technical teams
+• Collaborate with business teams to understand requirements
+• Analyze large datasets to identify trends and insights
+• Create dashboards and reports for stakeholders
+
+Nice to Have:
+• Experience with machine learning algorithms
+• Understanding of business intelligence concepts
+
+Salary Range: 10,000 - 28,000 EGP
+Application Deadline: 2025-09-11",data_analyst,34,5.0,Poor,9.0,4,True,True
+backend_developer_resume_1,mobile_developer_5,"Mohamed Tarek
+Backend Developer
+
+EDUCATION
+Bachelor of Computer Science
+Mansoura University
+2021 - 2025
+
+TECHNICAL SKILLS
+Java, Spring Boot, MySQL, Kafka, Kubernetes, Jenkins
+
+PROFESSIONAL EXPERIENCE
+InnovateSoft - Senior Python Developer (2020 - 2021)
+• Led backend team of 3 developers on critical project deliveries
+• Optimized database queries improving response time by 60%
+
+TechCorp Egypt - Junior Python Developer (2021 - 2022)
+• Designed and implemented RESTful APIs serving 10,000+ daily requests
+• Built microservices architecture reducing system downtime by 50%
+• Led backend team of 3 developers on critical project deliveries
+• Implemented caching strategies reducing server load by 40%
+
+
+PROJECTS
+• Payment Gateway - Python, Django, PostgreSQL
+• Inventory Management System - Java, Spring Boot, MySQL
+
+LANGUAGES
+Arabic (Native), English (Fluent)","React Native Developer - Instabug
+
+Location: Cairo
+Experience Level: Junior
+Employment Type: Part-time
+
+Job Requirements:
+• Understanding of mobile security best practices
+• Proficiency in Swift/Kotlin or React Native/Flutter
+• Experience with app store deployment
+• 3+ years of mobile development experience
+• Knowledge of mobile UI/UX design principles
+• Experience with mobile app architecture patterns
+
+Responsibilities:
+• Implement intuitive user interfaces and smooth animations
+• Test applications on multiple devices and OS versions
+• Maintain and update existing mobile applications
+• Collaborate with designers and backend developers
+
+Nice to Have:
+• Familiarity with mobile testing frameworks
+• Experience with CI/CD for mobile apps
+
+Salary Range: 14,000 - 38,000 EGP
+Application Deadline: 2025-09-11",mobile_developer,44,16.0,Poor,19.0,5,False,False

@@ -1,0 +1,179 @@
+{
+  "collection_date": "2025-08-16T04:45:32.237234",
+  "source": "Egyptian Tech Community Ecosystem 2025",
+  "online_communities": [
+    {
+      "name": "Egyptian Developers",
+      "platform": "Facebook Group",
+      "members": 18500,
+      "activity_level": "Very High",
+      "daily_posts": 25,
+      "engagement_rate": "12%",
+      "main_topics": [
+        "Job Posts",
+        "Technical Questions",
+        "Career Advice",
+        "Technology News"
+      ],
+      "moderators": 8,
+      "language": "Arabic + English"
+    },
+    {
+      "name": "Cairo Developers Community",
+      "platform": "Telegram",
+      "members": 12800,
+      "activity_level": "High",
+      "daily_posts": 18,
+      "engagement_rate": "15%",
+      "main_topics": [
+        "Quick Help",
+        "Code Sharing",
+        "Event Announcements"
+      ],
+      "moderators": 5,
+      "language": "English"
+    },
+    {
+      "name": "Python Egypt",
+      "platform": "Facebook + Discord",
+      "members": 9200,
+      "activity_level": "High",
+      "daily_posts": 12,
+      "engagement_rate": "18%",
+      "main_topics": [
+        "Python Development",
+        "Django/Flask",
+        "Data Science",
+        "AI/ML"
+      ],
+      "moderators": 6,
+      "language": "English"
+    },
+    {
+      "name": "React Cairo",
+      "platform": "Discord + Meetup",
+      "members": 5600,
+      "activity_level": "Medium-High",
+      "daily_posts": 8,
+      "engagement_rate": "22%",
+      "main_topics": [
+        "React Development",
+        "Frontend Best Practices",
+        "Code Reviews"
+      ],
+      "moderators": 4,
+      "language": "English"
+    },
+    {
+      "name": "DevOps Egypt",
+      "platform": "Slack + LinkedIn",
+      "members": 3400,
+      "activity_level": "Medium",
+      "daily_posts": 6,
+      "engagement_rate": "25%",
+      "main_topics": [
+        "Infrastructure",
+        "Cloud Platforms",
+        "CI/CD",
+        "Monitoring"
+      ],
+      "moderators": 3,
+      "language": "English"
+    }
+  ],
+  "tech_meetups_groups": [
+    {
+      "name": "Cairo Tech Meetup",
+      "location": "Various venues in Cairo",
+      "members": 2800,
+      "monthly_events": 2,
+      "average_attendance": 120,
+      "focus_areas": [
+        "General Tech",
+        "Startups",
+        "Innovation"
+      ],
+      "sponsors": [
+        "Orange Labs",
+        "Microsoft Egypt",
+        "Google Developer Groups"
+      ],
+      "established": 2018
+    },
+    {
+      "name": "Alexandria Developers",
+      "location": "Alexandria",
+      "members": 1400,
+      "monthly_events": 1,
+      "average_attendance": 80,
+      "focus_areas": [
+        "Web Development",
+        "Mobile Development"
+      ],
+      "sponsors": [
+        "Link Development",
+        "ITWorx"
+      ],
+      "established": 2019
+    },
+    {
+      "name": "Women in Tech Egypt",
+      "location": "Cairo + Virtual",
+      "members": 950,
+      "monthly_events": 1,
+      "average_attendance": 65,
+      "focus_areas": [
+        "Career Development",
+        "Technical Skills",
+        "Leadership"
+      ],
+      "sponsors": [
+        "UN Women",
+        "Microsoft",
+        "Orange"
+      ],
+      "established": 2020
+    }
+  ],
+  "knowledge_sharing_patterns": {
+    "most_shared_content": [
+      {
+        "type": "Tutorial Articles",
+        "frequency": "35%"
+      },
+      {
+        "type": "Job Opportunities",
+        "frequency": "28%"
+      },
+      {
+        "type": "Technical Questions",
+        "frequency": "22%"
+      },
+      {
+        "type": "Industry News",
+        "frequency": "18%"
+      },
+      {
+        "type": "Event Announcements",
+        "frequency": "15%"
+      },
+      {
+        "type": "Code Reviews",
+        "frequency": "12%"
+      }
+    ],
+    "helping_behavior": {
+      "average_response_time_minutes": 45,
+      "question_resolution_rate": "78%",
+      "mentor_volunteer_rate": "15%",
+      "code_review_volunteers": "22%"
+    }
+  },
+  "networking_effectiveness": {
+    "job_referrals_through_community": "32%",
+    "collaboration_projects": "18%",
+    "mentorship_connections": "25%",
+    "business_partnerships": "8%",
+    "knowledge_exchange_satisfaction": "4.2/5"
+  }
+}

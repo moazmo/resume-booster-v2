@@ -1,0 +1,97 @@
+{
+  "collection_date": "2025-08-16T04:34:22.354507",
+  "source": "Egyptian Tech Events Calendar 2025",
+  "upcoming_events": [
+    {
+      "name": "Cairo Tech Meetup - React Advanced",
+      "date": "2025-08-25",
+      "location": "GrEEK Campus, New Cairo",
+      "attendees_expected": 150,
+      "speakers": [
+        "Ahmed Hassan (Vodafone)",
+        "Sara Ali (Fawry)"
+      ],
+      "topics": [
+        "React 18 Features",
+        "State Management",
+        "Performance Optimization"
+      ],
+      "registration_fee": "Free",
+      "organizer": "React Cairo Community"
+    },
+    {
+      "name": "Python Egypt Conference",
+      "date": "2025-09-15",
+      "location": "AUC New Cairo",
+      "attendees_expected": 400,
+      "speakers": [
+        "Mohamed Tarek (Django Expert)",
+        "Nour El-Din (Data Scientist)"
+      ],
+      "topics": [
+        "Django Best Practices",
+        "ML in Production",
+        "FastAPI vs Flask"
+      ],
+      "registration_fee": "200 EGP",
+      "organizer": "Python Egypt Community"
+    },
+    {
+      "name": "DevOps Days Cairo",
+      "date": "2025-10-10",
+      "location": "Smart Village Convention Center",
+      "attendees_expected": 300,
+      "speakers": [
+        "Karim Essam (AWS)",
+        "Heba Mahmoud (Microsoft)"
+      ],
+      "topics": [
+        "Kubernetes in Production",
+        "CI/CD Best Practices",
+        "Infrastructure as Code"
+      ],
+      "registration_fee": "150 EGP",
+      "organizer": "DevOps Egypt Community"
+    },
+    {
+      "name": "AI/ML Workshop - Hands-on",
+      "date": "2025-08-30",
+      "location": "Cairo University",
+      "attendees_expected": 80,
+      "speakers": [
+        "Dr. Amr Goneim (Cairo University)",
+        "Yasmin Farouk (IBM)"
+      ],
+      "topics": [
+        "TensorFlow Fundamentals",
+        "Computer Vision",
+        "NLP Applications"
+      ],
+      "registration_fee": "100 EGP",
+      "organizer": "AI Egypt Research Group"
+    }
+  ],
+  "popular_communities": [
+    {
+      "name": "Cairo Developers",
+      "members": 12500,
+      "platform": "Facebook Group",
+      "focus": "General Software Development",
+      "activity_level": "Very High"
+    },
+    {
+      "name": "Python Egypt",
+      "members": 8900,
+      "platform": "Telegram + Facebook",
+      "focus": "Python Development",
+      "activity_level": "High"
+    },
+    {
+      "name": "React Cairo",
+      "members": 4500,
+      "platform": "Discord + Meetup",
+      "focus": "React.js Development",
+      "activity_level": "Medium"
+    }
+  ]
+}

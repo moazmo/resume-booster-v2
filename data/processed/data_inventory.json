@@ -1,0 +1,40 @@
+{
+  "collection_date": "2025-08-16 03:43:15",
+  "total_files": 5,
+  "file_list": [
+    "ats_keywords.json",
+    "egypt_tech_market.json",
+    "role_keywords.json",
+    "sample_training_data.csv",
+    "skill_taxonomy.json"
+  ],
+  "data_types": {
+    "job_descriptions": [
+      "data_analyst_jobs.csv",
+      "general_job_postings.csv",
+      "indeed_jobs.csv"
+    ],
+    "resume_data": [
+      "sample_resumes.json"
+    ],
+    "keywords_rules": [
+      "ats_keywords.json",
+      "role_keywords.json"
+    ],
+    "market_data": [
+      "egypt_tech_market.json"
+    ],
+    "skills": [
+      "skill_taxonomy.json"
+    ],
+    "training": [
+      "sample_training_data.csv"
+    ]
+  },
+  "next_steps": [
+    "Data preprocessing and cleaning",
+    "Feature engineering",
+    "Model training data preparation",
+    "Validation dataset creation"
+  ]
+}

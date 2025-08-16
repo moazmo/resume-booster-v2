@@ -1,0 +1,37 @@
+skill,category,demand_score,avg_salary_egp,job_count,growth_rate
+JavaScript,Programming Language,95,28000,450,12.5
+Python,Programming Language,90,32000,380,15.2
+Java,Programming Language,85,35000,320,8.7
+TypeScript,Programming Language,80,33000,280,22.1
+C#,Programming Language,75,30000,240,5.4
+PHP,Programming Language,70,25000,200,-2.1
+Go,Programming Language,65,40000,80,35.8
+Rust,Programming Language,55,45000,25,78.9
+React,Frontend Framework,95,30000,420,18.7
+Angular,Frontend Framework,75,31000,220,3.2
+Vue.js,Frontend Framework,70,29000,180,25.4
+Svelte,Frontend Framework,45,35000,35,89.2
+Node.js,Backend Framework,90,32000,350,16.8
+Django,Backend Framework,85,33000,280,12.3
+Spring Boot,Backend Framework,80,36000,250,9.1
+Express.js,Backend Framework,85,31000,300,14.7
+FastAPI,Backend Framework,70,37000,120,45.6
+PostgreSQL,Database,90,31000,300,19.2
+MySQL,Database,85,28000,280,5.7
+MongoDB,Database,80,30000,250,21.4
+Redis,Database,75,32000,200,28.9
+Elasticsearch,Database,65,38000,90,33.1
+AWS,Cloud Platform,95,40000,320,24.3
+Azure,Cloud Platform,85,38000,250,31.7
+Google Cloud,Cloud Platform,75,39000,180,42.8
+Docker,DevOps,90,35000,300,26.4
+Kubernetes,DevOps,80,42000,200,38.9
+React Native,Mobile Framework,75,34000,160,29.1
+Flutter,Mobile Framework,70,33000,140,41.2
+Swift,Mobile Language,65,36000,120,8.3
+Kotlin,Mobile Language,68,35000,130,15.7
+Pandas,Data Science,80,35000,200,31.4
+NumPy,Data Science,75,34000,180,28.7
+scikit-learn,Machine Learning,70,38000,150,35.2
+TensorFlow,Machine Learning,65,42000,100,29.8
+PyTorch,Machine Learning,60,43000,80,52.1

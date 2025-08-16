@@ -1,0 +1,84 @@
+{
+  "collection_date": "2025-08-16T04:14:42.602343",
+  "source": "Tech Skills Demand Analysis 2025",
+  "region": "Egypt",
+  "trending_skills_2025": {
+    "AI_ML": {
+      "demand_growth": "67%",
+      "avg_salary_premium": "35%",
+      "top_skills": [
+        "Python",
+        "TensorFlow",
+        "PyTorch",
+        "scikit-learn",
+        "MLOps"
+      ],
+      "job_postings_count": 892
+    },
+    "Cloud_Native": {
+      "demand_growth": "52%",
+      "avg_salary_premium": "28%",
+      "top_skills": [
+        "AWS",
+        "Kubernetes",
+        "Docker",
+        "Terraform",
+        "Azure"
+      ],
+      "job_postings_count": 1247
+    },
+    "Frontend_Modern": {
+      "demand_growth": "34%",
+      "avg_salary_premium": "18%",
+      "top_skills": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Vite"
+      ],
+      "job_postings_count": 1876
+    },
+    "Backend_Scalable": {
+      "demand_growth": "41%",
+      "avg_salary_premium": "22%",
+      "top_skills": [
+        "Node.js",
+        "Python",
+        "PostgreSQL",
+        "Redis",
+        "GraphQL"
+      ],
+      "job_postings_count": 1654
+    },
+    "DevOps_Security": {
+      "demand_growth": "58%",
+      "avg_salary_premium": "31%",
+      "top_skills": [
+        "Kubernetes",
+        "CI/CD",
+        "Security",
+        "Monitoring",
+        "IaC"
+      ],
+      "job_postings_count": 743
+    }
+  },
+  "declining_skills_2025": {
+    "legacy_technologies": [
+      "jQuery",
+      "PHP 7",
+      "AngularJS",
+      "MySQL 5.7"
+    ],
+    "demand_decrease": "-23%"
+  },
+  "certification_trends": {
+    "most_valuable": [
+      "AWS Solutions Architect",
+      "CKA Kubernetes",
+      "Google Cloud Professional"
+    ],
+    "roi_increase": "156%"
+  }
+}

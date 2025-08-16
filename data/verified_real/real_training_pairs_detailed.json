@@ -1,0 +1,62 @@
+[
+  {
+    "pair_id": "pair_1",
+    "cv_id": "real_cv_002",
+    "job_title": "Python Backend Developer",
+    "company": "Fawry",
+    "cv_title": "Python Backend Developer",
+    "skills_overlap_percent": 83.33,
+    "experience_match": true,
+    "ats_score": 92,
+    "role_match_score": 83,
+    "match_label": "Good",
+    "job_skills": [
+      "Python",
+      "Django",
+      "PostgreSQL",
+      "Docker",
+      "AWS"
+    ],
+    "cv_skills": [
+      "Python",
+      "Django",
+      "PostgreSQL",
+      "Redis",
+      "Docker",
+      "AWS"
+    ],
+    "salary_range": "20000-30000 EGP",
+    "location_match": true,
+    "source": "real_scraped_data"
+  },
+  {
+    "pair_id": "pair_2",
+    "cv_id": "real_cv_001",
+    "job_title": "Full Stack Developer",
+    "company": "Swvl",
+    "cv_title": "Senior React Developer",
+    "skills_overlap_percent": 57.14,
+    "experience_match": true,
+    "ats_score": 78,
+    "role_match_score": 57,
+    "match_label": "Maybe",
+    "job_skills": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "Express",
+      "AWS"
+    ],
+    "cv_skills": [
+      "React",
+      "JavaScript",
+      "TypeScript",
+      "Node.js",
+      "MongoDB",
+      "AWS"
+    ],
+    "salary_range": "24000-36000 EGP",
+    "location_match": true,
+    "source": "real_scraped_data"
+  }
+]

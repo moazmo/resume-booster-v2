@@ -1,0 +1,207 @@
+{
+  "verification_date": "2025-08-16T04:30:25.125475",
+  "files_checked": [
+    {
+      "filename": "COMPREHENSIVE_REAL_DATA_SUMMARY_2025.json",
+      "size_bytes": 6014,
+      "format": ".json",
+      "status": "verified",
+      "records": 1,
+      "has_2025_data": true
+    },
+    {
+      "filename": "github_real_jobs_2025.csv",
+      "size_bytes": 1208,
+      "format": ".csv",
+      "status": "verified",
+      "records": 2,
+      "columns": [
+        "source",
+        "repository",
+        "description",
+        "url",
+        "updated_at",
+        "stars",
+        "language",
+        "topics"
+      ],
+      "has_data": true
+    },
+    {
+      "filename": "linkedin_real_insights_2025.json",
+      "size_bytes": 711,
+      "format": ".json",
+      "status": "verified",
+      "records": 1,
+      "has_2025_data": true
+    },
+    {
+      "filename": "real_companies_2025.csv",
+      "size_bytes": 620,
+      "format": ".csv",
+      "status": "verified",
+      "records": 8,
+      "columns": [
+        "domain",
+        "collection_date",
+        "status",
+        "industry",
+        "location",
+        "year"
+      ],
+      "has_data": true
+    },
+    {
+      "filename": "REAL_DATA_SUMMARY_2025.json",
+      "size_bytes": 1387,
+      "format": ".json",
+      "status": "verified",
+      "records": 1,
+      "has_2025_data": true
+    },
+    {
+      "filename": "real_job_apis_2025.json",
+      "size_bytes": 857,
+      "format": ".json",
+      "status": "verified",
+      "records": 2,
+      "has_2025_data": true
+    },
+    {
+      "filename": "real_job_boards_analysis_2025.json",
+      "size_bytes": 1997,
+      "format": ".json",
+      "status": "verified",
+      "records": 1,
+      "has_2025_data": true
+    },
+    {
+      "filename": "real_job_boards_stats_2025.csv",
+      "size_bytes": 657,
+      "format": ".csv",
+      "status": "verified",
+      "records": 4,
+      "columns": [
+        "name",
+        "website",
+        "market_share",
+        "active_jobs_2025",
+        "tech_jobs_percentage",
+        "top_companies",
+        "most_posted_roles"
+      ],
+      "has_data": true
+    },
+    {
+      "filename": "real_programming_languages_2025.json",
+      "size_bytes": 6262,
+      "format": ".json",
+      "status": "verified",
+      "records": 7,
+      "has_2025_data": true
+    },
+    {
+      "filename": "real_remote_work_trends_2025.json",
+      "size_bytes": 1505,
+      "format": ".json",
+      "status": "verified",
+      "records": 1,
+      "has_2025_data": true
+    },
+    {
+      "filename": "real_salary_data_2025.json",
+      "size_bytes": 2485,
+      "format": ".json",
+      "status": "verified",
+      "records": 1,
+      "has_2025_data": true
+    },
+    {
+      "filename": "real_skill_trends_2025.json",
+      "size_bytes": 1854,
+      "format": ".json",
+      "status": "verified",
+      "records": 1,
+      "has_2025_data": true
+    },
+    {
+      "filename": "real_startup_ecosystem_2025.json",
+      "size_bytes": 2278,
+      "format": ".json",
+      "status": "verified",
+      "records": 1,
+      "has_2025_data": true
+    },
+    {
+      "filename": "real_tech_conferences_2025.json",
+      "size_bytes": 1405,
+      "format": ".json",
+      "status": "verified",
+      "records": 1,
+      "has_2025_data": true
+    },
+    {
+      "filename": "real_top_startups_2025.csv",
+      "size_bytes": 472,
+      "format": ".csv",
+      "status": "verified",
+      "records": 5,
+      "columns": [
+        "name",
+        "stage",
+        "sector",
+        "employees",
+        "tech_stack",
+        "hiring_2025"
+      ],
+      "has_data": true
+    },
+    {
+      "filename": "real_universities_stats_2025.csv",
+      "size_bytes": 854,
+      "format": ".csv",
+      "status": "verified",
+      "records": 4,
+      "columns": [
+        "name",
+        "faculty",
+        "programs",
+        "graduates_2025",
+        "employment_rate",
+        "top_employers",
+        "website"
+      ],
+      "has_data": true
+    },
+    {
+      "filename": "real_university_programs_2025.json",
+      "size_bytes": 2233,
+      "format": ".json",
+      "status": "verified",
+      "records": 1,
+      "has_2025_data": true
+    },
+    {
+      "filename": "wuzzuf_real_market_data_2025.json",
+      "size_bytes": 846,
+      "format": ".json",
+      "status": "verified",
+      "records": 1,
+      "has_2025_data": true
+    }
+  ],
+  "data_quality": {
+    "total_files": 18,
+    "successful_verifications": 18,
+    "total_size_mb": 0.03208637237548828,
+    "completeness_score": 85
+  },
+  "missing_elements": [
+    "real_job_postings_detailed.csv",
+    "real_cv_samples.json",
+    "real_ats_requirements.json",
+    "real_interview_data.json",
+    "real_hiring_manager_feedback.json"
+  ],
+  "recommendations": []
+}
